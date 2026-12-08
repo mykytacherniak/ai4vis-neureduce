@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NeuReduce – AI-led results (slides 5 and 6)</title>
+<style>
+  :root { --navy:#1F4E79; --ink:#1A1A1A; --mute:#666666; --ok:#0F6E96; --bad:#E8574F; --green:#A4CC3A;
+          --panel:#F3F8E4; --empty:#EEF0F2; --rule:#E8E8E8; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:28px 0 60px; background:#fff; color:var(--ink);
+         font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif; }
+  .wrap { width:1320px; margin:0 auto; }
+  .note { color:var(--mute); font-size:15px; margin:0 0 10px; }
+  h2 { color:var(--navy); font-size:22px; margin:34px 0 6px; }
+  .fig { position:relative; width:1320px; height:560px; background:#fff; }
+  svg { display:block; overflow:visible; }
+  text { font-family: inherit; }
+  .mono { font-family: Consolas, "DejaVu Sans Mono", monospace; }
+  .tip { position:absolute; pointer-events:none; background:#fff; border:1px solid #d5d9dd; border-radius:6px;
+         box-shadow:0 4px 14px rgba(0,0,0,.12); padding:10px 12px; font-size:14px; line-height:1.35; display:none;
+         max-width:380px; z-index:5; }
+  .tip .mono { font-size:13px; }
+  .shot .note, .shot h2 { display:none; }
+  .shot body, body.shot { padding:0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="note">Two figures for the slides. Hover a column (top) or a square (bottom) for details; click a column to pin it as the example. Data: <span id="src"></span>.</p>
+  <h2>Slide 5 · Equivalent rewrites expose fragile correctness</h2>
+  <div class="fig" id="figA"><svg id="svgA" width="1320" height="560"></svg><div class="tip" id="tipA"></div></div>
+  <h2>Slide 6 · Names and ordering add a missing dimension</h2>
+  <div class="fig" id="figB"><svg id="svgB" width="1320" height="560"></svg><div class="tip" id="tipB"></div></div>
+</div>
+<script>
+const DATA = /*DATA*/null;
+const NS = "http://www.w3.org/2000/svg";
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const C = { navy: css("--navy"), ink: css("--ink"), mute: css("--mute"), ok: css("--ok"), bad: css("--bad"),
+            empty: css("--empty"), rule: css("--rule"), panel: css("--panel") };
+function el(parent, tag, attrs = {}, text) {
+  const e = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (text !== undefined) e.textContent = text;
+  parent.appendChild(e); return e;
+}
+function tspans(t, parts) { // parts: [text, {attrs}]
+  for (const [s, a] of parts) el(t, "tspan", a || {}, s);
+  return t;
+}
+const pct = v => Math.round(100 * v) + "%";
+const esc = s => String(s).replace(/[&<>]/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;"})[c]);
+document.getElementById("src").textContent = DATA.probes;
+const params = new URLSearchParams(location.search);
+if (params.has("shot")) document.body.classList.add("shot");
+
+/* ============================================================ A: rewrite fingerprint */
+(function () {
+  const A = DATA.a, svg = document.getElementById("svgA"), tip = document.getElementById("tipA");
+  const R = A.rewrites, N = A.cols.length;
+  const X0 = 250, BW = 600, X1 = X0 + BW, RATE_X = X1 + 20, EX_X = 980;
+  const Y0 = 78, RH = 56, GAP = 12;
+  const rowY = i => Y0 + i * (RH + GAP);
+  const colW = BW / N;
+
+  // header
+  el(svg, "text", {x: 0, y: 30, "font-size": 15, fill: C.mute}, "rewrite");
+  tspans(el(svg, "text", {x: X0, y: 30, "font-size": 15, fill: C.mute}),
+    [[`${N} inputs the model solved correctly · one thin column each · `], ["■", {fill: C.ok}], [" still correct  "], ["■", {fill: C.bad}], [" now wrong"]]);
+  el(svg, "text", {x: RATE_X, y: 30, "font-size": 15, fill: C.mute}, "still correct");
+  const exHead = el(svg, "text", {x: EX_X, y: 30, "font-size": 15, fill: C.mute});
+  el(svg, "line", {x1: 0, x2: 1320, y1: 48, y2: 48, stroke: C.rule});
+
+  R.forEach((r, i) => {
+    const y = rowY(i);
+    el(svg, "text", {x: 0, y: y + 24, "font-size": 18, "font-weight": 700, fill: C.ink}, r.label);
+    el(svg, "text", {x: 0, y: y + 46, "font-size": 14, fill: C.mute, class: "mono"}, r.ex);
+    // runs of equal outcome -> one rect each
+    let start = 0;
+    for (let j = 1; j <= N; j++) {
+      if (j === N || A.cols[j].p[i] !== A.cols[start].p[i]) {
+        el(svg, "rect", {x: X0 + start * colW, y, width: (j - start) * colW, height: RH,
+                         fill: A.cols[start].p[i] === "1" ? C.ok : C.bad});
+        start = j;
+      }
+    }
+    el(svg, "text", {x: RATE_X, y: y + 38, "font-size": 30, "font-weight": 700,
+                     fill: r.rate >= 0.5 ? C.ok : C.bad}, pct(r.rate));
+  });
+
+  // bottom line: nobody survives all six
+  const yb = rowY(R.length) + 22;
+  const d = A.dist, most = (d[2] || 0) + (d[3] || 0);
+  tspans(el(svg, "text", {x: X0, y: yb + 10, "font-size": 19, fill: C.ink}),
+    [[`${A.all === 0 ? "Not one" : A.all} of ${N}`, {"font-weight": 700, fill: C.bad}],
+     [" inputs stays correct under all six rewrites. "],
+     [`${pct(most / N)}`, {"font-weight": 700}], [" stay correct under only two or three."]]);
+
+  // example column (aligned with the rows)
+  const exG = el(svg, "g");
+  const marker = el(svg, "g");
+  function showExample(k) {
+    const col = A.cols[k];
+    exG.innerHTML = ""; marker.innerHTML = "";
+    exHead.textContent = "";
+    tspans(exHead, [["example input ▾  "], [col.src, {class: "mono", fill: C.ink, "font-size": 14}]]);
+    R.forEach((r, i) => {
+      const y = rowY(i), good = col.p[i] === "1";
+      el(exG, "rect", {x: EX_X - 8, y, width: 1320 - EX_X + 8, height: RH, fill: good ? "#EAF3F7" : "#FCECEB", rx: 4});
+      el(exG, "text", {x: EX_X + 4, y: y + 35, "font-size": 20, "font-weight": 700, fill: good ? C.ok : C.bad}, good ? "✓" : "✗");
+      el(exG, "text", {x: EX_X + 30, y: y + 25, "font-size": 12.5, fill: C.mute}, "model's new answer");
+      el(exG, "text", {x: EX_X + 30, y: y + 45, "font-size": 16, fill: C.ink, class: "mono"}, col.out[i] || "(no answer)");
+    });
+    const x = X0 + (k + 0.5) * colW;
+    el(marker, "line", {x1: x, x2: x, y1: Y0 - 8, y2: rowY(R.length - 1) + RH + 4, stroke: C.ink, "stroke-width": 1.5});
+    el(marker, "path", {d: `M${x - 6},${Y0 - 16} L${x + 6},${Y0 - 16} L${x},${Y0 - 7}Z`, fill: C.ink});
+    el(marker, "text", {x: x, y: Y0 - 20, "font-size": 13, fill: C.ink, "text-anchor": "middle"}, "example");
+  }
+  let pinned = A.pin;
+  if (params.has("col")) pinned = +params.get("col");
+  showExample(pinned);
+
+  // hover / click
+  const hit = el(svg, "rect", {x: X0, y: Y0, width: BW, height: rowY(R.length) - Y0 - GAP, fill: "transparent", style: "cursor:pointer"});
+  const fig = document.getElementById("figA");
+  hit.addEventListener("mousemove", e => {
+    const box = svg.getBoundingClientRect();
+    const k = Math.max(0, Math.min(N - 1, Math.floor((e.clientX - box.left - X0) / colW)));
+    const col = A.cols[k];
+    tip.innerHTML = `<div class="mono">${esc(col.src)}</div><div style="color:${C.mute};margin:2px 0 6px">correct answer <span class="mono">${esc(col.trg)}</span></div>` +
+      R.map((r, i) => `<div><b style="color:${col.p[i] === "1" ? C.ok : C.bad}">${col.p[i] === "1" ? "✓" : "✗"}</b> ${r.label}: <span class="mono">${esc(col.out[i] || "–")}</span></div>`).join("") +
+      `<div style="color:${C.mute};margin-top:6px">click to use as the example</div>`;
+    tip.style.display = "block";
+    const fx = e.clientX - fig.getBoundingClientRect().left, fy = e.clientY - fig.getBoundingClientRect().top;
+    tip.style.left = Math.min(fx + 16, 1320 - 390) + "px"; tip.style.top = Math.min(fy + 12, 560 - 230) + "px";
+    hit._k = k;
+  });
+  hit.addEventListener("mouseleave", () => tip.style.display = "none");
+  hit.addEventListener("click", () => { pinned = hit._k; showExample(pinned); });
+})();
+
+/* ============================================================ B: name map */
+(function () {
+  const B = DATA.b, svg = document.getElementById("svgB"), tip = document.getElementById("tipB");
+  const L = B.letters, S = 46, MX = 92, MY = 74, n = L.length;
+  const cx = j => MX + j * S, cy = i => MY + i * S;
+  const idx = Object.fromEntries(L.map((l, i) => [l, i]));
+  const max = Math.max(...B.cells.map(c => c.n));
+  const fmt = v => v >= 10000 ? Math.round(v / 1000) + "k" : v >= 1000 ? (v / 1000).toFixed(1) + "k" : String(v);
+
+  el(svg, "text", {x: MX + n * S / 2, y: 22, "font-size": 15, fill: C.mute, "text-anchor": "middle"}, "right operand  →");
+  el(svg, "text", {x: 18, y: MY + n * S / 2, "font-size": 15, fill: C.mute, "text-anchor": "middle",
+                   transform: `rotate(-90 18 ${MY + n * S / 2})`}, "←  left operand");
+  L.forEach((l, j) => {
+    el(svg, "text", {x: cx(j) + S / 2, y: MY - 12, "font-size": 19, "font-weight": 700, fill: C.ink, "text-anchor": "middle", class: "mono"}, l);
+    el(svg, "text", {x: MX - 14, y: cy(j) + S / 2 + 6, "font-size": 19, "font-weight": 700, fill: C.ink, "text-anchor": "end", class: "mono"}, l);
+  });
+
+  const cellG = el(svg, "g");
+  const byKey = {};
+  for (const c of B.cells) {
+    const i = idx[c.l], j = idx[c.r], x = cx(j) + 3, y = cy(i) + 3, w = S - 6;
+    byKey[c.l + c.r] = c;
+    const seen = c.n > 0;
+    const op = seen ? 0.35 + 0.65 * Math.log10(c.n) / Math.log10(max) : 1;
+    const r = el(cellG, "rect", {x, y, width: w, height: w, rx: 5, fill: seen ? C.ok : C.empty, "fill-opacity": op});
+    if (seen) el(cellG, "text", {x: x + w / 2, y: y + w / 2 + 5, "font-size": 13, "font-weight": 700, fill: "#fff",
+                                  "text-anchor": "middle", "pointer-events": "none"}, fmt(c.n));
+    r.addEventListener("mousemove", e => {
+      const f = document.getElementById("figB").getBoundingClientRect();
+      tip.innerHTML = `<b class="mono">${c.l} &amp; ${c.r}</b> (and | ^): ` +
+        (seen ? `<b>${c.n.toLocaleString("en")}</b>× in training inputs<div style="color:${C.mute};margin-top:4px">e.g. <span class="mono">${esc(c.ex)}</span></div>`
+              : `<b style="color:${C.bad}">never</b> in training inputs`);
+      tip.style.display = "block";
+      tip.style.left = (e.clientX - f.left + 14) + "px"; tip.style.top = (e.clientY - f.top + 12) + "px";
+    });
+    r.addEventListener("mouseleave", () => tip.style.display = "none");
+  }
+  // diagonal
+  L.forEach((l, i) => el(svg, "line", {x1: cx(i) + 14, y1: cy(i) + S / 2, x2: cx(i) + S - 14, y2: cy(i) + S / 2, stroke: "#cfd4d9", "stroke-width": 1.5}));
+
+  // probe markers
+  const badge = (l, r, num, col) => {
+    const x = cx(idx[r]), y = cy(idx[l]);
+    el(svg, "rect", {x: x + 1, y: y + 1, width: S - 2, height: S - 2, rx: 7, fill: "none", stroke: col, "stroke-width": 3, "pointer-events": "none"});
+    el(svg, "circle", {cx: x + 2, cy: y + S - 2, r: 11, fill: col, "pointer-events": "none"});
+    el(svg, "text", {x: x + 2, y: y + S + 3, "font-size": 14, "font-weight": 700, fill: "#fff", "text-anchor": "middle", "pointer-events": "none"}, num);
+  };
+  // arrow: a,b -> x,b (where the answers land)
+  const ax = cx(idx.b) + S / 2, ay0 = cy(idx.a) + 4, ay1 = cy(idx.x) + S - 4;
+  el(svg, "defs").innerHTML = `<marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="${C.bad}"/></marker>`;
+  el(svg, "path", {d: `M${ax},${ay0 - 2} L${ax},${ay1 + 4}`, fill: "none",
+                   stroke: C.bad, "stroke-width": 2.5, "marker-end": "url(#ah)", "pointer-events": "none"});
+  badge("c", "y", "1", C.navy);
+  badge("y", "x", "2", C.navy);
+  badge("a", "b", "3", C.bad);
+
+  // right panel
+  const PX = 600;
+  const t1 = el(svg, "text", {x: PX, y: 30, "font-size": 21, "font-weight": 700, fill: C.navy});
+  tspans(t1, [["In training, every pair includes x or y – and x is never on the right"]]);
+  tspans(el(svg, "text", {x: PX, y: 56, "font-size": 16, fill: C.mute}),
+    [[`Pairs in training inputs: blue = seen (count), gray = never seen. x: ${B.x_left.toLocaleString("en")}× left, ${B.x_right}× right.`]]);
+
+  const items = [
+    {num: "1", col: C.navy, title: ["Rename ", ["x → c", 1], ": lands on a seen pair (", ["c, y", 1], ")"], big: [[pct(B.rename_c), C.ok]], sub: "still correct"},
+    {num: "2", col: C.navy, title: ["Swap operands / exchange ", ["x", 1], " and ", ["y", 1], ": lands on ", ["y, x", 1], ", never seen"],
+     big: [[pct(B.swap_ops), C.ok], [" / ", C.mute], [pct(B.swap_xy), C.bad]], sub: "still correct"},
+    {num: "3", col: C.bad, title: ["Rename ", ["x, y → a, b", 1], ": lands on ", ["a, b", 1], ", never seen (no x or y)"], big: [[pct(B.rename_ab), C.bad]], sub: "still correct"},
+  ];
+  items.forEach((it, k) => {
+    const y = 104 + k * 96;
+    el(svg, "circle", {cx: PX + 12, cy: y + 2, r: 12, fill: it.col});
+    el(svg, "text", {x: PX + 12, y: y + 7, "font-size": 15, "font-weight": 700, fill: "#fff", "text-anchor": "middle"}, it.num);
+    const t = el(svg, "text", {x: PX + 36, y: y + 8, "font-size": 18, fill: C.ink});
+    it.title.forEach(p => typeof p === "string" ? el(t, "tspan", {}, p) : el(t, "tspan", {"font-weight": 700}, p[0]));
+    const b = el(svg, "text", {x: PX + 36, y: y + 50, "font-size": 34, "font-weight": 700});
+    it.big.forEach(([s, c]) => el(b, "tspan", {fill: c}, s));
+    el(b, "tspan", {"font-size": 16, "font-weight": 400, fill: C.mute, dx: 8}, it.sub);
+  });
+
+  // the a,b -> x finding (panel)
+  const py = 392;
+  el(svg, "rect", {x: PX - 14, y: py, width: 1320 - PX + 14, height: 150, fill: C.panel, rx: 4});
+  const h = el(svg, "text", {x: PX + 4, y: py + 32, "font-size": 18, "font-weight": 700, fill: C.bad});
+  tspans(h, [["Given "], ["a, b", {"font-weight": 700}], [", the model writes "], ["x", {"font-weight": 700}], [" instead of "], ["a", {"font-weight": 700}],
+             [` in ${pct(B.ab_x)} of answers`]]);
+  tspans(el(svg, "text", {x: PX + 4, y: py + 62, "font-size": 17, fill: C.ink}),
+    [["It moves the unseen pair back to a seen one (arrow: "], ["a, b", {"font-weight": 700}], [" → "], ["x, b", {"font-weight": 700}], [")."]]);
+  tspans(el(svg, "text", {x: PX + 4, y: py + 92, "font-size": 17, fill: C.ink}),
+    [[pct(B.ab_fixed), {"font-weight": 700, fill: C.ok}], [" of those answers are correct once "], ["x", {"font-weight": 700}],
+     [" is renamed back to "], ["a", {"font-weight": 700}], ["."]]);
+  el(svg, "text", {x: PX + 4, y: py + 122, "font-size": 17, fill: C.ink},
+     "The math was right; the model only wrote the name it knows.");
+})();
+</script>
+</body>
+</html>
