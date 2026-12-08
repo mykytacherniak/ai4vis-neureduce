@@ -1,0 +1,41 @@
+probe,match,row,outcome,fold,src,trg,pred,new_src,new_trg,new_pred,cos,in_train,overlap
+reorder terms,reorder terms/00,32563,failed,discovery,-(~y)+3*(x|~y)-x+y-(x|y)-1,2*(~(x^y))-1,2*(~(x^y))-1,-(x|y)-1-(~y)-x+3*(x|~y)+y,2*(~(x^y))-1,-3*(~y)-1,0.09520526,True,exact
+reorder terms,reorder terms/00,13591,retained,discovery,2*(~y)-(~x)+3*(~x|y)-(~(x&y)),2*(~(x^y))-1,2*(~(x^y))-1,-(~x)+3*(~x|y)+2*(~y)-(~(x&y)),2*(~(x^y))-1,2*(~(x^y))-1,0.6950352,True,exact
+reorder terms,reorder terms/01,47021,failed,check,(~x|y)-2*y-2*(~(x|y))-(~y)-1,-(x|~y)-(~x)-1,-(x|~y)-(~x)-1,-2*y+(~x|y)-1-2*(~(x|y))-(~y),-(x|~y)-(~x)-1,-(x|~y)-2*(~x)-1,0.6260681,False,near: edit <= 3
+reorder terms,reorder terms/01,20007,retained,check,-(x&y)-(~(x|y))-(~x&y)-(~y)-1,-(x|~y)-(~x)-1,-(x|~y)-(~x)-1,-(~y)-(x&y)-(~x&y)-(~(x|y))-1,-(x|~y)-(~x)-1,-(x|~y)-(~x)-1,0.42583606,False,near: edit <= 3
+reorder terms,reorder terms/02,40344,failed,discovery,x-(x&y)-(x&~y)+(~x&y)+1,-(x|~y),-(x|~y),1+x-(x&~y)+(~x&y)-(x&y),-(x|~y),-(~(x|y)),0.5825932,True,exact
+reorder terms,reorder terms/02,46581,retained,discovery,y-(x&y)-(x^y)-(~(x^y)),-(x|~y),-(x|~y),-(x&y)-(~(x^y))+y-(x^y),-(x|~y),-(x|~y),0.78299403,False,near: edit <= 3
+reorder terms,reorder terms/03,49944,failed,check,2*(~(x|y))-2*(~y)+x-(x&y),-(x&~y),-(x&~y),x-(x&y)+2*(~(x|y))-2*(~y),-(x&~y),-(~(x&y)),0.18221602,False,near: edit <= 3
+reorder terms,reorder terms/03,24056,retained,check,-(~(x|y))+(~(x^y))+(~x)+1,-(x&~y),-(x&~y),(~(x^y))+1-(~(x|y))+(~x),-(x&~y),-(x&~y),0.5842558,True,exact
+reorder terms,reorder terms/04,26879,failed,discovery,-x+3*y+(x^y)-2*(~x&y)+1,-2*(~y)-1,-2*(~y)-1,-x+3*y+1+(x^y)-2*(~x&y),-2*(~y)-1,-(~x)-1,0.69497955,False,near: edit <= 3
+reorder terms,reorder terms/04,28291,retained,discovery,-x+2*(x&y)-(~(x|y))+(~x&y),-2*(~y)-1,-2*(~y)-1,-x+(~x&y)+2*(x&y)-(~(x|y)),-2*(~y)-1,-2*(~y)-1,0.5521052,False,near: edit <= 3
+reorder terms,reorder terms/05,11068,failed,check,-3*(x&~y)+3*(x^y)+2*(x|~y)-(~x)-x-y+1,-(x&y),-(x&y),-y+2*(x|~y)+1-(~x)+3*(x^y)-x-3*(x&~y),-(x&y),-(~y)-1,0.050530687,False,near: edit <= 3
+reorder terms,reorder terms/05,33871,retained,check,(x&~y)+(~x&y)-(x^y)+(~(x|y))-(~(x^y)),-(x&y),-(x&y),(~x&y)-(x^y)+(x&~y)+(~(x|y))-(~(x^y)),-(x&y),-(x&y),0.8369216,True,exact
+reorder terms,reorder terms/06,4051,failed,discovery,2*(x|y)+(~x&y)-(x^y)+(~x)-(~(x&y))-1,2*y-1,2*y-1,-(~(x&y))-(x^y)+(~x)+2*(x|y)-1+(~x&y),2*y-1,-(~y),0.22420254,False,near: edit <= 3
+reorder terms,reorder terms/06,25095,retained,discovery,(x&y)+2*(x^y)-(x&~y)+(~(x^y))-(~y)-1,2*y-1,2*y-1,(x&y)+(~(x^y))-1-(~y)+2*(x^y)-(x&~y),2*y-1,2*y-1,0.56367755,True,exact
+reorder terms,reorder terms/07,13983,failed,check,x-2*(x^y)-(~(x|y))+(~x&y)+1,-2*(~(x&y)),-2*(~(x&y)),-2*(x^y)+x+(~x&y)+1-(~(x|y)),-2*(~(x&y)),(x&y)-2*(x|y)-1,0.403775,True,exact
+reorder terms,reorder terms/07,19334,retained,check,3*x-y+(x^y)-4*(x&~y)-2*(-1),-2*(~(x&y)),-2*(~(x&y)),3*x-y-2*(-1)-4*(x&~y)+(x^y),-2*(~(x&y)),-2*(~(x&y)),0.52123827,True,exact
+reorder terms,reorder terms/08,32486,failed,discovery,-2*x+2*(x|y)-(x^y)-(~(x|y))-(~x&y)+1,-(~y)+1,-(~y)+1,-(~x&y)+1-(x^y)-2*x+2*(x|y)-(~(x|y)),-(~y)+1,-3*(~x)-1,0.21618305,False,near: edit <= 3
+reorder terms,reorder terms/08,24917,retained,discovery,2*(~x)-2*(~(x&y))+x-(x&y)-(~(x|y))+1,-(~y)+1,-(~y)+1,x+2*(~x)-2*(~(x&y))-(~(x|y))-(x&y)+1,-(~y)+1,-(~y)+1,0.58969533,False,near: edit <= 3
+reorder terms,reorder terms/09,42891,failed,check,3*(~(x^y))-(x|~y)-(~x)-(~x|y)-x,-2*(x^y),-2*(x^y),-(x|~y)-(~x)-(~x|y)-x+3*(~(x^y)),-2*(x^y),-2*(~y),0.19943917,False,near: edit <= 3
+reorder terms,reorder terms/09,29763,retained,check,3*(~(x|y))-2*(~y)+(x|~y)-(~x)+1,-2*(x^y),-2*(x^y),3*(~(x|y))+(x|~y)-2*(~y)-(~x)+1,-2*(x^y),-2*(x^y),0.88791215,True,exact
+reorder terms,reorder terms/10,8821,failed,discovery,-(x^y)+2*(~(x|y))-(~x)-2*x-y,-4*(x|y)-1,-4*(x|y)-1,-(x^y)-y-2*x-(~x)+2*(~(x|y)),-4*(x|y)-1,-3*(~(x&y)),0.46942183,False,near: edit <= 3
+reorder terms,reorder terms/10,31132,retained,discovery,3*(~(x^y))-(x|~y)-(~x|y)-2*x-2*y,-4*(x|y)-1,-4*(x|y)-1,3*(~(x^y))-(~x|y)-(x|~y)-2*y-2*x,-4*(x|y)-1,-4*(x|y)-1,0.9315994,False,near: edit <= 3
+reorder terms,reorder terms/11,44718,failed,check,-2*(~x&y)+2*(~x)-(~(x&y))-x-y+1,-3*(x|y),-3*(x|y),1+2*(~x)-y-2*(~x&y)-x-(~(x&y)),-3*(x|y),-(x^y)-1,-0.03675647,False,near: edit <= 3
+reorder terms,reorder terms/11,51073,retained,check,-(x&~y)+3*(~(x|y))-(~x)-(~x|y)-x+1,-3*(x|y),-3*(x|y),-(x&~y)-(~x)-(~x|y)+3*(~(x|y))-x+1,-3*(x|y),-3*(x|y),0.5480871,False,near: edit <= 3
+reorder terms,reorder terms/12,16150,failed,discovery,-x-2*y+3*(x|y)-(x&~y)+2,-(~(x^y))+1,-(~(x^y))+1,-(x&~y)-2*y+2-x+3*(x|y),-(~(x^y))+1,-2*(~(x^y)),0.084763154,True,exact
+reorder terms,reorder terms/12,43615,retained,discovery,(~y)-(~x|y)+2*y-(x&y)+2,-(~(x^y))+1,-(~(x^y))+1,(~y)-(x&y)+2*y-(~x|y)+2,-(~(x^y))+1,-(~(x^y))+1,0.6422529,False,near: edit <= 3
+reorder terms,reorder terms/13,34058,failed,check,3*(~(x^y))+(~y)-2*(x|~y)-(~x)+1,-2*(x^y),-2*(x^y),-2*(x|~y)+3*(~(x^y))-(~x)+1+(~y),-2*(x^y),-2*(x^y)-1,0.21908547,True,exact
+reorder terms,reorder terms/13,47378,retained,check,(~y)+(x|~y)-2*(~(x&y))-x-(x&~y),-2*(x^y),-2*(x^y),-(x&~y)+(x|~y)-2*(~(x&y))+(~y)-x,-2*(x^y),2*(x&y)-2*(x|y),0.47900432,False,near: edit <= 3
+reorder terms,reorder terms/14,3333,failed,discovery,2*(~x|y)+2*x-3*(x&y)-(~x&y)+1,~y,~y,1-3*(x&y)+2*x-(~x&y)+2*(~x|y),~y,-(~(x^y))-1,0.11429069,True,exact
+reorder terms,reorder terms/14,36286,retained,discovery,(~x)+3*x-3*(x&y)-(x^y)-(x&~y),~y,~y,(~x)-(x&~y)+3*x-3*(x&y)-(x^y),~y,~y,0.7100211,False,near: edit <= 3
+reorder terms,reorder terms/15,7676,failed,check,2*(~y)-(x|~y)+y-(x&~y)-(~x&y)-1,~(x|y)-1,~(x|y)-1,-(x|~y)-(~x&y)-(x&~y)+y-1+2*(~y),~(x|y)-1,-3*(~y),0.09677169,False,near: edit <= 3
+reorder terms,reorder terms/15,27682,retained,check,(x|~y)-(~x)+(~x|y)-x-(x&y)-1,~(x|y)-1,~(x|y)-1,(~x|y)-x-(~x)+(x|~y)-(x&y)-1,~(x|y)-1,~(x|y)-1,0.73410535,False,near: edit <= 3
+reorder terms,reorder terms/16,38659,failed,discovery,-(~x)+2*(~(x&y))+(x|y)-2*(x&~y)+1,-(x|~y)-1,-(x|~y)-1,(x|y)-2*(x&~y)+1-(~x)+2*(~(x&y)),-(x|~y)-1,-x,0.2091661,True,exact
+reorder terms,reorder terms/16,25087,retained,discovery,y-2*(x|y)+2*(x^y)-(~x&y)-(~y)-1,-(x|~y)-1,-(x|~y)-1,-1+2*(x^y)-2*(x|y)-(~x&y)+y-(~y),-(x|~y)-1,-(x|~y)-1,0.65009356,False,near: edit <= 3
+reorder terms,reorder terms/17,44096,failed,check,-(~(x|y))+(x|~y)+2*(~x)-(~(x&y))+2,-(x&~y)+1,-(x&~y)+1,2*(~x)+2+(x|~y)-(~(x|y))-(~(x&y)),-(x&~y)+1,~(x^y)-1,0.16625354,True,exact
+reorder terms,reorder terms/17,6446,retained,check,2*(~(x^y))-3*(x|~y)+(~x)+2*x-y+1,-(x&~y)+1,-(x&~y)+1,(~x)-3*(x|~y)-y+1+2*(~(x^y))+2*x,-(x&~y)+1,-(x&~y)+1,0.6945382,False,near: edit <= 3
+reorder terms,reorder terms/18,19351,failed,discovery,3*(x^y)-4*(x&~y)+2*(x|~y)-(~x),y-1,y-1,2*(x|~y)-(~x)+3*(x^y)-4*(x&~y),y-1,-(~y)-1,0.30814403,False,near: renamed/reordered
+reorder terms,reorder terms/18,26761,retained,discovery,(x&~y)+(x^y)+2*(~x|y)-(~(x&y)),y-1,y-1,(x&~y)+(x^y)-(~(x&y))+2*(~x|y),y-1,y-1,0.76973265,False,near: edit <= 3
+reorder terms,reorder terms/19,35656,failed,check,(~x)-(~x|y)+y+1,-(x|~y),-(x|~y),y+1-(~x|y)+(~x),-(x|~y),-x,0.60714275,True,exact
+reorder terms,reorder terms/19,2177,retained,check,-x+y+(x&~y)+1,-(x|~y),-(x|~y),-x+1+y+(x&~y),-(x|~y),-(x|~y),0.9207584,True,exact

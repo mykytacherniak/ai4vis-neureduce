@@ -1,0 +1,21 @@
+Held-out rows 10885; overall accuracy 0.911
+  exact              n= 2767 (25.4%)  accuracy 0.966 [0.960, 0.973]  mean length 29.4
+  reordered terms    n=  157 (1.4%)  accuracy 0.911 [0.866, 0.949]  mean length 31.0
+  renamed/reordered  n= 1401 (12.9%)  accuracy 0.938 [0.925, 0.950]  mean length 28.8
+  edit 1             n= 2439 (22.4%)  accuracy 0.906 [0.894, 0.917]  mean length 29.3
+  edit 2             n= 2129 (19.6%)  accuracy 0.891 [0.878, 0.904]  mean length 29.4
+  edit 3             n=  545 (5.0%)  accuracy 0.866 [0.837, 0.895]  mean length 29.1
+  unseen             n= 1447 (13.3%)  accuracy 0.831 [0.811, 0.850]  mean length 31.2
+Length-decile-standardized accuracy (weights = unseen length distribution): overlap 0.920 vs unseen 0.831
+any_overlap    False   True  n_unseen  n_overlap
+len_bin                                         
+(5.999, 22.0]  0.772  0.869        92       1162
+(22.0, 25.0]   0.806  0.918       134       1108
+(25.0, 27.0]   0.912  0.949       125       1036
+(27.0, 28.0]   0.846  0.940        78        632
+(28.0, 30.0]   0.881  0.943       176       1243
+(30.0, 31.0]   0.870  0.962       115        714
+(31.0, 33.0]   0.845  0.941       245       1447
+(33.0, 34.0]   0.817  0.935        93        556
+(34.0, 36.0]   0.812  0.918       149        752
+(36.0, 64.0]   0.767  0.857       240        788

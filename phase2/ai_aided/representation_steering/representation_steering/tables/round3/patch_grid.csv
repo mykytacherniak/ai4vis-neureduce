@@ -1,0 +1,3433 @@
+row,cohort,stage,site,top_a,d_lo
+346,exploration,none,none,0,0.0
+346,exploration,embedding,a,0,0.0
+346,exploration,embedding,b,1,21.001842
+346,exploration,embedding,non,0,0.0
+346,exploration,after layer 1,a,0,8.182475
+346,exploration,after layer 1,b,1,13.7246685
+346,exploration,after layer 1,non,0,5.963848
+346,exploration,after layer 2,a,0,12.02938
+346,exploration,after layer 2,b,0,-1.596776
+346,exploration,after layer 2,non,0,0.8979902
+346,exploration,final,a,1,21.429981
+346,exploration,final,b,0,-3.2514124
+346,exploration,final,non,0,1.3274183
+2040,exploration,none,none,0,0.0
+2040,exploration,embedding,a,0,0.0
+2040,exploration,embedding,b,1,27.373302
+2040,exploration,embedding,non,0,0.0
+2040,exploration,after layer 1,a,0,14.12118
+2040,exploration,after layer 1,b,0,9.740799
+2040,exploration,after layer 1,non,0,2.667614
+2040,exploration,after layer 2,a,0,17.185812
+2040,exploration,after layer 2,b,0,-1.7739697
+2040,exploration,after layer 2,non,0,-0.40329552
+2040,exploration,final,a,1,27.331007
+2040,exploration,final,b,0,-1.8538704
+2040,exploration,final,non,0,1.3231878
+31044,exploration,none,none,0,0.0
+31044,exploration,embedding,a,0,0.0
+31044,exploration,embedding,b,1,24.559227
+31044,exploration,embedding,non,0,0.0
+31044,exploration,after layer 1,a,0,7.1274023
+31044,exploration,after layer 1,b,1,20.894882
+31044,exploration,after layer 1,non,0,1.6700296
+31044,exploration,after layer 2,a,0,12.325143
+31044,exploration,after layer 2,b,0,0.5138979
+31044,exploration,after layer 2,non,0,1.6309872
+31044,exploration,final,a,1,24.456242
+31044,exploration,final,b,0,0.9568558
+31044,exploration,final,non,0,4.8567295
+28524,exploration,none,none,0,0.0
+28524,exploration,embedding,a,0,0.0
+28524,exploration,embedding,b,1,25.831306
+28524,exploration,embedding,non,0,0.0
+28524,exploration,after layer 1,a,0,7.9800677
+28524,exploration,after layer 1,b,1,21.39222
+28524,exploration,after layer 1,non,0,2.830021
+28524,exploration,after layer 2,a,0,16.366869
+28524,exploration,after layer 2,b,0,2.553134
+28524,exploration,after layer 2,non,0,-0.22395706
+28524,exploration,final,a,1,26.50888
+28524,exploration,final,b,0,-0.14027882
+28524,exploration,final,non,0,0.0924263
+21327,exploration,none,none,0,0.0
+21327,exploration,embedding,a,0,0.0
+21327,exploration,embedding,b,1,26.019918
+21327,exploration,embedding,non,0,0.0
+21327,exploration,after layer 1,a,0,9.913906
+21327,exploration,after layer 1,b,1,17.583424
+21327,exploration,after layer 1,non,0,5.301876
+21327,exploration,after layer 2,a,1,18.845907
+21327,exploration,after layer 2,b,0,-1.6033955
+21327,exploration,after layer 2,non,0,-0.31181908
+21327,exploration,final,a,1,25.14662
+21327,exploration,final,b,0,-1.8684816
+21327,exploration,final,non,0,-0.10112476
+50116,exploration,none,none,0,0.0
+50116,exploration,embedding,a,0,0.0
+50116,exploration,embedding,b,1,28.913618
+50116,exploration,embedding,non,0,0.0
+50116,exploration,after layer 1,a,0,1.979248
+50116,exploration,after layer 1,b,1,17.17332
+50116,exploration,after layer 1,non,0,2.032364
+50116,exploration,after layer 2,a,0,17.649235
+50116,exploration,after layer 2,b,0,-1.2727318
+50116,exploration,after layer 2,non,0,0.15698528
+50116,exploration,final,a,1,29.348875
+50116,exploration,final,b,0,-1.3926134
+50116,exploration,final,non,0,2.801972
+45817,exploration,none,none,0,0.0
+45817,exploration,embedding,a,0,0.0
+45817,exploration,embedding,b,1,24.816107
+45817,exploration,embedding,non,0,0.0
+45817,exploration,after layer 1,a,0,7.040804
+45817,exploration,after layer 1,b,1,19.717552
+45817,exploration,after layer 1,non,0,5.5878334
+45817,exploration,after layer 2,a,0,17.207726
+45817,exploration,after layer 2,b,0,-0.6625147
+45817,exploration,after layer 2,non,0,-1.2361078
+45817,exploration,final,a,1,26.400372
+45817,exploration,final,b,0,-1.2834682
+45817,exploration,final,non,0,-0.90723324
+46015,exploration,none,none,0,0.0
+46015,exploration,embedding,a,0,0.0
+46015,exploration,embedding,b,1,14.646141
+46015,exploration,embedding,non,0,0.0
+46015,exploration,after layer 1,a,0,6.6016407
+46015,exploration,after layer 1,b,1,6.65728
+46015,exploration,after layer 1,non,0,-0.21264648
+46015,exploration,after layer 2,a,1,10.84553
+46015,exploration,after layer 2,b,0,-0.03208542
+46015,exploration,after layer 2,non,0,-0.7502241
+46015,exploration,final,a,1,17.102392
+46015,exploration,final,b,0,-0.763319
+46015,exploration,final,non,1,3.568822
+20716,exploration,none,none,0,0.0
+20716,exploration,embedding,a,0,0.0
+20716,exploration,embedding,b,1,18.983738
+20716,exploration,embedding,non,0,0.0
+20716,exploration,after layer 1,a,1,8.097091
+20716,exploration,after layer 1,b,1,8.719812
+20716,exploration,after layer 1,non,0,1.0080986
+20716,exploration,after layer 2,a,1,16.355553
+20716,exploration,after layer 2,b,0,1.2415304
+20716,exploration,after layer 2,non,0,0.6371021
+20716,exploration,final,a,1,11.826919
+20716,exploration,final,b,0,0.81727695
+20716,exploration,final,non,1,13.298226
+6048,exploration,none,none,0,0.0
+6048,exploration,embedding,a,0,0.0
+6048,exploration,embedding,b,1,26.683865
+6048,exploration,embedding,non,0,0.0
+6048,exploration,after layer 1,a,0,8.238974
+6048,exploration,after layer 1,b,1,8.892811
+6048,exploration,after layer 1,non,0,2.2241716
+6048,exploration,after layer 2,a,0,15.646471
+6048,exploration,after layer 2,b,0,-2.8484554
+6048,exploration,after layer 2,non,0,0.27159786
+6048,exploration,final,a,1,23.408981
+6048,exploration,final,b,0,-2.9493036
+6048,exploration,final,non,0,0.25779724
+45547,exploration,none,none,0,0.0
+45547,exploration,embedding,a,0,0.0
+45547,exploration,embedding,b,1,29.75071
+45547,exploration,embedding,non,0,0.0
+45547,exploration,after layer 1,a,0,10.299789
+45547,exploration,after layer 1,b,1,22.041431
+45547,exploration,after layer 1,non,0,-0.3935747
+45547,exploration,after layer 2,a,0,18.990875
+45547,exploration,after layer 2,b,0,-3.8990612
+45547,exploration,after layer 2,non,0,0.40254974
+45547,exploration,final,a,1,29.67329
+45547,exploration,final,b,0,-2.9156828
+45547,exploration,final,non,1,16.377415
+768,exploration,none,none,0,0.0
+768,exploration,embedding,a,0,0.0
+768,exploration,embedding,b,1,21.74469
+768,exploration,embedding,non,0,0.0
+768,exploration,after layer 1,a,0,7.5824785
+768,exploration,after layer 1,b,1,17.384537
+768,exploration,after layer 1,non,0,3.8830242
+768,exploration,after layer 2,a,0,12.376265
+768,exploration,after layer 2,b,0,0.9147806
+768,exploration,after layer 2,non,0,-0.10423565
+768,exploration,final,a,1,21.738144
+768,exploration,final,b,0,1.2374372
+768,exploration,final,non,1,6.3437757
+44140,exploration,none,none,0,0.0
+44140,exploration,embedding,a,0,0.0
+44140,exploration,embedding,b,1,22.19363
+44140,exploration,embedding,non,0,0.0
+44140,exploration,after layer 1,a,0,12.2107725
+44140,exploration,after layer 1,b,1,10.252789
+44140,exploration,after layer 1,non,0,0.17969894
+44140,exploration,after layer 2,a,0,16.049103
+44140,exploration,after layer 2,b,0,-2.7425508
+44140,exploration,after layer 2,non,0,0.61942005
+44140,exploration,final,a,1,20.834156
+44140,exploration,final,b,0,-3.3642254
+44140,exploration,final,non,0,1.0696115
+9604,exploration,none,none,0,0.0
+9604,exploration,embedding,a,0,0.0
+9604,exploration,embedding,b,1,22.50539
+9604,exploration,embedding,non,0,0.0
+9604,exploration,after layer 1,a,0,8.414957
+9604,exploration,after layer 1,b,1,16.923393
+9604,exploration,after layer 1,non,0,3.728364
+9604,exploration,after layer 2,a,0,13.968998
+9604,exploration,after layer 2,b,0,-0.12018776
+9604,exploration,after layer 2,non,0,-0.9133835
+9604,exploration,final,a,1,22.488434
+9604,exploration,final,b,0,-2.4794788
+9604,exploration,final,non,0,0.15394115
+833,exploration,none,none,0,0.0
+833,exploration,embedding,a,0,0.0
+833,exploration,embedding,b,1,29.013828
+833,exploration,embedding,non,0,0.0
+833,exploration,after layer 1,a,0,20.176731
+833,exploration,after layer 1,b,1,14.728066
+833,exploration,after layer 1,non,0,1.7310343
+833,exploration,after layer 2,a,1,25.024715
+833,exploration,after layer 2,b,0,-1.7868929
+833,exploration,after layer 2,non,0,1.741127
+833,exploration,final,a,1,29.139145
+833,exploration,final,b,0,-1.690342
+833,exploration,final,non,1,17.05986
+2938,exploration,none,none,0,0.0
+2938,exploration,embedding,a,0,0.0
+2938,exploration,embedding,b,1,15.427499
+2938,exploration,embedding,non,0,0.0
+2938,exploration,after layer 1,a,0,6.0277405
+2938,exploration,after layer 1,b,0,5.1807213
+2938,exploration,after layer 1,non,0,3.685811
+2938,exploration,after layer 2,a,0,9.540614
+2938,exploration,after layer 2,b,0,-1.4998426
+2938,exploration,after layer 2,non,0,1.2202997
+2938,exploration,final,a,1,15.636229
+2938,exploration,final,b,0,-1.4723349
+2938,exploration,final,non,0,0.76541615
+49235,exploration,none,none,0,0.0
+49235,exploration,embedding,a,0,0.0
+49235,exploration,embedding,b,1,26.326113
+49235,exploration,embedding,non,0,0.0
+49235,exploration,after layer 1,a,0,4.625146
+49235,exploration,after layer 1,b,0,7.5208817
+49235,exploration,after layer 1,non,0,3.2169018
+49235,exploration,after layer 2,a,0,15.322254
+49235,exploration,after layer 2,b,0,-4.029669
+49235,exploration,after layer 2,non,0,0.84178305
+49235,exploration,final,a,1,25.46902
+49235,exploration,final,b,0,-3.411889
+49235,exploration,final,non,0,1.4017115
+39779,exploration,none,none,0,0.0
+39779,exploration,embedding,a,0,0.0
+39779,exploration,embedding,b,1,23.495804
+39779,exploration,embedding,non,0,0.0
+39779,exploration,after layer 1,a,0,10.155777
+39779,exploration,after layer 1,b,0,8.700629
+39779,exploration,after layer 1,non,0,6.327772
+39779,exploration,after layer 2,a,0,18.306572
+39779,exploration,after layer 2,b,0,-0.5494127
+39779,exploration,after layer 2,non,0,0.8411789
+39779,exploration,final,a,1,25.832146
+39779,exploration,final,b,0,-0.85558605
+39779,exploration,final,non,0,2.4219646
+48913,exploration,none,none,0,0.0
+48913,exploration,embedding,a,0,0.0
+48913,exploration,embedding,b,1,18.702183
+48913,exploration,embedding,non,0,0.0
+48913,exploration,after layer 1,a,0,6.7490053
+48913,exploration,after layer 1,b,1,9.929989
+48913,exploration,after layer 1,non,1,2.9562912
+48913,exploration,after layer 2,a,1,13.348672
+48913,exploration,after layer 2,b,0,-3.1460228
+48913,exploration,after layer 2,non,0,-0.572814
+48913,exploration,final,a,1,17.331013
+48913,exploration,final,b,0,-3.3728552
+48913,exploration,final,non,1,0.32806492
+35271,exploration,none,none,0,0.0
+35271,exploration,embedding,a,0,0.0
+35271,exploration,embedding,b,1,30.425663
+35271,exploration,embedding,non,0,0.0
+35271,exploration,after layer 1,a,0,16.491613
+35271,exploration,after layer 1,b,1,22.345741
+35271,exploration,after layer 1,non,0,3.402007
+35271,exploration,after layer 2,a,1,27.04102
+35271,exploration,after layer 2,b,0,-1.4340668
+35271,exploration,after layer 2,non,0,0.44066048
+35271,exploration,final,a,1,30.861967
+35271,exploration,final,b,0,-1.876318
+35271,exploration,final,non,0,2.3801317
+3621,exploration,none,none,0,0.0
+3621,exploration,embedding,a,0,0.0
+3621,exploration,embedding,b,1,26.67403
+3621,exploration,embedding,non,0,0.0
+3621,exploration,after layer 1,a,0,6.222906
+3621,exploration,after layer 1,b,1,16.549498
+3621,exploration,after layer 1,non,0,2.349145
+3621,exploration,after layer 2,a,0,16.458366
+3621,exploration,after layer 2,b,0,0.1712246
+3621,exploration,after layer 2,non,0,-2.2798815
+3621,exploration,final,a,1,27.714378
+3621,exploration,final,b,0,-2.152052
+3621,exploration,final,non,0,0.47289085
+1132,exploration,none,none,0,0.0
+1132,exploration,embedding,a,0,0.0
+1132,exploration,embedding,b,1,32.92462
+1132,exploration,embedding,non,0,0.0
+1132,exploration,after layer 1,a,0,16.94602
+1132,exploration,after layer 1,b,1,28.389027
+1132,exploration,after layer 1,non,0,0.3527546
+1132,exploration,after layer 2,a,0,21.567318
+1132,exploration,after layer 2,b,0,0.51097584
+1132,exploration,after layer 2,non,0,0.33409786
+1132,exploration,final,a,1,32.96141
+1132,exploration,final,b,0,-0.50115967
+1132,exploration,final,non,0,1.6785583
+17241,exploration,none,none,0,0.0
+17241,exploration,embedding,a,0,0.0
+17241,exploration,embedding,b,1,31.16324
+17241,exploration,embedding,non,0,0.0
+17241,exploration,after layer 1,a,0,5.7219467
+17241,exploration,after layer 1,b,1,25.428389
+17241,exploration,after layer 1,non,0,0.40855312
+17241,exploration,after layer 2,a,0,16.750109
+17241,exploration,after layer 2,b,0,0.7617521
+17241,exploration,after layer 2,non,0,-0.12373257
+17241,exploration,final,a,1,31.699427
+17241,exploration,final,b,0,-0.88021183
+17241,exploration,final,non,0,3.975175
+39734,exploration,none,none,0,0.0
+39734,exploration,embedding,a,0,0.0
+39734,exploration,embedding,b,1,23.346693
+39734,exploration,embedding,non,0,0.0
+39734,exploration,after layer 1,a,0,14.827585
+39734,exploration,after layer 1,b,1,17.349825
+39734,exploration,after layer 1,non,0,1.3683853
+39734,exploration,after layer 2,a,1,19.990969
+39734,exploration,after layer 2,b,0,-0.6129255
+39734,exploration,after layer 2,non,0,0.054935932
+39734,exploration,final,a,1,24.75744
+39734,exploration,final,b,0,-1.2423267
+39734,exploration,final,non,0,0.8484931
+50809,exploration,none,none,0,0.0
+50809,exploration,embedding,a,0,0.0
+50809,exploration,embedding,b,1,20.151403
+50809,exploration,embedding,non,0,0.0
+50809,exploration,after layer 1,a,0,8.566003
+50809,exploration,after layer 1,b,1,9.420772
+50809,exploration,after layer 1,non,0,2.8552084
+50809,exploration,after layer 2,a,0,13.468957
+50809,exploration,after layer 2,b,0,-1.9321699
+50809,exploration,after layer 2,non,0,0.7894697
+50809,exploration,final,a,1,20.79425
+50809,exploration,final,b,0,-2.815487
+50809,exploration,final,non,0,3.3009853
+38234,exploration,none,none,0,0.0
+38234,exploration,embedding,a,0,0.0
+38234,exploration,embedding,b,1,16.224644
+38234,exploration,embedding,non,0,0.0
+38234,exploration,after layer 1,a,0,6.0547523
+38234,exploration,after layer 1,b,1,10.609883
+38234,exploration,after layer 1,non,0,3.2783775
+38234,exploration,after layer 2,a,1,11.536649
+38234,exploration,after layer 2,b,0,0.484128
+38234,exploration,after layer 2,non,0,0.42784882
+38234,exploration,final,a,1,16.419838
+38234,exploration,final,b,0,-0.30551243
+38234,exploration,final,non,1,5.7334623
+46275,exploration,none,none,0,0.0
+46275,exploration,embedding,a,0,0.0
+46275,exploration,embedding,b,1,26.53172
+46275,exploration,embedding,non,0,0.0
+46275,exploration,after layer 1,a,0,5.192383
+46275,exploration,after layer 1,b,0,10.767954
+46275,exploration,after layer 1,non,0,3.3402767
+46275,exploration,after layer 2,a,0,15.407062
+46275,exploration,after layer 2,b,0,-1.6412182
+46275,exploration,after layer 2,non,0,-0.6052809
+46275,exploration,final,a,1,26.57976
+46275,exploration,final,b,0,-1.5803165
+46275,exploration,final,non,0,0.2741928
+13031,exploration,none,none,0,0.0
+13031,exploration,embedding,a,0,0.0
+13031,exploration,embedding,b,1,20.77699
+13031,exploration,embedding,non,0,0.0
+13031,exploration,after layer 1,a,0,7.975417
+13031,exploration,after layer 1,b,0,4.1489763
+13031,exploration,after layer 1,non,0,3.0625815
+13031,exploration,after layer 2,a,1,15.713189
+13031,exploration,after layer 2,b,0,-0.5918045
+13031,exploration,after layer 2,non,0,1.4018106
+13031,exploration,final,a,1,18.397604
+13031,exploration,final,b,0,-1.1557102
+13031,exploration,final,non,0,3.880334
+47105,exploration,none,none,0,0.0
+47105,exploration,embedding,a,0,0.0
+47105,exploration,embedding,b,1,27.213295
+47105,exploration,embedding,non,0,0.0
+47105,exploration,after layer 1,a,0,13.549818
+47105,exploration,after layer 1,b,1,22.202251
+47105,exploration,after layer 1,non,0,7.7821293
+47105,exploration,after layer 2,a,0,20.915886
+47105,exploration,after layer 2,b,0,-3.6836786
+47105,exploration,after layer 2,non,0,-1.2062969
+47105,exploration,final,a,1,28.39007
+47105,exploration,final,b,0,-2.328106
+47105,exploration,final,non,0,-0.39076233
+47504,exploration,none,none,0,0.0
+47504,exploration,embedding,a,0,0.0
+47504,exploration,embedding,b,1,20.987705
+47504,exploration,embedding,non,0,0.0
+47504,exploration,after layer 1,a,0,4.178091
+47504,exploration,after layer 1,b,1,11.540225
+47504,exploration,after layer 1,non,0,4.4540806
+47504,exploration,after layer 2,a,0,11.038139
+47504,exploration,after layer 2,b,0,-0.7106972
+47504,exploration,after layer 2,non,0,0.19983387
+47504,exploration,final,a,1,22.373466
+47504,exploration,final,b,0,-1.3165507
+47504,exploration,final,non,0,0.8106613
+53006,exploration,none,none,0,0.0
+53006,exploration,embedding,a,0,0.0
+53006,exploration,embedding,b,1,24.067932
+53006,exploration,embedding,non,0,0.0
+53006,exploration,after layer 1,a,0,6.0029583
+53006,exploration,after layer 1,b,0,9.150328
+53006,exploration,after layer 1,non,0,1.0485668
+53006,exploration,after layer 2,a,0,11.388582
+53006,exploration,after layer 2,b,0,-0.1648426
+53006,exploration,after layer 2,non,0,-0.4854107
+53006,exploration,final,a,1,24.555305
+53006,exploration,final,b,0,-0.58351994
+53006,exploration,final,non,0,0.3174181
+8275,exploration,none,none,0,0.0
+8275,exploration,embedding,a,0,0.0
+8275,exploration,embedding,b,1,14.310732
+8275,exploration,embedding,non,0,0.0
+8275,exploration,after layer 1,a,0,3.4150658
+8275,exploration,after layer 1,b,1,8.915988
+8275,exploration,after layer 1,non,0,1.9026814
+8275,exploration,after layer 2,a,1,10.556124
+8275,exploration,after layer 2,b,0,-0.5342941
+8275,exploration,after layer 2,non,0,0.46733665
+8275,exploration,final,a,1,14.470651
+8275,exploration,final,b,0,0.50593376
+8275,exploration,final,non,1,2.1883373
+17555,exploration,none,none,0,0.0
+17555,exploration,embedding,a,0,0.0
+17555,exploration,embedding,b,1,17.087997
+17555,exploration,embedding,non,0,0.0
+17555,exploration,after layer 1,a,0,4.396925
+17555,exploration,after layer 1,b,0,4.176654
+17555,exploration,after layer 1,non,0,2.2677708
+17555,exploration,after layer 2,a,1,11.065876
+17555,exploration,after layer 2,b,0,-1.6911306
+17555,exploration,after layer 2,non,0,-0.9915261
+17555,exploration,final,a,1,16.14788
+17555,exploration,final,b,0,-1.3988061
+17555,exploration,final,non,0,1.6785088
+18310,exploration,none,none,0,0.0
+18310,exploration,embedding,a,0,0.0
+18310,exploration,embedding,b,1,24.133512
+18310,exploration,embedding,non,0,0.0
+18310,exploration,after layer 1,a,0,6.893174
+18310,exploration,after layer 1,b,1,12.768708
+18310,exploration,after layer 1,non,0,0.34318542
+18310,exploration,after layer 2,a,0,10.818624
+18310,exploration,after layer 2,b,0,1.7260456
+18310,exploration,after layer 2,non,0,-0.03933239
+18310,exploration,final,a,1,23.78161
+18310,exploration,final,b,0,-0.29809284
+18310,exploration,final,non,0,2.7240515
+29501,exploration,none,none,0,0.0
+29501,exploration,embedding,a,0,0.0
+29501,exploration,embedding,b,1,26.519073
+29501,exploration,embedding,non,0,0.0
+29501,exploration,after layer 1,a,1,22.731293
+29501,exploration,after layer 1,b,1,18.238173
+29501,exploration,after layer 1,non,0,5.9938254
+29501,exploration,after layer 2,a,1,23.104458
+29501,exploration,after layer 2,b,0,-3.627809
+29501,exploration,after layer 2,non,0,1.3119397
+29501,exploration,final,a,1,26.370611
+29501,exploration,final,b,0,-2.6710935
+29501,exploration,final,non,0,3.9781718
+49507,exploration,none,none,0,0.0
+49507,exploration,embedding,a,0,0.0
+49507,exploration,embedding,b,1,17.442146
+49507,exploration,embedding,non,0,0.0
+49507,exploration,after layer 1,a,0,1.5925093
+49507,exploration,after layer 1,b,1,14.89032
+49507,exploration,after layer 1,non,0,1.3505883
+49507,exploration,after layer 2,a,0,6.9544325
+49507,exploration,after layer 2,b,0,-0.19464827
+49507,exploration,after layer 2,non,0,-0.1547885
+49507,exploration,final,a,0,15.3476925
+49507,exploration,final,b,0,-1.8556075
+49507,exploration,final,non,0,-0.43554163
+46006,exploration,none,none,0,0.0
+46006,exploration,embedding,a,0,0.0
+46006,exploration,embedding,b,1,19.339796
+46006,exploration,embedding,non,0,0.0
+46006,exploration,after layer 1,a,0,5.029501
+46006,exploration,after layer 1,b,1,14.699469
+46006,exploration,after layer 1,non,1,3.7383547
+46006,exploration,after layer 2,a,1,13.175715
+46006,exploration,after layer 2,b,0,-0.072021484
+46006,exploration,after layer 2,non,0,0.22009754
+46006,exploration,final,a,1,18.68177
+46006,exploration,final,b,0,-0.8261461
+46006,exploration,final,non,0,0.81543446
+18912,exploration,none,none,0,0.0
+18912,exploration,embedding,a,0,0.0
+18912,exploration,embedding,b,1,24.085127
+18912,exploration,embedding,non,0,0.0
+18912,exploration,after layer 1,a,0,4.249502
+18912,exploration,after layer 1,b,1,20.317322
+18912,exploration,after layer 1,non,0,3.700858
+18912,exploration,after layer 2,a,0,17.08081
+18912,exploration,after layer 2,b,0,-2.5789948
+18912,exploration,after layer 2,non,0,-0.009958267
+18912,exploration,final,a,1,23.826654
+18912,exploration,final,b,0,-2.6039171
+18912,exploration,final,non,0,0.02876854
+29455,exploration,none,none,0,0.0
+29455,exploration,embedding,a,0,0.0
+29455,exploration,embedding,b,1,22.795147
+29455,exploration,embedding,non,0,0.0
+29455,exploration,after layer 1,a,0,10.4402075
+29455,exploration,after layer 1,b,1,8.671883
+29455,exploration,after layer 1,non,0,2.389491
+29455,exploration,after layer 2,a,0,15.921289
+29455,exploration,after layer 2,b,0,-3.3377724
+29455,exploration,after layer 2,non,0,0.28874302
+29455,exploration,final,a,1,22.301825
+29455,exploration,final,b,0,-1.9469748
+29455,exploration,final,non,0,1.552619
+49218,exploration,none,none,0,0.0
+49218,exploration,embedding,a,0,0.0
+49218,exploration,embedding,b,1,24.566893
+49218,exploration,embedding,non,0,0.0
+49218,exploration,after layer 1,a,0,6.582259
+49218,exploration,after layer 1,b,1,19.985485
+49218,exploration,after layer 1,non,0,1.2506866
+49218,exploration,after layer 2,a,0,14.185111
+49218,exploration,after layer 2,b,0,-0.18112373
+49218,exploration,after layer 2,non,0,-1.7878418
+49218,exploration,final,a,1,24.29171
+49218,exploration,final,b,0,-0.63881207
+49218,exploration,final,non,0,-0.71559143
+22474,exploration,none,none,0,0.0
+22474,exploration,embedding,a,0,0.0
+22474,exploration,embedding,b,1,25.812174
+22474,exploration,embedding,non,0,0.0
+22474,exploration,after layer 1,a,0,11.162786
+22474,exploration,after layer 1,b,0,8.619458
+22474,exploration,after layer 1,non,0,3.6875563
+22474,exploration,after layer 2,a,0,14.601013
+22474,exploration,after layer 2,b,0,-0.7732544
+22474,exploration,after layer 2,non,0,0.42603874
+22474,exploration,final,a,1,25.9206
+22474,exploration,final,b,0,-1.6516724
+22474,exploration,final,non,0,4.935852
+50398,exploration,none,none,0,0.0
+50398,exploration,embedding,a,0,0.0
+50398,exploration,embedding,b,1,15.990488
+50398,exploration,embedding,non,0,0.0
+50398,exploration,after layer 1,a,0,3.2696834
+50398,exploration,after layer 1,b,1,9.030254
+50398,exploration,after layer 1,non,0,2.2798104
+50398,exploration,after layer 2,a,1,8.485701
+50398,exploration,after layer 2,b,0,-0.44971895
+50398,exploration,after layer 2,non,0,2.392815
+50398,exploration,final,a,1,11.345079
+50398,exploration,final,b,0,-0.40968847
+50398,exploration,final,non,1,6.9412637
+14562,exploration,none,none,0,0.0
+14562,exploration,embedding,a,0,0.0
+14562,exploration,embedding,b,1,27.512539
+14562,exploration,embedding,non,0,0.0
+14562,exploration,after layer 1,a,0,9.462298
+14562,exploration,after layer 1,b,1,20.633307
+14562,exploration,after layer 1,non,0,4.990555
+14562,exploration,after layer 2,a,0,15.607775
+14562,exploration,after layer 2,b,0,0.97904396
+14562,exploration,after layer 2,non,0,0.7845316
+14562,exploration,final,a,1,27.493744
+14562,exploration,final,b,0,-1.2826414
+14562,exploration,final,non,0,2.619071
+1880,exploration,none,none,0,0.0
+1880,exploration,embedding,a,0,0.0
+1880,exploration,embedding,b,1,20.077213
+1880,exploration,embedding,non,0,0.0
+1880,exploration,after layer 1,a,0,11.775446
+1880,exploration,after layer 1,b,1,11.423015
+1880,exploration,after layer 1,non,0,3.2186785
+1880,exploration,after layer 2,a,1,18.52509
+1880,exploration,after layer 2,b,0,-0.13915539
+1880,exploration,after layer 2,non,0,0.552865
+1880,exploration,final,a,1,22.260975
+1880,exploration,final,b,0,-0.512064
+1880,exploration,final,non,1,7.356902
+431,exploration,none,none,0,0.0
+431,exploration,embedding,a,0,0.0
+431,exploration,embedding,b,1,18.008781
+431,exploration,embedding,non,0,0.0
+431,exploration,after layer 1,a,0,4.697851
+431,exploration,after layer 1,b,1,10.594712
+431,exploration,after layer 1,non,0,1.3935223
+431,exploration,after layer 2,a,1,12.212364
+431,exploration,after layer 2,b,0,-0.607213
+431,exploration,after layer 2,non,0,-2.4954853
+431,exploration,final,a,1,17.688389
+431,exploration,final,b,0,-1.1798258
+431,exploration,final,non,0,-0.37084675
+25626,exploration,none,none,0,0.0
+25626,exploration,embedding,a,0,0.0
+25626,exploration,embedding,b,1,13.868226
+25626,exploration,embedding,non,0,0.0
+25626,exploration,after layer 1,a,0,1.8361807
+25626,exploration,after layer 1,b,1,7.041349
+25626,exploration,after layer 1,non,0,2.4255576
+25626,exploration,after layer 2,a,0,7.116401
+25626,exploration,after layer 2,b,0,-2.3008265
+25626,exploration,after layer 2,non,0,-0.5452118
+25626,exploration,final,a,1,14.449741
+25626,exploration,final,b,0,-0.6408086
+25626,exploration,final,non,0,0.32279253
+31853,exploration,none,none,0,0.0
+31853,exploration,embedding,a,0,0.0
+31853,exploration,embedding,b,1,13.102176
+31853,exploration,embedding,non,0,0.0
+31853,exploration,after layer 1,a,0,3.569727
+31853,exploration,after layer 1,b,1,4.10886
+31853,exploration,after layer 1,non,0,1.3491774
+31853,exploration,after layer 2,a,1,7.793789
+31853,exploration,after layer 2,b,0,-0.4117117
+31853,exploration,after layer 2,non,0,0.35811043
+31853,exploration,final,a,1,9.997475
+31853,exploration,final,b,0,-0.29215717
+31853,exploration,final,non,1,3.7567873
+48753,exploration,none,none,0,0.0
+48753,exploration,embedding,a,0,0.0
+48753,exploration,embedding,b,1,18.879623
+48753,exploration,embedding,non,0,0.0
+48753,exploration,after layer 1,a,1,10.615703
+48753,exploration,after layer 1,b,1,13.740831
+48753,exploration,after layer 1,non,1,5.1709595
+48753,exploration,after layer 2,a,1,15.730021
+48753,exploration,after layer 2,b,0,-0.6491976
+48753,exploration,after layer 2,non,0,-0.17442417
+48753,exploration,final,a,1,19.806097
+48753,exploration,final,b,0,-2.1394424
+48753,exploration,final,non,1,5.3389444
+7955,exploration,none,none,0,0.0
+7955,exploration,embedding,a,0,0.0
+7955,exploration,embedding,b,1,21.255173
+7955,exploration,embedding,non,0,0.0
+7955,exploration,after layer 1,a,1,9.182299
+7955,exploration,after layer 1,b,1,13.539382
+7955,exploration,after layer 1,non,1,3.5043793
+7955,exploration,after layer 2,a,1,14.324377
+7955,exploration,after layer 2,b,1,3.672472
+7955,exploration,after layer 2,non,0,0.38243866
+7955,exploration,final,a,1,20.682238
+7955,exploration,final,b,0,-0.21050835
+7955,exploration,final,non,0,2.5574484
+9812,exploration,none,none,0,0.0
+9812,exploration,embedding,a,0,0.0
+9812,exploration,embedding,b,1,19.160336
+9812,exploration,embedding,non,0,0.0
+9812,exploration,after layer 1,a,0,8.152964
+9812,exploration,after layer 1,b,1,10.631804
+9812,exploration,after layer 1,non,0,4.325923
+9812,exploration,after layer 2,a,1,13.354205
+9812,exploration,after layer 2,b,0,1.3940668
+9812,exploration,after layer 2,non,0,-0.1479044
+9812,exploration,final,a,1,18.6908
+9812,exploration,final,b,0,-0.27218437
+9812,exploration,final,non,0,3.363782
+50422,exploration,none,none,0,0.0
+50422,exploration,embedding,a,0,0.0
+50422,exploration,embedding,b,1,29.796486
+50422,exploration,embedding,non,0,0.0
+50422,exploration,after layer 1,a,0,13.144068
+50422,exploration,after layer 1,b,1,16.784477
+50422,exploration,after layer 1,non,0,5.910858
+50422,exploration,after layer 2,a,1,24.320187
+50422,exploration,after layer 2,b,0,-6.1222153
+50422,exploration,after layer 2,non,0,0.6039238
+50422,exploration,final,a,1,29.289373
+50422,exploration,final,b,0,-4.523361
+50422,exploration,final,non,0,0.3038664
+50808,exploration,none,none,0,0.0
+50808,exploration,embedding,a,0,0.0
+50808,exploration,embedding,b,1,21.943754
+50808,exploration,embedding,non,0,0.0
+50808,exploration,after layer 1,a,0,7.8486414
+50808,exploration,after layer 1,b,0,3.7307606
+50808,exploration,after layer 1,non,0,0.25854492
+50808,exploration,after layer 2,a,0,13.235162
+50808,exploration,after layer 2,b,0,0.35908604
+50808,exploration,after layer 2,non,0,2.5537596
+50808,exploration,final,a,1,25.836502
+50808,exploration,final,b,0,0.80288315
+50808,exploration,final,non,0,5.7335873
+52921,exploration,none,none,0,0.0
+52921,exploration,embedding,a,0,0.0
+52921,exploration,embedding,b,1,19.106274
+52921,exploration,embedding,non,0,0.0
+52921,exploration,after layer 1,a,0,7.4430885
+52921,exploration,after layer 1,b,0,8.9555
+52921,exploration,after layer 1,non,0,1.8692751
+52921,exploration,after layer 2,a,0,10.35124
+52921,exploration,after layer 2,b,0,-2.8101082
+52921,exploration,after layer 2,non,0,0.38271618
+52921,exploration,final,a,1,18.4105
+52921,exploration,final,b,0,-3.0638828
+52921,exploration,final,non,0,-0.22144127
+10298,exploration,none,none,0,0.0
+10298,exploration,embedding,a,0,0.0
+10298,exploration,embedding,b,1,26.197435
+10298,exploration,embedding,non,0,0.0
+10298,exploration,after layer 1,a,0,6.623414
+10298,exploration,after layer 1,b,1,18.003637
+10298,exploration,after layer 1,non,0,3.3027935
+10298,exploration,after layer 2,a,0,13.18647
+10298,exploration,after layer 2,b,0,0.26329803
+10298,exploration,after layer 2,non,0,0.38819695
+10298,exploration,final,a,1,26.212093
+10298,exploration,final,b,0,-0.7281952
+10298,exploration,final,non,0,3.114334
+17707,exploration,none,none,0,0.0
+17707,exploration,embedding,a,0,0.0
+17707,exploration,embedding,b,1,27.253042
+17707,exploration,embedding,non,0,0.0
+17707,exploration,after layer 1,a,0,8.991579
+17707,exploration,after layer 1,b,1,17.707249
+17707,exploration,after layer 1,non,0,3.8512459
+17707,exploration,after layer 2,a,0,14.135708
+17707,exploration,after layer 2,b,0,-2.51931
+17707,exploration,after layer 2,non,0,0.23082829
+17707,exploration,final,a,1,27.034065
+17707,exploration,final,b,0,-2.571682
+17707,exploration,final,non,0,0.24353981
+31262,exploration,none,none,0,0.0
+31262,exploration,embedding,a,0,0.0
+31262,exploration,embedding,b,1,25.818575
+31262,exploration,embedding,non,0,0.0
+31262,exploration,after layer 1,a,0,5.8787813
+31262,exploration,after layer 1,b,1,17.988878
+31262,exploration,after layer 1,non,0,1.5392475
+31262,exploration,after layer 2,a,0,9.213005
+31262,exploration,after layer 2,b,0,0.04467964
+31262,exploration,after layer 2,non,0,-0.5535965
+31262,exploration,final,a,1,25.635347
+31262,exploration,final,b,0,-1.3028107
+31262,exploration,final,non,0,0.23837376
+35790,exploration,none,none,0,0.0
+35790,exploration,embedding,a,0,0.0
+35790,exploration,embedding,b,1,15.06109
+35790,exploration,embedding,non,0,0.0
+35790,exploration,after layer 1,a,0,4.19218
+35790,exploration,after layer 1,b,1,6.511748
+35790,exploration,after layer 1,non,0,3.1962357
+35790,exploration,after layer 2,a,0,6.6865497
+35790,exploration,after layer 2,b,0,-0.43583918
+35790,exploration,after layer 2,non,0,-0.09303951
+35790,exploration,final,a,1,14.957642
+35790,exploration,final,b,0,-0.96488667
+35790,exploration,final,non,1,7.611774
+31541,exploration,none,none,0,0.0
+31541,exploration,embedding,a,0,0.0
+31541,exploration,embedding,b,1,20.630175
+31541,exploration,embedding,non,0,0.0
+31541,exploration,after layer 1,a,0,5.489168
+31541,exploration,after layer 1,b,1,14.757981
+31541,exploration,after layer 1,non,0,3.0958385
+31541,exploration,after layer 2,a,1,15.567701
+31541,exploration,after layer 2,b,0,-0.7190914
+31541,exploration,after layer 2,non,0,0.051436424
+31541,exploration,final,a,1,21.397562
+31541,exploration,final,b,0,-0.8679447
+31541,exploration,final,non,1,5.3780117
+39594,exploration,none,none,0,0.0
+39594,exploration,embedding,a,0,0.0
+39594,exploration,embedding,b,1,10.385489
+39594,exploration,embedding,non,0,0.0
+39594,exploration,after layer 1,a,0,0.32673168
+39594,exploration,after layer 1,b,1,4.8483477
+39594,exploration,after layer 1,non,1,2.3506155
+39594,exploration,after layer 2,a,1,4.388171
+39594,exploration,after layer 2,b,1,1.3371105
+39594,exploration,after layer 2,non,0,0.022083282
+39594,exploration,final,a,1,11.093872
+39594,exploration,final,b,0,0.7760248
+39594,exploration,final,non,1,2.125331
+51061,exploration,none,none,0,0.0
+51061,exploration,embedding,a,0,0.0
+51061,exploration,embedding,b,1,16.720638
+51061,exploration,embedding,non,0,0.0
+51061,exploration,after layer 1,a,0,3.463253
+51061,exploration,after layer 1,b,1,10.173371
+51061,exploration,after layer 1,non,1,5.6064224
+51061,exploration,after layer 2,a,1,10.817291
+51061,exploration,after layer 2,b,1,2.5314178
+51061,exploration,after layer 2,non,0,-1.4908304
+51061,exploration,final,a,1,19.01412
+51061,exploration,final,b,0,-0.184268
+51061,exploration,final,non,1,7.3078537
+50734,exploration,none,none,0,0.0
+50734,exploration,embedding,a,0,0.0
+50734,exploration,embedding,b,1,25.038177
+50734,exploration,embedding,non,0,0.0
+50734,exploration,after layer 1,a,0,7.56057
+50734,exploration,after layer 1,b,1,17.721786
+50734,exploration,after layer 1,non,0,2.500369
+50734,exploration,after layer 2,a,0,15.066148
+50734,exploration,after layer 2,b,0,-3.8213377
+50734,exploration,after layer 2,non,0,-0.08046055
+50734,exploration,final,a,1,23.702993
+50734,exploration,final,b,0,-3.3429651
+50734,exploration,final,non,0,0.16279793
+23845,exploration,none,none,0,0.0
+23845,exploration,embedding,a,0,0.0
+23845,exploration,embedding,b,1,15.19517
+23845,exploration,embedding,non,0,0.0
+23845,exploration,after layer 1,a,0,9.010354
+23845,exploration,after layer 1,b,0,1.7740917
+23845,exploration,after layer 1,non,0,3.6931562
+23845,exploration,after layer 2,a,0,8.02062
+23845,exploration,after layer 2,b,0,-1.0574594
+23845,exploration,after layer 2,non,0,5.7077665
+23845,exploration,final,a,1,8.112803
+23845,exploration,final,b,0,-0.82378006
+23845,exploration,final,non,1,8.655449
+49840,exploration,none,none,0,0.0
+49840,exploration,embedding,a,0,0.0
+49840,exploration,embedding,b,1,16.183115
+49840,exploration,embedding,non,0,0.0
+49840,exploration,after layer 1,a,0,2.649105
+49840,exploration,after layer 1,b,0,8.277735
+49840,exploration,after layer 1,non,0,0.49811554
+49840,exploration,after layer 2,a,0,7.449819
+49840,exploration,after layer 2,b,0,0.11028004
+49840,exploration,after layer 2,non,0,-0.025209427
+49840,exploration,final,a,0,13.33778
+49840,exploration,final,b,0,-0.079431534
+49840,exploration,final,non,0,2.6460366
+12947,exploration,none,none,0,0.0
+12947,exploration,embedding,a,0,0.0
+12947,exploration,embedding,b,1,25.626017
+12947,exploration,embedding,non,0,0.0
+12947,exploration,after layer 1,a,0,7.600774
+12947,exploration,after layer 1,b,1,16.265789
+12947,exploration,after layer 1,non,0,4.6078844
+12947,exploration,after layer 2,a,0,13.943623
+12947,exploration,after layer 2,b,0,-2.102192
+12947,exploration,after layer 2,non,0,-0.04169178
+12947,exploration,final,a,1,26.72784
+12947,exploration,final,b,0,-3.0915442
+12947,exploration,final,non,0,7.456047
+4103,replication,none,none,0,0.0
+4103,replication,embedding,a,0,0.0
+4103,replication,embedding,b,1,27.690025
+4103,replication,embedding,non,0,0.0
+4103,replication,after layer 1,a,0,0.25710487
+4103,replication,after layer 1,b,1,22.559063
+4103,replication,after layer 1,non,0,4.083577
+4103,replication,after layer 2,a,0,20.99722
+4103,replication,after layer 2,b,0,-1.5427628
+4103,replication,after layer 2,non,0,-0.9463978
+4103,replication,final,a,1,27.288023
+4103,replication,final,b,0,-2.1818552
+4103,replication,final,non,0,3.753417
+5370,replication,none,none,0,0.0
+5370,replication,embedding,a,0,0.0
+5370,replication,embedding,b,1,21.437843
+5370,replication,embedding,non,0,0.0
+5370,replication,after layer 1,a,0,5.7999945
+5370,replication,after layer 1,b,1,15.074474
+5370,replication,after layer 1,non,0,1.0173874
+5370,replication,after layer 2,a,1,14.755453
+5370,replication,after layer 2,b,0,-1.5762558
+5370,replication,after layer 2,non,0,0.19800997
+5370,replication,final,a,1,21.561253
+5370,replication,final,b,0,-1.2946444
+5370,replication,final,non,0,1.1080322
+789,replication,none,none,0,0.0
+789,replication,embedding,a,0,0.0
+789,replication,embedding,b,1,22.677408
+789,replication,embedding,non,0,0.0
+789,replication,after layer 1,a,0,9.690158
+789,replication,after layer 1,b,1,17.21105
+789,replication,after layer 1,non,0,5.5490036
+789,replication,after layer 2,a,1,18.096703
+789,replication,after layer 2,b,0,-3.7176065
+789,replication,after layer 2,non,0,0.6793642
+789,replication,final,a,1,22.122063
+789,replication,final,b,0,-3.9382305
+789,replication,final,non,0,1.2952538
+7468,replication,none,none,0,0.0
+7468,replication,embedding,a,0,0.0
+7468,replication,embedding,b,1,23.462893
+7468,replication,embedding,non,0,0.0
+7468,replication,after layer 1,a,0,11.698513
+7468,replication,after layer 1,b,1,13.132408
+7468,replication,after layer 1,non,0,3.986045
+7468,replication,after layer 2,a,0,17.711586
+7468,replication,after layer 2,b,0,1.5979147
+7468,replication,after layer 2,non,0,0.28148174
+7468,replication,final,a,1,25.19405
+7468,replication,final,b,0,-0.9335413
+7468,replication,final,non,1,10.550734
+26298,replication,none,none,0,0.0
+26298,replication,embedding,a,0,0.0
+26298,replication,embedding,b,1,21.612133
+26298,replication,embedding,non,0,0.0
+26298,replication,after layer 1,a,0,10.549412
+26298,replication,after layer 1,b,1,17.596199
+26298,replication,after layer 1,non,0,5.093918
+26298,replication,after layer 2,a,0,14.764455
+26298,replication,after layer 2,b,0,-1.6700611
+26298,replication,after layer 2,non,0,1.0618649
+26298,replication,final,a,1,21.684328
+26298,replication,final,b,0,-2.823269
+26298,replication,final,non,0,-0.13280869
+44422,replication,none,none,0,0.0
+44422,replication,embedding,a,0,0.0
+44422,replication,embedding,b,1,27.304535
+44422,replication,embedding,non,0,0.0
+44422,replication,after layer 1,a,0,10.969648
+44422,replication,after layer 1,b,1,21.806622
+44422,replication,after layer 1,non,0,3.3387022
+44422,replication,after layer 2,a,0,19.077126
+44422,replication,after layer 2,b,0,2.315755
+44422,replication,after layer 2,non,0,-0.18019533
+44422,replication,final,a,1,27.247818
+44422,replication,final,b,0,-1.5598288
+44422,replication,final,non,0,0.149436
+49987,replication,none,none,0,0.0
+49987,replication,embedding,a,0,0.0
+49987,replication,embedding,b,1,16.540213
+49987,replication,embedding,non,0,0.0
+49987,replication,after layer 1,a,1,6.0615654
+49987,replication,after layer 1,b,1,11.005254
+49987,replication,after layer 1,non,0,0.49684238
+49987,replication,after layer 2,a,1,11.942977
+49987,replication,after layer 2,b,0,2.618909
+49987,replication,after layer 2,non,0,0.40023994
+49987,replication,final,a,1,7.3829374
+49987,replication,final,b,0,1.2091808
+49987,replication,final,non,1,12.113019
+29505,replication,none,none,0,0.0
+29505,replication,embedding,a,0,0.0
+29505,replication,embedding,b,1,14.95328
+29505,replication,embedding,non,0,0.0
+29505,replication,after layer 1,a,0,6.9579897
+29505,replication,after layer 1,b,1,13.536873
+29505,replication,after layer 1,non,0,3.467142
+29505,replication,after layer 2,a,0,8.9403305
+29505,replication,after layer 2,b,0,1.6485415
+29505,replication,after layer 2,non,0,0.16934013
+29505,replication,final,a,1,16.533691
+29505,replication,final,b,0,-1.7749643
+29505,replication,final,non,0,1.4814835
+23230,replication,none,none,0,0.0
+23230,replication,embedding,a,0,0.0
+23230,replication,embedding,b,1,18.410023
+23230,replication,embedding,non,0,0.0
+23230,replication,after layer 1,a,0,7.331517
+23230,replication,after layer 1,b,1,3.343132
+23230,replication,after layer 1,non,0,3.133873
+23230,replication,after layer 2,a,1,13.344028
+23230,replication,after layer 2,b,0,-6.6977844
+23230,replication,after layer 2,non,0,0.8459854
+23230,replication,final,a,1,15.890985
+23230,replication,final,b,0,-5.653751
+23230,replication,final,non,0,0.5605211
+28300,replication,none,none,0,0.0
+28300,replication,embedding,a,0,0.0
+28300,replication,embedding,b,1,24.193935
+28300,replication,embedding,non,0,0.0
+28300,replication,after layer 1,a,0,8.690446
+28300,replication,after layer 1,b,1,16.611012
+28300,replication,after layer 1,non,0,6.358263
+28300,replication,after layer 2,a,0,14.669369
+28300,replication,after layer 2,b,0,-0.67419434
+28300,replication,after layer 2,non,0,-0.9647169
+28300,replication,final,a,1,23.821192
+28300,replication,final,b,0,-1.7050495
+28300,replication,final,non,0,1.223134
+47875,replication,none,none,0,0.0
+47875,replication,embedding,a,0,0.0
+47875,replication,embedding,b,1,21.88916
+47875,replication,embedding,non,0,0.0
+47875,replication,after layer 1,a,0,2.1349916
+47875,replication,after layer 1,b,1,8.512647
+47875,replication,after layer 1,non,0,3.4969206
+47875,replication,after layer 2,a,1,13.375098
+47875,replication,after layer 2,b,0,-1.3969154
+47875,replication,after layer 2,non,0,-1.2001028
+47875,replication,final,a,1,21.261284
+47875,replication,final,b,0,-1.7221041
+47875,replication,final,non,0,1.7145224
+38494,replication,none,none,0,0.0
+38494,replication,embedding,a,0,0.0
+38494,replication,embedding,b,1,17.262238
+38494,replication,embedding,non,0,0.0
+38494,replication,after layer 1,a,0,6.803149
+38494,replication,after layer 1,b,1,8.577708
+38494,replication,after layer 1,non,0,2.2417765
+38494,replication,after layer 2,a,1,13.230518
+38494,replication,after layer 2,b,0,-0.7877674
+38494,replication,after layer 2,non,0,0.07329464
+38494,replication,final,a,1,17.949566
+38494,replication,final,b,0,-0.115942
+38494,replication,final,non,1,5.994014
+34008,replication,none,none,0,0.0
+34008,replication,embedding,a,0,0.0
+34008,replication,embedding,b,1,27.171553
+34008,replication,embedding,non,0,0.0
+34008,replication,after layer 1,a,0,5.2993374
+34008,replication,after layer 1,b,1,12.2039585
+34008,replication,after layer 1,non,0,2.2196608
+34008,replication,after layer 2,a,0,13.662311
+34008,replication,after layer 2,b,0,0.06994057
+34008,replication,after layer 2,non,0,0.344759
+34008,replication,final,a,1,27.376427
+34008,replication,final,b,0,-0.8061228
+34008,replication,final,non,0,1.6946182
+18738,replication,none,none,0,0.0
+18738,replication,embedding,a,0,0.0
+18738,replication,embedding,b,1,27.440628
+18738,replication,embedding,non,0,0.0
+18738,replication,after layer 1,a,0,10.202471
+18738,replication,after layer 1,b,1,21.06139
+18738,replication,after layer 1,non,0,2.263404
+18738,replication,after layer 2,a,0,17.565884
+18738,replication,after layer 2,b,0,-1.9049587
+18738,replication,after layer 2,non,0,-2.5675497
+18738,replication,final,a,1,26.3031
+18738,replication,final,b,0,-2.9388742
+18738,replication,final,non,1,8.846834
+50231,replication,none,none,0,0.0
+50231,replication,embedding,a,0,0.0
+50231,replication,embedding,b,1,31.124828
+50231,replication,embedding,non,0,0.0
+50231,replication,after layer 1,a,0,15.0474205
+50231,replication,after layer 1,b,1,25.059984
+50231,replication,after layer 1,non,0,3.3886166
+50231,replication,after layer 2,a,0,21.353027
+50231,replication,after layer 2,b,0,-0.97508335
+50231,replication,after layer 2,non,0,0.33618355
+50231,replication,final,a,1,31.437412
+50231,replication,final,b,0,-1.0121946
+50231,replication,final,non,0,0.50282955
+14990,replication,none,none,0,0.0
+14990,replication,embedding,a,0,0.0
+14990,replication,embedding,b,1,25.437447
+14990,replication,embedding,non,0,0.0
+14990,replication,after layer 1,a,0,0.31560326
+14990,replication,after layer 1,b,0,5.355587
+14990,replication,after layer 1,non,0,3.5488977
+14990,replication,after layer 2,a,0,15.59839
+14990,replication,after layer 2,b,0,-0.50726414
+14990,replication,after layer 2,non,0,0.03853798
+14990,replication,final,a,1,28.29192
+14990,replication,final,b,0,-0.7710581
+14990,replication,final,non,0,2.139533
+20101,replication,none,none,0,0.0
+20101,replication,embedding,a,0,0.0
+20101,replication,embedding,b,1,22.59301
+20101,replication,embedding,non,0,0.0
+20101,replication,after layer 1,a,0,5.545122
+20101,replication,after layer 1,b,0,7.00132
+20101,replication,after layer 1,non,0,0.6855116
+20101,replication,after layer 2,a,0,9.400325
+20101,replication,after layer 2,b,0,-1.5160141
+20101,replication,after layer 2,non,0,1.090105
+20101,replication,final,a,1,20.360426
+20101,replication,final,b,0,-2.429309
+20101,replication,final,non,0,2.740569
+44295,replication,none,none,0,0.0
+44295,replication,embedding,a,0,0.0
+44295,replication,embedding,b,1,23.78795
+44295,replication,embedding,non,0,0.0
+44295,replication,after layer 1,a,0,6.3806086
+44295,replication,after layer 1,b,1,17.969639
+44295,replication,after layer 1,non,0,3.8463373
+44295,replication,after layer 2,a,0,13.8016615
+44295,replication,after layer 2,b,0,0.052581787
+44295,replication,after layer 2,non,0,-0.26761055
+44295,replication,final,a,1,24.226274
+44295,replication,final,b,0,1.9645967
+44295,replication,final,non,1,6.9871492
+40778,replication,none,none,0,0.0
+40778,replication,embedding,a,0,0.0
+40778,replication,embedding,b,1,13.547745
+40778,replication,embedding,non,0,0.0
+40778,replication,after layer 1,a,0,3.8248029
+40778,replication,after layer 1,b,0,3.979025
+40778,replication,after layer 1,non,0,4.941802
+40778,replication,after layer 2,a,1,7.3664503
+40778,replication,after layer 2,b,0,-1.8948884
+40778,replication,after layer 2,non,0,1.4139376
+40778,replication,final,a,1,13.658028
+40778,replication,final,b,0,-3.2963595
+40778,replication,final,non,1,5.752692
+3443,replication,none,none,0,0.0
+3443,replication,embedding,a,0,0.0
+3443,replication,embedding,b,1,24.52708
+3443,replication,embedding,non,0,0.0
+3443,replication,after layer 1,a,0,9.110831
+3443,replication,after layer 1,b,1,15.577105
+3443,replication,after layer 1,non,0,5.312605
+3443,replication,after layer 2,a,0,13.976798
+3443,replication,after layer 2,b,0,1.6942749
+3443,replication,after layer 2,non,0,0.43045902
+3443,replication,final,a,1,24.871376
+3443,replication,final,b,0,-1.3598843
+3443,replication,final,non,0,5.070937
+10634,replication,none,none,0,0.0
+10634,replication,embedding,a,0,0.0
+10634,replication,embedding,b,1,30.718494
+10634,replication,embedding,non,0,0.0
+10634,replication,after layer 1,a,0,5.5098524
+10634,replication,after layer 1,b,1,23.56234
+10634,replication,after layer 1,non,0,0.5257387
+10634,replication,after layer 2,a,0,17.952202
+10634,replication,after layer 2,b,0,-0.020852089
+10634,replication,after layer 2,non,0,0.11588383
+10634,replication,final,a,1,30.640015
+10634,replication,final,b,0,-1.1746721
+10634,replication,final,non,0,7.5464897
+13263,replication,none,none,0,0.0
+13263,replication,embedding,a,0,0.0
+13263,replication,embedding,b,1,25.618732
+13263,replication,embedding,non,0,0.0
+13263,replication,after layer 1,a,0,4.751502
+13263,replication,after layer 1,b,1,17.527401
+13263,replication,after layer 1,non,0,0.9159031
+13263,replication,after layer 2,a,0,12.771
+13263,replication,after layer 2,b,0,-1.8626995
+13263,replication,after layer 2,non,0,0.7445135
+13263,replication,final,a,1,25.213898
+13263,replication,final,b,0,-2.661559
+13263,replication,final,non,0,0.8299084
+41425,replication,none,none,0,0.0
+41425,replication,embedding,a,0,0.0
+41425,replication,embedding,b,1,28.439062
+41425,replication,embedding,non,0,0.0
+41425,replication,after layer 1,a,0,9.929054
+41425,replication,after layer 1,b,1,13.688908
+41425,replication,after layer 1,non,0,4.072708
+41425,replication,after layer 2,a,0,15.746792
+41425,replication,after layer 2,b,0,0.7227726
+41425,replication,after layer 2,non,0,0.81062317
+41425,replication,final,a,1,28.628733
+41425,replication,final,b,0,-1.4518661
+41425,replication,final,non,0,3.6620073
+12468,replication,none,none,0,0.0
+12468,replication,embedding,a,0,0.0
+12468,replication,embedding,b,1,29.74826
+12468,replication,embedding,non,0,0.0
+12468,replication,after layer 1,a,0,15.443455
+12468,replication,after layer 1,b,1,20.750702
+12468,replication,after layer 1,non,0,3.5631723
+12468,replication,after layer 2,a,1,26.84816
+12468,replication,after layer 2,b,0,-1.9778957
+12468,replication,after layer 2,non,0,-0.06727028
+12468,replication,final,a,1,29.979012
+12468,replication,final,b,0,-2.2391224
+12468,replication,final,non,0,-0.07258034
+47499,replication,none,none,0,0.0
+47499,replication,embedding,a,0,0.0
+47499,replication,embedding,b,1,26.437794
+47499,replication,embedding,non,0,0.0
+47499,replication,after layer 1,a,0,6.4879036
+47499,replication,after layer 1,b,1,17.205235
+47499,replication,after layer 1,non,0,4.9118423
+47499,replication,after layer 2,a,0,15.458219
+47499,replication,after layer 2,b,0,1.4861889
+47499,replication,after layer 2,non,0,-0.9646425
+47499,replication,final,a,1,27.347622
+47499,replication,final,b,0,-1.3633146
+47499,replication,final,non,0,3.3198833
+5516,replication,none,none,0,0.0
+5516,replication,embedding,a,0,0.0
+5516,replication,embedding,b,1,20.532848
+5516,replication,embedding,non,0,0.0
+5516,replication,after layer 1,a,0,6.6273537
+5516,replication,after layer 1,b,1,6.710352
+5516,replication,after layer 1,non,0,0.9982891
+5516,replication,after layer 2,a,0,12.92013
+5516,replication,after layer 2,b,0,-3.7337093
+5516,replication,after layer 2,non,0,-0.4276166
+5516,replication,final,a,1,21.444288
+5516,replication,final,b,0,-2.533348
+5516,replication,final,non,0,-0.9185939
+42780,replication,none,none,0,0.0
+42780,replication,embedding,a,0,0.0
+42780,replication,embedding,b,1,22.670013
+42780,replication,embedding,non,0,0.0
+42780,replication,after layer 1,a,0,8.442097
+42780,replication,after layer 1,b,1,18.483234
+42780,replication,after layer 1,non,0,4.4668503
+42780,replication,after layer 2,a,0,12.951313
+42780,replication,after layer 2,b,0,-0.8421674
+42780,replication,after layer 2,non,0,1.2371016
+42780,replication,final,a,1,23.76346
+42780,replication,final,b,0,-1.2582307
+42780,replication,final,non,0,-0.48349285
+53616,replication,none,none,0,0.0
+53616,replication,embedding,a,0,0.0
+53616,replication,embedding,b,1,19.39773
+53616,replication,embedding,non,0,0.0
+53616,replication,after layer 1,a,0,5.962721
+53616,replication,after layer 1,b,0,8.052582
+53616,replication,after layer 1,non,0,1.8361931
+53616,replication,after layer 2,a,0,9.704682
+53616,replication,after layer 2,b,0,-1.1716571
+53616,replication,after layer 2,non,0,0.6989341
+53616,replication,final,a,1,18.43089
+53616,replication,final,b,0,-2.069077
+53616,replication,final,non,0,3.8509007
+39990,replication,none,none,0,0.0
+39990,replication,embedding,a,0,0.0
+39990,replication,embedding,b,1,24.947842
+39990,replication,embedding,non,0,0.0
+39990,replication,after layer 1,a,0,7.276859
+39990,replication,after layer 1,b,1,15.718718
+39990,replication,after layer 1,non,0,1.3484659
+39990,replication,after layer 2,a,0,13.632095
+39990,replication,after layer 2,b,0,0.1224246
+39990,replication,after layer 2,non,0,-0.50453424
+39990,replication,final,a,1,25.037256
+39990,replication,final,b,0,-2.23807
+39990,replication,final,non,0,2.6400895
+8477,replication,none,none,0,0.0
+8477,replication,embedding,a,0,0.0
+8477,replication,embedding,b,1,22.724613
+8477,replication,embedding,non,0,0.0
+8477,replication,after layer 1,a,0,7.8556023
+8477,replication,after layer 1,b,1,16.882849
+8477,replication,after layer 1,non,0,0.6026926
+8477,replication,after layer 2,a,0,12.442698
+8477,replication,after layer 2,b,0,-1.778801
+8477,replication,after layer 2,non,0,0.9243822
+8477,replication,final,a,1,23.346277
+8477,replication,final,b,0,-2.9689503
+8477,replication,final,non,0,3.2799149
+6378,replication,none,none,0,0.0
+6378,replication,embedding,a,0,0.0
+6378,replication,embedding,b,1,21.052767
+6378,replication,embedding,non,0,0.0
+6378,replication,after layer 1,a,0,11.200602
+6378,replication,after layer 1,b,1,9.48428
+6378,replication,after layer 1,non,0,3.257133
+6378,replication,after layer 2,a,0,12.933884
+6378,replication,after layer 2,b,0,0.06140566
+6378,replication,after layer 2,non,0,0.7273526
+6378,replication,final,a,1,20.787466
+6378,replication,final,b,0,-0.46771574
+6378,replication,final,non,0,3.6414647
+48204,replication,none,none,0,0.0
+48204,replication,embedding,a,0,0.0
+48204,replication,embedding,b,1,13.792452
+48204,replication,embedding,non,0,0.0
+48204,replication,after layer 1,a,0,2.1681108
+48204,replication,after layer 1,b,0,5.988254
+48204,replication,after layer 1,non,0,1.8223815
+48204,replication,after layer 2,a,0,4.871108
+48204,replication,after layer 2,b,0,0.6722264
+48204,replication,after layer 2,non,0,1.0083752
+48204,replication,final,a,0,9.268625
+48204,replication,final,b,0,0.10850716
+48204,replication,final,non,0,6.606403
+32023,replication,none,none,0,0.0
+32023,replication,embedding,a,0,0.0
+32023,replication,embedding,b,1,26.117044
+32023,replication,embedding,non,0,0.0
+32023,replication,after layer 1,a,0,7.246314
+32023,replication,after layer 1,b,0,2.1456547
+32023,replication,after layer 1,non,0,0.72348785
+32023,replication,after layer 2,a,0,19.275764
+32023,replication,after layer 2,b,0,-2.4661045
+32023,replication,after layer 2,non,0,-0.6193886
+32023,replication,final,a,1,26.72604
+32023,replication,final,b,0,-2.2263737
+32023,replication,final,non,0,1.2591124
+10850,replication,none,none,0,0.0
+10850,replication,embedding,a,0,0.0
+10850,replication,embedding,b,1,17.621212
+10850,replication,embedding,non,0,0.0
+10850,replication,after layer 1,a,0,6.8472753
+10850,replication,after layer 1,b,1,13.495231
+10850,replication,after layer 1,non,0,0.7324171
+10850,replication,after layer 2,a,0,10.179389
+10850,replication,after layer 2,b,0,-0.279624
+10850,replication,after layer 2,non,0,0.29694462
+10850,replication,final,a,1,17.195324
+10850,replication,final,b,0,-0.6359987
+10850,replication,final,non,0,1.2449656
+428,replication,none,none,0,0.0
+428,replication,embedding,a,0,0.0
+428,replication,embedding,b,1,24.07262
+428,replication,embedding,non,0,0.0
+428,replication,after layer 1,a,0,12.660187
+428,replication,after layer 1,b,1,12.313035
+428,replication,after layer 1,non,0,6.482277
+428,replication,after layer 2,a,0,15.573418
+428,replication,after layer 2,b,0,-3.0783901
+428,replication,after layer 2,non,0,0.0052375793
+428,replication,final,a,1,23.185928
+428,replication,final,b,0,-2.5452042
+428,replication,final,non,0,0.80720234
+12985,replication,none,none,0,0.0
+12985,replication,embedding,a,0,0.0
+12985,replication,embedding,b,1,29.874731
+12985,replication,embedding,non,0,0.0
+12985,replication,after layer 1,a,0,12.359383
+12985,replication,after layer 1,b,1,20.638374
+12985,replication,after layer 1,non,0,3.0292625
+12985,replication,after layer 2,a,1,25.55569
+12985,replication,after layer 2,b,0,-2.4822063
+12985,replication,after layer 2,non,0,0.29832172
+12985,replication,final,a,1,29.581768
+12985,replication,final,b,0,-2.8886404
+12985,replication,final,non,0,0.014707565
+13528,replication,none,none,0,0.0
+13528,replication,embedding,a,0,0.0
+13528,replication,embedding,b,1,27.31754
+13528,replication,embedding,non,0,0.0
+13528,replication,after layer 1,a,0,1.3082743
+13528,replication,after layer 1,b,1,13.7542925
+13528,replication,after layer 1,non,0,5.0959687
+13528,replication,after layer 2,a,0,19.46643
+13528,replication,after layer 2,b,0,-2.2690306
+13528,replication,after layer 2,non,0,-0.2872858
+13528,replication,final,a,1,29.478207
+13528,replication,final,b,0,-1.7823591
+13528,replication,final,non,1,11.319846
+9489,replication,none,none,0,0.0
+9489,replication,embedding,a,0,0.0
+9489,replication,embedding,b,1,21.960999
+9489,replication,embedding,non,0,0.0
+9489,replication,after layer 1,a,0,12.528304
+9489,replication,after layer 1,b,1,15.7206335
+9489,replication,after layer 1,non,0,5.0116253
+9489,replication,after layer 2,a,1,17.397453
+9489,replication,after layer 2,b,0,2.2643938
+9489,replication,after layer 2,non,0,0.021063805
+9489,replication,final,a,1,21.635895
+9489,replication,final,b,0,0.08939648
+9489,replication,final,non,0,2.048009
+46146,replication,none,none,0,0.0
+46146,replication,embedding,a,0,0.0
+46146,replication,embedding,b,1,32.617455
+46146,replication,embedding,non,0,0.0
+46146,replication,after layer 1,a,0,17.882868
+46146,replication,after layer 1,b,1,14.894959
+46146,replication,after layer 1,non,0,0.6054392
+46146,replication,after layer 2,a,0,21.46452
+46146,replication,after layer 2,b,0,-0.20197868
+46146,replication,after layer 2,non,0,0.24855518
+46146,replication,final,a,1,31.863178
+46146,replication,final,b,0,-0.6692028
+46146,replication,final,non,0,1.9790802
+23841,replication,none,none,0,0.0
+23841,replication,embedding,a,0,0.0
+23841,replication,embedding,b,1,21.105473
+23841,replication,embedding,non,0,0.0
+23841,replication,after layer 1,a,0,7.698493
+23841,replication,after layer 1,b,1,14.077088
+23841,replication,after layer 1,non,0,-0.38411427
+23841,replication,after layer 2,a,0,15.295226
+23841,replication,after layer 2,b,0,-1.6179109
+23841,replication,after layer 2,non,0,-0.121156216
+23841,replication,final,a,1,20.459545
+23841,replication,final,b,0,-2.009469
+23841,replication,final,non,0,0.41721058
+50742,replication,none,none,0,0.0
+50742,replication,embedding,a,0,0.0
+50742,replication,embedding,b,1,21.16166
+50742,replication,embedding,non,0,0.0
+50742,replication,after layer 1,a,1,9.918947
+50742,replication,after layer 1,b,1,16.44521
+50742,replication,after layer 1,non,0,2.65623
+50742,replication,after layer 2,a,1,15.817371
+50742,replication,after layer 2,b,0,-7.568658
+50742,replication,after layer 2,non,0,-0.9676447
+50742,replication,final,a,1,19.497417
+50742,replication,final,b,0,-6.555892
+50742,replication,final,non,0,-1.3638659
+22863,replication,none,none,0,0.0
+22863,replication,embedding,a,0,0.0
+22863,replication,embedding,b,1,30.084682
+22863,replication,embedding,non,0,0.0
+22863,replication,after layer 1,a,0,14.511848
+22863,replication,after layer 1,b,1,13.086918
+22863,replication,after layer 1,non,0,0.5892296
+22863,replication,after layer 2,a,0,20.755222
+22863,replication,after layer 2,b,0,0.07132435
+22863,replication,after layer 2,non,0,0.14444351
+22863,replication,final,a,1,31.283176
+22863,replication,final,b,0,-0.20526886
+22863,replication,final,non,0,0.3946743
+15364,replication,none,none,0,0.0
+15364,replication,embedding,a,0,0.0
+15364,replication,embedding,b,1,24.136639
+15364,replication,embedding,non,0,0.0
+15364,replication,after layer 1,a,0,6.1821475
+15364,replication,after layer 1,b,1,21.280132
+15364,replication,after layer 1,non,0,2.593676
+15364,replication,after layer 2,a,0,14.986994
+15364,replication,after layer 2,b,0,1.2065616
+15364,replication,after layer 2,non,0,-0.47483683
+15364,replication,final,a,1,25.011038
+15364,replication,final,b,0,-1.2956166
+15364,replication,final,non,0,1.3508
+52143,replication,none,none,0,0.0
+52143,replication,embedding,a,0,0.0
+52143,replication,embedding,b,1,19.115145
+52143,replication,embedding,non,0,0.0
+52143,replication,after layer 1,a,0,4.014344
+52143,replication,after layer 1,b,1,13.350922
+52143,replication,after layer 1,non,0,4.12829
+52143,replication,after layer 2,a,1,12.744304
+52143,replication,after layer 2,b,0,1.5088177
+52143,replication,after layer 2,non,0,1.4951096
+52143,replication,final,a,1,20.061546
+52143,replication,final,b,0,-0.32260036
+52143,replication,final,non,1,9.94752
+14510,replication,none,none,0,0.0
+14510,replication,embedding,a,0,0.0
+14510,replication,embedding,b,1,20.185501
+14510,replication,embedding,non,0,0.0
+14510,replication,after layer 1,a,0,12.90544
+14510,replication,after layer 1,b,1,12.252694
+14510,replication,after layer 1,non,0,4.1636524
+14510,replication,after layer 2,a,1,16.768589
+14510,replication,after layer 2,b,0,-6.0642176
+14510,replication,after layer 2,non,0,-1.0402565
+14510,replication,final,a,1,19.774033
+14510,replication,final,b,0,-4.482644
+14510,replication,final,non,0,1.1394348
+38059,replication,none,none,0,0.0
+38059,replication,embedding,a,0,0.0
+38059,replication,embedding,b,1,24.013842
+38059,replication,embedding,non,0,0.0
+38059,replication,after layer 1,a,0,10.447703
+38059,replication,after layer 1,b,1,15.06086
+38059,replication,after layer 1,non,0,3.020658
+38059,replication,after layer 2,a,0,15.325251
+38059,replication,after layer 2,b,0,-0.32214975
+38059,replication,after layer 2,non,0,0.37078714
+38059,replication,final,a,1,24.487299
+38059,replication,final,b,0,-0.69472075
+38059,replication,final,non,1,6.9028172
+11635,replication,none,none,0,0.0
+11635,replication,embedding,a,0,0.0
+11635,replication,embedding,b,1,22.114294
+11635,replication,embedding,non,0,0.0
+11635,replication,after layer 1,a,0,6.6235075
+11635,replication,after layer 1,b,1,17.476086
+11635,replication,after layer 1,non,0,2.2607937
+11635,replication,after layer 2,a,0,12.478592
+11635,replication,after layer 2,b,0,0.24079895
+11635,replication,after layer 2,non,0,-0.39136696
+11635,replication,final,a,1,22.837738
+11635,replication,final,b,0,-1.5624475
+11635,replication,final,non,0,2.9218245
+41916,replication,none,none,0,0.0
+41916,replication,embedding,a,0,0.0
+41916,replication,embedding,b,1,28.080189
+41916,replication,embedding,non,0,0.0
+41916,replication,after layer 1,a,0,8.635733
+41916,replication,after layer 1,b,1,16.735605
+41916,replication,after layer 1,non,0,1.4070435
+41916,replication,after layer 2,a,0,14.470803
+41916,replication,after layer 2,b,0,0.18055058
+41916,replication,after layer 2,non,0,-0.052625656
+41916,replication,final,a,1,28.478273
+41916,replication,final,b,0,-0.7729378
+41916,replication,final,non,0,2.0271673
+3959,replication,none,none,0,0.0
+3959,replication,embedding,a,0,0.0
+3959,replication,embedding,b,1,34.0099
+3959,replication,embedding,non,0,0.0
+3959,replication,after layer 1,a,0,11.242118
+3959,replication,after layer 1,b,1,26.751049
+3959,replication,after layer 1,non,0,0.61735725
+3959,replication,after layer 2,a,0,28.390621
+3959,replication,after layer 2,b,0,-1.6677837
+3959,replication,after layer 2,non,0,0.2514429
+3959,replication,final,a,1,34.32523
+3959,replication,final,b,0,-1.7233496
+3959,replication,final,non,0,4.115573
+9774,replication,none,none,0,0.0
+9774,replication,embedding,a,0,0.0
+9774,replication,embedding,b,1,23.145283
+9774,replication,embedding,non,0,0.0
+9774,replication,after layer 1,a,0,8.790184
+9774,replication,after layer 1,b,1,19.810966
+9774,replication,after layer 1,non,0,0.6406107
+9774,replication,after layer 2,a,1,17.728382
+9774,replication,after layer 2,b,0,2.13517
+9774,replication,after layer 2,non,0,1.7239933
+9774,replication,final,a,1,24.476974
+9774,replication,final,b,0,-1.0244398
+9774,replication,final,non,0,6.5390787
+1402,replication,none,none,0,0.0
+1402,replication,embedding,a,0,0.0
+1402,replication,embedding,b,1,26.278347
+1402,replication,embedding,non,0,0.0
+1402,replication,after layer 1,a,0,11.591219
+1402,replication,after layer 1,b,0,8.499489
+1402,replication,after layer 1,non,0,2.5544205
+1402,replication,after layer 2,a,0,15.595319
+1402,replication,after layer 2,b,0,-0.40436745
+1402,replication,after layer 2,non,0,0.67351246
+1402,replication,final,a,1,27.098
+1402,replication,final,b,0,-1.8786182
+1402,replication,final,non,0,5.786132
+44639,replication,none,none,0,0.0
+44639,replication,embedding,a,0,0.0
+44639,replication,embedding,b,1,25.513912
+44639,replication,embedding,non,0,0.0
+44639,replication,after layer 1,a,0,10.255608
+44639,replication,after layer 1,b,1,21.317669
+44639,replication,after layer 1,non,0,5.238409
+44639,replication,after layer 2,a,1,19.44393
+44639,replication,after layer 2,b,0,0.6634283
+44639,replication,after layer 2,non,0,-1.537941
+44639,replication,final,a,1,26.2948
+44639,replication,final,b,0,-1.460803
+44639,replication,final,non,0,0.2223463
+9606,replication,none,none,0,0.0
+9606,replication,embedding,a,0,0.0
+9606,replication,embedding,b,1,25.156132
+9606,replication,embedding,non,0,0.0
+9606,replication,after layer 1,a,0,14.263389
+9606,replication,after layer 1,b,1,14.840949
+9606,replication,after layer 1,non,0,2.998866
+9606,replication,after layer 2,a,1,19.569324
+9606,replication,after layer 2,b,0,-0.22910595
+9606,replication,after layer 2,non,0,-2.317563
+9606,replication,final,a,1,24.182545
+9606,replication,final,b,0,-1.6865349
+9606,replication,final,non,0,-0.67872524
+29829,replication,none,none,0,0.0
+29829,replication,embedding,a,0,0.0
+29829,replication,embedding,b,1,17.097317
+29829,replication,embedding,non,0,0.0
+29829,replication,after layer 1,a,0,3.7713566
+29829,replication,after layer 1,b,1,12.324566
+29829,replication,after layer 1,non,0,4.136319
+29829,replication,after layer 2,a,0,12.665804
+29829,replication,after layer 2,b,0,-3.0805864
+29829,replication,after layer 2,non,0,0.39522457
+29829,replication,final,a,1,15.524383
+29829,replication,final,b,0,-2.1772575
+29829,replication,final,non,1,8.049623
+4067,replication,none,none,0,0.0
+4067,replication,embedding,a,0,0.0
+4067,replication,embedding,b,1,21.382671
+4067,replication,embedding,non,0,0.0
+4067,replication,after layer 1,a,1,14.428834
+4067,replication,after layer 1,b,1,12.367289
+4067,replication,after layer 1,non,0,1.106638
+4067,replication,after layer 2,a,1,18.014507
+4067,replication,after layer 2,b,0,1.3648872
+4067,replication,after layer 2,non,0,-0.82896996
+4067,replication,final,a,1,22.557066
+4067,replication,final,b,0,-0.71494293
+4067,replication,final,non,1,6.8969994
+41816,replication,none,none,0,0.0
+41816,replication,embedding,a,0,0.0
+41816,replication,embedding,b,1,23.06567
+41816,replication,embedding,non,0,0.0
+41816,replication,after layer 1,a,0,7.344578
+41816,replication,after layer 1,b,1,15.300299
+41816,replication,after layer 1,non,0,0.99168587
+41816,replication,after layer 2,a,0,12.945109
+41816,replication,after layer 2,b,0,1.8459635
+41816,replication,after layer 2,non,0,0.57124615
+41816,replication,final,a,1,24.369621
+41816,replication,final,b,0,-0.32373333
+41816,replication,final,non,0,7.2455406
+21259,replication,none,none,0,0.0
+21259,replication,embedding,a,0,0.0
+21259,replication,embedding,b,1,18.601665
+21259,replication,embedding,non,0,0.0
+21259,replication,after layer 1,a,0,8.582774
+21259,replication,after layer 1,b,1,8.750715
+21259,replication,after layer 1,non,0,7.1000137
+21259,replication,after layer 2,a,1,15.335539
+21259,replication,after layer 2,b,0,-3.8206425
+21259,replication,after layer 2,non,0,1.5530758
+21259,replication,final,a,1,18.262112
+21259,replication,final,b,0,-2.5592108
+21259,replication,final,non,1,7.6511593
+53812,replication,none,none,0,0.0
+53812,replication,embedding,a,0,0.0
+53812,replication,embedding,b,1,21.170105
+53812,replication,embedding,non,0,0.0
+53812,replication,after layer 1,a,0,7.103483
+53812,replication,after layer 1,b,1,17.735775
+53812,replication,after layer 1,non,0,1.6547728
+53812,replication,after layer 2,a,0,12.246523
+53812,replication,after layer 2,b,1,4.8102875
+53812,replication,after layer 2,non,0,0.24898052
+53812,replication,final,a,1,21.273006
+53812,replication,final,b,0,0.29488087
+53812,replication,final,non,1,4.973666
+33443,replication,none,none,0,0.0
+33443,replication,embedding,a,0,0.0
+33443,replication,embedding,b,1,24.881172
+33443,replication,embedding,non,0,0.0
+33443,replication,after layer 1,a,0,6.711793
+33443,replication,after layer 1,b,1,5.269017
+33443,replication,after layer 1,non,0,3.5673065
+33443,replication,after layer 2,a,1,19.155373
+33443,replication,after layer 2,b,0,-2.9286652
+33443,replication,after layer 2,non,0,0.3668747
+33443,replication,final,a,1,24.159119
+33443,replication,final,b,0,-3.313035
+33443,replication,final,non,1,7.023073
+29724,replication,none,none,0,0.0
+29724,replication,embedding,a,0,0.0
+29724,replication,embedding,b,1,26.393106
+29724,replication,embedding,non,0,0.0
+29724,replication,after layer 1,a,0,3.0969553
+29724,replication,after layer 1,b,1,16.059296
+29724,replication,after layer 1,non,0,0.7050781
+29724,replication,after layer 2,a,0,14.405909
+29724,replication,after layer 2,b,0,-0.29052544
+29724,replication,after layer 2,non,0,0.7725525
+29724,replication,final,a,1,27.571714
+29724,replication,final,b,0,-0.71868706
+29724,replication,final,non,0,9.104052
+52402,replication,none,none,0,0.0
+52402,replication,embedding,a,0,0.0
+52402,replication,embedding,b,1,20.692488
+52402,replication,embedding,non,0,0.0
+52402,replication,after layer 1,a,0,12.019527
+52402,replication,after layer 1,b,1,16.564356
+52402,replication,after layer 1,non,1,7.1880207
+52402,replication,after layer 2,a,1,18.268435
+52402,replication,after layer 2,b,1,1.4534006
+52402,replication,after layer 2,non,0,2.0693035
+52402,replication,final,a,1,20.713915
+52402,replication,final,b,0,-1.3460064
+52402,replication,final,non,0,2.9808493
+25,replication,none,none,0,0.0
+25,replication,embedding,a,0,0.0
+25,replication,embedding,b,1,23.61736
+25,replication,embedding,non,0,0.0
+25,replication,after layer 1,a,0,12.033413
+25,replication,after layer 1,b,1,14.947429
+25,replication,after layer 1,non,0,4.116493
+25,replication,after layer 2,a,0,16.168055
+25,replication,after layer 2,b,0,-1.4507332
+25,replication,after layer 2,non,0,0.44773483
+25,replication,final,a,1,22.727314
+25,replication,final,b,0,-1.347065
+25,replication,final,non,0,0.6248121
+21488,replication,none,none,0,0.0
+21488,replication,embedding,a,0,0.0
+21488,replication,embedding,b,1,17.74446
+21488,replication,embedding,non,0,0.0
+21488,replication,after layer 1,a,0,2.7209563
+21488,replication,after layer 1,b,1,12.720816
+21488,replication,after layer 1,non,0,0.7559376
+21488,replication,after layer 2,a,0,11.057236
+21488,replication,after layer 2,b,0,-0.5967164
+21488,replication,after layer 2,non,0,-0.52465963
+21488,replication,final,a,1,19.049833
+21488,replication,final,b,0,-0.5087018
+21488,replication,final,non,0,-1.3504863
+16114,replication,none,none,0,0.0
+16114,replication,embedding,a,0,0.0
+16114,replication,embedding,b,1,31.9903
+16114,replication,embedding,non,0,0.0
+16114,replication,after layer 1,a,0,6.419566
+16114,replication,after layer 1,b,1,23.432865
+16114,replication,after layer 1,non,0,4.9286976
+16114,replication,after layer 2,a,0,23.964071
+16114,replication,after layer 2,b,0,-3.9989042
+16114,replication,after layer 2,non,0,1.1626072
+16114,replication,final,a,1,31.619518
+16114,replication,final,b,0,-3.6967688
+16114,replication,final,non,0,0.5913305
+39424,replication,none,none,0,0.0
+39424,replication,embedding,a,0,0.0
+39424,replication,embedding,b,1,21.747633
+39424,replication,embedding,non,0,0.0
+39424,replication,after layer 1,a,0,1.8387098
+39424,replication,after layer 1,b,1,14.626274
+39424,replication,after layer 1,non,0,2.9529457
+39424,replication,after layer 2,a,1,15.941789
+39424,replication,after layer 2,b,0,2.5755415
+39424,replication,after layer 2,non,0,0.4725113
+39424,replication,final,a,1,23.277521
+39424,replication,final,b,0,-0.7707701
+39424,replication,final,non,1,5.2557936
+15549,replication,none,none,0,0.0
+15549,replication,embedding,a,0,0.0
+15549,replication,embedding,b,1,18.381292
+15549,replication,embedding,non,0,0.0
+15549,replication,after layer 1,a,0,7.6209717
+15549,replication,after layer 1,b,1,16.440716
+15549,replication,after layer 1,non,0,3.8006783
+15549,replication,after layer 2,a,0,13.724799
+15549,replication,after layer 2,b,0,-4.8158092
+15549,replication,after layer 2,non,0,-1.0823975
+15549,replication,final,a,1,24.434143
+15549,replication,final,b,0,-4.5220137
+15549,replication,final,non,0,-1.4308596
+33521,replication,none,none,0,0.0
+33521,replication,embedding,a,0,0.0
+33521,replication,embedding,b,1,13.251236
+33521,replication,embedding,non,0,0.0
+33521,replication,after layer 1,a,0,3.4190183
+33521,replication,after layer 1,b,1,8.91486
+33521,replication,after layer 1,non,1,1.8814449
+33521,replication,after layer 2,a,1,9.997164
+33521,replication,after layer 2,b,0,-0.69974136
+33521,replication,after layer 2,non,0,0.55612564
+33521,replication,final,a,1,12.209879
+33521,replication,final,b,0,-0.34511757
+33521,replication,final,non,1,3.2340775
+4568,replication,none,none,0,0.0
+4568,replication,embedding,a,0,0.0
+4568,replication,embedding,b,1,27.813215
+4568,replication,embedding,non,0,0.0
+4568,replication,after layer 1,a,0,13.370274
+4568,replication,after layer 1,b,1,20.274658
+4568,replication,after layer 1,non,0,8.293008
+4568,replication,after layer 2,a,0,20.174711
+4568,replication,after layer 2,b,0,-3.107976
+4568,replication,after layer 2,non,0,-0.7364826
+4568,replication,final,a,1,27.901333
+4568,replication,final,b,0,-1.9546337
+4568,replication,final,non,0,1.272996
+31699,replication,none,none,0,0.0
+31699,replication,embedding,a,0,0.0
+31699,replication,embedding,b,1,25.61507
+31699,replication,embedding,non,0,0.0
+31699,replication,after layer 1,a,0,8.916039
+31699,replication,after layer 1,b,1,11.1632
+31699,replication,after layer 1,non,0,1.7326097
+31699,replication,after layer 2,a,0,14.399449
+31699,replication,after layer 2,b,0,0.112651825
+31699,replication,after layer 2,non,0,-0.4547243
+31699,replication,final,a,1,26.601627
+31699,replication,final,b,0,-0.34812546
+31699,replication,final,non,0,4.7304106
+20134,replication,none,none,0,0.0
+20134,replication,embedding,a,0,0.0
+20134,replication,embedding,b,1,30.659863
+20134,replication,embedding,non,0,0.0
+20134,replication,after layer 1,a,0,7.895706
+20134,replication,after layer 1,b,1,23.960987
+20134,replication,after layer 1,non,0,3.5257125
+20134,replication,after layer 2,a,0,17.776836
+20134,replication,after layer 2,b,0,-1.9915342
+20134,replication,after layer 2,non,0,-0.11505318
+20134,replication,final,a,1,29.582184
+20134,replication,final,b,0,-1.6000242
+20134,replication,final,non,0,1.9143763
+27492,replication,none,none,0,0.0
+27492,replication,embedding,a,0,0.0
+27492,replication,embedding,b,1,29.681322
+27492,replication,embedding,non,0,0.0
+27492,replication,after layer 1,a,0,8.520363
+27492,replication,after layer 1,b,1,15.562387
+27492,replication,after layer 1,non,0,0.7175622
+27492,replication,after layer 2,a,0,21.12709
+27492,replication,after layer 2,b,0,-4.4119983
+27492,replication,after layer 2,non,0,0.26314592
+27492,replication,final,a,1,29.68241
+27492,replication,final,b,0,-2.2576442
+27492,replication,final,non,0,1.191145
+31446,replication,none,none,0,0.0
+31446,replication,embedding,a,0,0.0
+31446,replication,embedding,b,1,23.097088
+31446,replication,embedding,non,0,0.0
+31446,replication,after layer 1,a,0,12.989527
+31446,replication,after layer 1,b,1,14.56627
+31446,replication,after layer 1,non,0,3.022276
+31446,replication,after layer 2,a,0,14.40797
+31446,replication,after layer 2,b,0,-2.8573484
+31446,replication,after layer 2,non,0,-0.53071976
+31446,replication,final,a,1,20.942055
+31446,replication,final,b,0,-3.2066116
+31446,replication,final,non,0,-0.08205795
+12707,replication,none,none,0,0.0
+12707,replication,embedding,a,0,0.0
+12707,replication,embedding,b,1,13.856807
+12707,replication,embedding,non,0,0.0
+12707,replication,after layer 1,a,0,2.4010549
+12707,replication,after layer 1,b,1,9.748908
+12707,replication,after layer 1,non,0,2.607705
+12707,replication,after layer 2,a,0,6.893639
+12707,replication,after layer 2,b,1,1.1419325
+12707,replication,after layer 2,non,0,0.09204292
+12707,replication,final,a,1,14.437482
+12707,replication,final,b,0,-0.6418457
+12707,replication,final,non,1,1.9823856
+27410,replication,none,none,0,0.0
+27410,replication,embedding,a,0,0.0
+27410,replication,embedding,b,1,22.464443
+27410,replication,embedding,non,0,0.0
+27410,replication,after layer 1,a,0,5.6820307
+27410,replication,after layer 1,b,1,17.117832
+27410,replication,after layer 1,non,0,1.8762369
+27410,replication,after layer 2,a,0,10.440816
+27410,replication,after layer 2,b,0,0.81483173
+27410,replication,after layer 2,non,0,2.2830153
+27410,replication,final,a,1,21.651936
+27410,replication,final,b,0,-0.81491566
+27410,replication,final,non,1,8.423696
+44565,replication,none,none,0,0.0
+44565,replication,embedding,a,0,0.0
+44565,replication,embedding,b,1,30.337767
+44565,replication,embedding,non,0,0.0
+44565,replication,after layer 1,a,0,10.769749
+44565,replication,after layer 1,b,1,19.690004
+44565,replication,after layer 1,non,0,0.046318054
+44565,replication,after layer 2,a,1,23.217598
+44565,replication,after layer 2,b,0,-0.66199493
+44565,replication,after layer 2,non,0,0.3074398
+44565,replication,final,a,1,28.946474
+44565,replication,final,b,0,-0.79507446
+44565,replication,final,non,0,0.682374
+10815,replication,none,none,0,0.0
+10815,replication,embedding,a,0,0.0
+10815,replication,embedding,b,1,19.778688
+10815,replication,embedding,non,0,0.0
+10815,replication,after layer 1,a,0,10.78723
+10815,replication,after layer 1,b,1,11.624
+10815,replication,after layer 1,non,1,3.595539
+10815,replication,after layer 2,a,1,13.735812
+10815,replication,after layer 2,b,1,2.6905222
+10815,replication,after layer 2,non,0,2.179618
+10815,replication,final,a,1,20.97845
+10815,replication,final,b,0,-0.6476164
+10815,replication,final,non,1,6.2445526
+22738,replication,none,none,0,0.0
+22738,replication,embedding,a,0,0.0
+22738,replication,embedding,b,1,24.777405
+22738,replication,embedding,non,0,0.0
+22738,replication,after layer 1,a,0,8.5175085
+22738,replication,after layer 1,b,1,16.742931
+22738,replication,after layer 1,non,0,5.2233696
+22738,replication,after layer 2,a,0,16.95423
+22738,replication,after layer 2,b,0,-5.3121014
+22738,replication,after layer 2,non,0,1.8576756
+22738,replication,final,a,1,24.845882
+22738,replication,final,b,0,-3.5313406
+22738,replication,final,non,0,2.432806
+38787,replication,none,none,0,0.0
+38787,replication,embedding,a,0,0.0
+38787,replication,embedding,b,1,25.001625
+38787,replication,embedding,non,0,0.0
+38787,replication,after layer 1,a,0,8.385391
+38787,replication,after layer 1,b,1,13.125784
+38787,replication,after layer 1,non,0,1.0031395
+38787,replication,after layer 2,a,1,17.078424
+38787,replication,after layer 2,b,0,0.02648449
+38787,replication,after layer 2,non,0,-0.18902779
+38787,replication,final,a,1,23.269865
+38787,replication,final,b,0,-0.8413124
+38787,replication,final,non,0,0.21897507
+49896,replication,none,none,0,0.0
+49896,replication,embedding,a,0,0.0
+49896,replication,embedding,b,1,31.231884
+49896,replication,embedding,non,0,0.0
+49896,replication,after layer 1,a,0,16.945076
+49896,replication,after layer 1,b,1,21.661514
+49896,replication,after layer 1,non,0,3.5056758
+49896,replication,after layer 2,a,0,25.817543
+49896,replication,after layer 2,b,0,-1.8618851
+49896,replication,after layer 2,non,0,-0.030244827
+49896,replication,final,a,1,31.21136
+49896,replication,final,b,0,-2.0615492
+49896,replication,final,non,0,0.84259796
+1717,replication,none,none,0,0.0
+1717,replication,embedding,a,0,0.0
+1717,replication,embedding,b,1,22.11034
+1717,replication,embedding,non,0,0.0
+1717,replication,after layer 1,a,0,10.57116
+1717,replication,after layer 1,b,1,10.473425
+1717,replication,after layer 1,non,0,3.7034578
+1717,replication,after layer 2,a,1,20.986628
+1717,replication,after layer 2,b,0,-3.7068634
+1717,replication,after layer 2,non,0,0.10028744
+1717,replication,final,a,1,24.059797
+1717,replication,final,b,0,-3.6320877
+1717,replication,final,non,0,0.4430046
+5682,replication,none,none,0,0.0
+5682,replication,embedding,a,0,0.0
+5682,replication,embedding,b,1,31.880478
+5682,replication,embedding,non,0,0.0
+5682,replication,after layer 1,a,0,6.571597
+5682,replication,after layer 1,b,1,21.18779
+5682,replication,after layer 1,non,0,-0.078884125
+5682,replication,after layer 2,a,0,16.318073
+5682,replication,after layer 2,b,0,-0.2539196
+5682,replication,after layer 2,non,0,-0.6209345
+5682,replication,final,a,1,32.30338
+5682,replication,final,b,0,-0.97114944
+5682,replication,final,non,0,3.169201
+24396,replication,none,none,0,0.0
+24396,replication,embedding,a,0,0.0
+24396,replication,embedding,b,1,28.400799
+24396,replication,embedding,non,0,0.0
+24396,replication,after layer 1,a,0,9.886965
+24396,replication,after layer 1,b,1,13.364775
+24396,replication,after layer 1,non,0,4.317665
+24396,replication,after layer 2,a,0,18.377703
+24396,replication,after layer 2,b,0,-0.67090225
+24396,replication,after layer 2,non,0,0.37782001
+24396,replication,final,a,1,28.236565
+24396,replication,final,b,0,-1.1265316
+24396,replication,final,non,0,6.246933
+39005,replication,none,none,0,0.0
+39005,replication,embedding,a,0,0.0
+39005,replication,embedding,b,1,30.839535
+39005,replication,embedding,non,0,0.0
+39005,replication,after layer 1,a,0,17.003351
+39005,replication,after layer 1,b,0,6.100621
+39005,replication,after layer 1,non,0,1.0969391
+39005,replication,after layer 2,a,0,25.622797
+39005,replication,after layer 2,b,0,-1.5695572
+39005,replication,after layer 2,non,0,1.1670761
+39005,replication,final,a,1,32.57692
+39005,replication,final,b,0,-1.3525772
+39005,replication,final,non,0,3.0038023
+6968,replication,none,none,0,0.0
+6968,replication,embedding,a,0,0.0
+6968,replication,embedding,b,1,16.8091
+6968,replication,embedding,non,0,0.0
+6968,replication,after layer 1,a,0,4.7361555
+6968,replication,after layer 1,b,1,11.640178
+6968,replication,after layer 1,non,0,4.4043684
+6968,replication,after layer 2,a,0,9.344383
+6968,replication,after layer 2,b,1,2.384758
+6968,replication,after layer 2,non,0,-0.21629906
+6968,replication,final,a,1,17.27476
+6968,replication,final,b,1,1.9746552
+6968,replication,final,non,1,4.2657795
+35171,replication,none,none,0,0.0
+35171,replication,embedding,a,0,0.0
+35171,replication,embedding,b,1,15.21307
+35171,replication,embedding,non,0,0.0
+35171,replication,after layer 1,a,0,2.8984222
+35171,replication,after layer 1,b,1,9.669868
+35171,replication,after layer 1,non,0,1.8349733
+35171,replication,after layer 2,a,1,6.9023933
+35171,replication,after layer 2,b,0,1.0062408
+35171,replication,after layer 2,non,0,1.4114275
+35171,replication,final,a,1,11.284543
+35171,replication,final,b,0,-0.03802681
+35171,replication,final,non,1,9.645755
+1394,replication,none,none,0,0.0
+1394,replication,embedding,a,0,0.0
+1394,replication,embedding,b,1,23.786367
+1394,replication,embedding,non,0,0.0
+1394,replication,after layer 1,a,0,7.720833
+1394,replication,after layer 1,b,1,15.98975
+1394,replication,after layer 1,non,0,2.665989
+1394,replication,after layer 2,a,0,15.563963
+1394,replication,after layer 2,b,0,0.4424467
+1394,replication,after layer 2,non,0,-3.8549252
+1394,replication,final,a,1,23.982552
+1394,replication,final,b,0,-1.9937248
+1394,replication,final,non,0,-0.45847702
+2137,replication,none,none,0,0.0
+2137,replication,embedding,a,0,0.0
+2137,replication,embedding,b,1,31.278137
+2137,replication,embedding,non,0,0.0
+2137,replication,after layer 1,a,0,9.829996
+2137,replication,after layer 1,b,1,26.5825
+2137,replication,after layer 1,non,0,1.4377041
+2137,replication,after layer 2,a,1,27.905043
+2137,replication,after layer 2,b,0,-1.1970844
+2137,replication,after layer 2,non,0,0.80178356
+2137,replication,final,a,1,31.35565
+2137,replication,final,b,0,-1.1568108
+2137,replication,final,non,0,6.104432
+7394,replication,none,none,0,0.0
+7394,replication,embedding,a,0,0.0
+7394,replication,embedding,b,1,21.47711
+7394,replication,embedding,non,0,0.0
+7394,replication,after layer 1,a,0,8.096203
+7394,replication,after layer 1,b,1,11.492983
+7394,replication,after layer 1,non,1,2.620552
+7394,replication,after layer 2,a,1,15.530319
+7394,replication,after layer 2,b,0,-2.821394
+7394,replication,after layer 2,non,0,-0.44792175
+7394,replication,final,a,1,20.046816
+7394,replication,final,b,0,-2.6531181
+7394,replication,final,non,0,0.25492764
+27661,replication,none,none,0,0.0
+27661,replication,embedding,a,0,0.0
+27661,replication,embedding,b,1,29.662304
+27661,replication,embedding,non,0,0.0
+27661,replication,after layer 1,a,0,15.53938
+27661,replication,after layer 1,b,1,21.620628
+27661,replication,after layer 1,non,0,2.7571764
+27661,replication,after layer 2,a,0,23.048203
+27661,replication,after layer 2,b,0,-2.5887403
+27661,replication,after layer 2,non,0,-0.96872044
+27661,replication,final,a,1,28.603466
+27661,replication,final,b,0,-2.4605684
+27661,replication,final,non,0,-1.1921701
+15528,replication,none,none,0,0.0
+15528,replication,embedding,a,0,0.0
+15528,replication,embedding,b,1,27.981197
+15528,replication,embedding,non,0,0.0
+15528,replication,after layer 1,a,0,13.101113
+15528,replication,after layer 1,b,1,15.641024
+15528,replication,after layer 1,non,0,3.2815943
+15528,replication,after layer 2,a,0,20.842009
+15528,replication,after layer 2,b,0,0.48082256
+15528,replication,after layer 2,non,0,-1.0921373
+15528,replication,final,a,1,27.516438
+15528,replication,final,b,0,-1.3364897
+15528,replication,final,non,0,3.3188257
+12854,replication,none,none,0,0.0
+12854,replication,embedding,a,0,0.0
+12854,replication,embedding,b,1,17.811686
+12854,replication,embedding,non,0,0.0
+12854,replication,after layer 1,a,0,4.267659
+12854,replication,after layer 1,b,1,8.427444
+12854,replication,after layer 1,non,1,3.9305
+12854,replication,after layer 2,a,0,9.916737
+12854,replication,after layer 2,b,0,2.6870537
+12854,replication,after layer 2,non,0,-2.5292387
+12854,replication,final,a,1,19.214731
+12854,replication,final,b,0,-0.9835758
+12854,replication,final,non,0,2.7027416
+51308,replication,none,none,0,0.0
+51308,replication,embedding,a,0,0.0
+51308,replication,embedding,b,1,20.623573
+51308,replication,embedding,non,0,0.0
+51308,replication,after layer 1,a,0,7.753849
+51308,replication,after layer 1,b,1,12.378419
+51308,replication,after layer 1,non,0,2.880622
+51308,replication,after layer 2,a,1,14.426475
+51308,replication,after layer 2,b,0,2.8047428
+51308,replication,after layer 2,non,0,-1.3811235
+51308,replication,final,a,1,21.368599
+51308,replication,final,b,0,-0.7102127
+51308,replication,final,non,0,-1.643981
+2800,replication,none,none,0,0.0
+2800,replication,embedding,a,0,0.0
+2800,replication,embedding,b,1,22.156582
+2800,replication,embedding,non,0,0.0
+2800,replication,after layer 1,a,0,6.1459503
+2800,replication,after layer 1,b,1,15.532726
+2800,replication,after layer 1,non,0,2.1201534
+2800,replication,after layer 2,a,0,11.832695
+2800,replication,after layer 2,b,0,-3.06003
+2800,replication,after layer 2,non,0,0.46206284
+2800,replication,final,a,1,20.992006
+2800,replication,final,b,0,1.725687
+2800,replication,final,non,0,2.904705
+7949,replication,none,none,0,0.0
+7949,replication,embedding,a,0,0.0
+7949,replication,embedding,b,1,16.718481
+7949,replication,embedding,non,0,0.0
+7949,replication,after layer 1,a,0,4.263357
+7949,replication,after layer 1,b,1,4.327857
+7949,replication,after layer 1,non,0,1.414154
+7949,replication,after layer 2,a,1,10.190823
+7949,replication,after layer 2,b,0,-6.23116
+7949,replication,after layer 2,non,0,-4.634611
+7949,replication,final,a,1,15.339927
+7949,replication,final,b,0,-7.4888496
+7949,replication,final,non,0,-3.8504105
+3895,replication,none,none,0,0.0
+3895,replication,embedding,a,0,0.0
+3895,replication,embedding,b,1,28.829136
+3895,replication,embedding,non,0,0.0
+3895,replication,after layer 1,a,0,7.0951304
+3895,replication,after layer 1,b,1,12.073781
+3895,replication,after layer 1,non,0,3.12041
+3895,replication,after layer 2,a,0,16.07627
+3895,replication,after layer 2,b,0,-1.235753
+3895,replication,after layer 2,non,0,0.6242485
+3895,replication,final,a,1,26.3172
+3895,replication,final,b,0,-1.6823149
+3895,replication,final,non,0,7.592044
+34116,replication,none,none,0,0.0
+34116,replication,embedding,a,0,0.0
+34116,replication,embedding,b,1,19.470795
+34116,replication,embedding,non,0,0.0
+34116,replication,after layer 1,a,0,5.8978214
+34116,replication,after layer 1,b,1,10.986736
+34116,replication,after layer 1,non,0,5.99469
+34116,replication,after layer 2,a,0,11.1866255
+34116,replication,after layer 2,b,0,-2.7725286
+34116,replication,after layer 2,non,0,0.23461103
+34116,replication,final,a,1,19.241062
+34116,replication,final,b,0,-1.8589716
+34116,replication,final,non,0,4.576457
+45843,replication,none,none,0,0.0
+45843,replication,embedding,a,0,0.0
+45843,replication,embedding,b,1,28.376923
+45843,replication,embedding,non,0,0.0
+45843,replication,after layer 1,a,0,7.765133
+45843,replication,after layer 1,b,1,15.456904
+45843,replication,after layer 1,non,0,5.4599724
+45843,replication,after layer 2,a,0,17.227749
+45843,replication,after layer 2,b,0,-5.536586
+45843,replication,after layer 2,non,0,0.44823742
+45843,replication,final,a,1,27.986076
+45843,replication,final,b,0,-4.760517
+45843,replication,final,non,0,1.2927003
+51482,replication,none,none,0,0.0
+51482,replication,embedding,a,0,0.0
+51482,replication,embedding,b,1,25.66948
+51482,replication,embedding,non,0,0.0
+51482,replication,after layer 1,a,0,3.4445362
+51482,replication,after layer 1,b,1,16.957108
+51482,replication,after layer 1,non,0,-0.53476906
+51482,replication,after layer 2,a,0,14.632645
+51482,replication,after layer 2,b,0,0.6588764
+51482,replication,after layer 2,non,0,-1.0199423
+51482,replication,final,a,1,24.844162
+51482,replication,final,b,0,-0.18169785
+51482,replication,final,non,0,0.5964165
+3977,replication,none,none,0,0.0
+3977,replication,embedding,a,0,0.0
+3977,replication,embedding,b,1,22.305395
+3977,replication,embedding,non,0,0.0
+3977,replication,after layer 1,a,0,8.332684
+3977,replication,after layer 1,b,1,16.945196
+3977,replication,after layer 1,non,0,0.47474003
+3977,replication,after layer 2,a,0,13.1821785
+3977,replication,after layer 2,b,0,4.3476973
+3977,replication,after layer 2,non,0,0.63908195
+3977,replication,final,a,1,21.002151
+3977,replication,final,b,1,7.4338264
+3977,replication,final,non,1,15.799537
+8191,replication,none,none,0,0.0
+8191,replication,embedding,a,0,0.0
+8191,replication,embedding,b,1,20.411709
+8191,replication,embedding,non,0,0.0
+8191,replication,after layer 1,a,0,13.175424
+8191,replication,after layer 1,b,1,15.241412
+8191,replication,after layer 1,non,0,2.3492289
+8191,replication,after layer 2,a,0,16.196396
+8191,replication,after layer 2,b,0,-1.058692
+8191,replication,after layer 2,non,0,0.012354851
+8191,replication,final,a,1,21.18571
+8191,replication,final,b,0,-3.2771025
+8191,replication,final,non,0,0.38190937
+32783,replication,none,none,0,0.0
+32783,replication,embedding,a,0,0.0
+32783,replication,embedding,b,1,12.3419895
+32783,replication,embedding,non,0,0.0
+32783,replication,after layer 1,a,0,3.0470161
+32783,replication,after layer 1,b,0,2.4033022
+32783,replication,after layer 1,non,0,2.0102615
+32783,replication,after layer 2,a,0,6.449257
+32783,replication,after layer 2,b,0,-1.7522078
+32783,replication,after layer 2,non,0,0.1694336
+32783,replication,final,a,1,13.186372
+32783,replication,final,b,0,-1.4740701
+32783,replication,final,non,0,3.638731
+9379,replication,none,none,0,0.0
+9379,replication,embedding,a,0,0.0
+9379,replication,embedding,b,1,20.377876
+9379,replication,embedding,non,0,0.0
+9379,replication,after layer 1,a,0,9.907747
+9379,replication,after layer 1,b,1,12.914755
+9379,replication,after layer 1,non,0,2.9083805
+9379,replication,after layer 2,a,1,13.943033
+9379,replication,after layer 2,b,0,-4.829767
+9379,replication,after layer 2,non,0,-0.42093277
+9379,replication,final,a,1,19.800755
+9379,replication,final,b,0,-3.4757833
+9379,replication,final,non,1,2.504219
+6081,replication,none,none,0,0.0
+6081,replication,embedding,a,0,0.0
+6081,replication,embedding,b,1,24.526861
+6081,replication,embedding,non,0,0.0
+6081,replication,after layer 1,a,0,7.624153
+6081,replication,after layer 1,b,1,18.694252
+6081,replication,after layer 1,non,0,0.5975914
+6081,replication,after layer 2,a,1,18.79314
+6081,replication,after layer 2,b,0,1.2168121
+6081,replication,after layer 2,non,0,-1.3775616
+6081,replication,final,a,1,27.52542
+6081,replication,final,b,0,-0.31544304
+6081,replication,final,non,0,3.4126043
+16220,replication,none,none,0,0.0
+16220,replication,embedding,a,0,0.0
+16220,replication,embedding,b,1,21.561085
+16220,replication,embedding,non,0,0.0
+16220,replication,after layer 1,a,0,1.8297415
+16220,replication,after layer 1,b,1,14.761285
+16220,replication,after layer 1,non,0,4.964898
+16220,replication,after layer 2,a,0,12.792524
+16220,replication,after layer 2,b,0,-1.5441751
+16220,replication,after layer 2,non,0,-1.0997429
+16220,replication,final,a,1,21.209446
+16220,replication,final,b,0,-2.5823193
+16220,replication,final,non,0,-1.2136259
+35540,replication,none,none,0,0.0
+35540,replication,embedding,a,0,0.0
+35540,replication,embedding,b,1,23.117214
+35540,replication,embedding,non,0,0.0
+35540,replication,after layer 1,a,0,8.93973
+35540,replication,after layer 1,b,1,19.151876
+35540,replication,after layer 1,non,0,3.9670677
+35540,replication,after layer 2,a,1,18.241676
+35540,replication,after layer 2,b,0,-2.2922764
+35540,replication,after layer 2,non,0,-1.209795
+35540,replication,final,a,1,22.429531
+35540,replication,final,b,0,-3.1996737
+35540,replication,final,non,0,-0.3700781
+36096,replication,none,none,0,0.0
+36096,replication,embedding,a,0,0.0
+36096,replication,embedding,b,1,22.43541
+36096,replication,embedding,non,0,0.0
+36096,replication,after layer 1,a,0,5.1764984
+36096,replication,after layer 1,b,1,14.201067
+36096,replication,after layer 1,non,0,-0.16657352
+36096,replication,after layer 2,a,0,9.357845
+36096,replication,after layer 2,b,0,-1.0189381
+36096,replication,after layer 2,non,0,0.17187595
+36096,replication,final,a,1,21.988352
+36096,replication,final,b,0,-1.2623854
+36096,replication,final,non,0,1.0284338
+10927,replication,none,none,0,0.0
+10927,replication,embedding,a,0,0.0
+10927,replication,embedding,b,1,30.149471
+10927,replication,embedding,non,0,0.0
+10927,replication,after layer 1,a,0,9.009707
+10927,replication,after layer 1,b,1,26.122368
+10927,replication,after layer 1,non,0,0.6849766
+10927,replication,after layer 2,a,0,12.112902
+10927,replication,after layer 2,b,0,0.6344528
+10927,replication,after layer 2,non,0,-0.57229614
+10927,replication,final,a,1,30.461435
+10927,replication,final,b,0,-0.55619526
+10927,replication,final,non,0,5.3780565
+26083,replication,none,none,0,0.0
+26083,replication,embedding,a,0,0.0
+26083,replication,embedding,b,1,14.871546
+26083,replication,embedding,non,0,0.0
+26083,replication,after layer 1,a,0,3.8827848
+26083,replication,after layer 1,b,1,9.431108
+26083,replication,after layer 1,non,0,3.5011501
+26083,replication,after layer 2,a,0,7.6387005
+26083,replication,after layer 2,b,0,-3.3074656
+26083,replication,after layer 2,non,0,-0.18074608
+26083,replication,final,a,1,14.934255
+26083,replication,final,b,0,-2.1220713
+26083,replication,final,non,0,0.9067278
+44280,replication,none,none,0,0.0
+44280,replication,embedding,a,0,0.0
+44280,replication,embedding,b,1,25.455414
+44280,replication,embedding,non,0,0.0
+44280,replication,after layer 1,a,0,7.6948786
+44280,replication,after layer 1,b,1,20.796932
+44280,replication,after layer 1,non,0,1.07932
+44280,replication,after layer 2,a,0,14.024352
+44280,replication,after layer 2,b,0,-0.5945358
+44280,replication,after layer 2,non,0,0.087717056
+44280,replication,final,a,1,24.408234
+44280,replication,final,b,0,-1.9514236
+44280,replication,final,non,0,0.7852764
+29656,replication,none,none,0,0.0
+29656,replication,embedding,a,0,0.0
+29656,replication,embedding,b,1,16.012566
+29656,replication,embedding,non,0,0.0
+29656,replication,after layer 1,a,0,3.0077677
+29656,replication,after layer 1,b,1,12.330303
+29656,replication,after layer 1,non,0,2.4284153
+29656,replication,after layer 2,a,1,12.506512
+29656,replication,after layer 2,b,0,-2.8749256
+29656,replication,after layer 2,non,0,-0.04209709
+29656,replication,final,a,1,16.185543
+29656,replication,final,b,0,-3.0366344
+29656,replication,final,non,1,7.048088
+28858,replication,none,none,0,0.0
+28858,replication,embedding,a,0,0.0
+28858,replication,embedding,b,1,28.28379
+28858,replication,embedding,non,0,0.0
+28858,replication,after layer 1,a,0,14.12116
+28858,replication,after layer 1,b,1,9.780427
+28858,replication,after layer 1,non,0,4.449813
+28858,replication,after layer 2,a,1,20.981464
+28858,replication,after layer 2,b,0,-0.61021996
+28858,replication,after layer 2,non,0,0.652174
+28858,replication,final,a,1,28.122562
+28858,replication,final,b,0,-1.2387009
+28858,replication,final,non,0,1.1683264
+46805,replication,none,none,0,0.0
+46805,replication,embedding,a,0,0.0
+46805,replication,embedding,b,1,9.235451
+46805,replication,embedding,non,0,0.0
+46805,replication,after layer 1,a,1,1.3685226
+46805,replication,after layer 1,b,1,6.3934126
+46805,replication,after layer 1,non,0,0.045557022
+46805,replication,after layer 2,a,1,4.7836823
+46805,replication,after layer 2,b,0,-1.8067474
+46805,replication,after layer 2,non,1,0.2875595
+46805,replication,final,a,1,10.808933
+46805,replication,final,b,0,-2.206482
+46805,replication,final,non,0,-0.39526367
+2682,replication,none,none,0,0.0
+2682,replication,embedding,a,0,0.0
+2682,replication,embedding,b,1,22.299477
+2682,replication,embedding,non,0,0.0
+2682,replication,after layer 1,a,0,0.06405783
+2682,replication,after layer 1,b,0,6.125568
+2682,replication,after layer 1,non,0,3.2918468
+2682,replication,after layer 2,a,0,19.376495
+2682,replication,after layer 2,b,0,-1.9550099
+2682,replication,after layer 2,non,0,-1.4834762
+2682,replication,final,a,1,26.32395
+2682,replication,final,b,0,-2.121118
+2682,replication,final,non,0,5.561332
+19890,replication,none,none,0,0.0
+19890,replication,embedding,a,0,0.0
+19890,replication,embedding,b,1,23.756111
+19890,replication,embedding,non,0,0.0
+19890,replication,after layer 1,a,0,8.204207
+19890,replication,after layer 1,b,1,18.158058
+19890,replication,after layer 1,non,0,7.188944
+19890,replication,after layer 2,a,0,16.486881
+19890,replication,after layer 2,b,0,-2.8423014
+19890,replication,after layer 2,non,0,-0.62105846
+19890,replication,final,a,1,23.100788
+19890,replication,final,b,0,-4.439021
+19890,replication,final,non,0,-0.99807644
+27955,replication,none,none,0,0.0
+27955,replication,embedding,a,0,0.0
+27955,replication,embedding,b,1,27.971668
+27955,replication,embedding,non,0,0.0
+27955,replication,after layer 1,a,0,10.8139925
+27955,replication,after layer 1,b,1,19.67582
+27955,replication,after layer 1,non,0,4.772006
+27955,replication,after layer 2,a,0,14.266338
+27955,replication,after layer 2,b,0,-1.9681263
+27955,replication,after layer 2,non,0,1.6183434
+27955,replication,final,a,1,26.949696
+27955,replication,final,b,0,-2.4717913
+27955,replication,final,non,0,1.9919748
+30700,replication,none,none,0,0.0
+30700,replication,embedding,a,0,0.0
+30700,replication,embedding,b,1,23.104023
+30700,replication,embedding,non,0,0.0
+30700,replication,after layer 1,a,0,9.391574
+30700,replication,after layer 1,b,1,19.652916
+30700,replication,after layer 1,non,0,4.9341125
+30700,replication,after layer 2,a,0,19.259098
+30700,replication,after layer 2,b,0,-2.7365932
+30700,replication,after layer 2,non,0,0.94844913
+30700,replication,final,a,1,23.271624
+30700,replication,final,b,0,-2.7651024
+30700,replication,final,non,0,2.161561
+40728,replication,none,none,0,0.0
+40728,replication,embedding,a,0,0.0
+40728,replication,embedding,b,1,27.703686
+40728,replication,embedding,non,0,0.0
+40728,replication,after layer 1,a,0,11.396296
+40728,replication,after layer 1,b,1,19.964134
+40728,replication,after layer 1,non,0,3.4542418
+40728,replication,after layer 2,a,0,12.847328
+40728,replication,after layer 2,b,0,0.039967537
+40728,replication,after layer 2,non,0,0.58194923
+40728,replication,final,a,1,27.207277
+40728,replication,final,b,0,-0.3798666
+40728,replication,final,non,0,2.9684477
+32333,replication,none,none,0,0.0
+32333,replication,embedding,a,0,0.0
+32333,replication,embedding,b,1,26.028122
+32333,replication,embedding,non,0,0.0
+32333,replication,after layer 1,a,0,11.0785475
+32333,replication,after layer 1,b,1,17.153507
+32333,replication,after layer 1,non,0,3.408082
+32333,replication,after layer 2,a,0,16.015265
+32333,replication,after layer 2,b,0,-2.1043015
+32333,replication,after layer 2,non,0,0.24672413
+32333,replication,final,a,1,26.215244
+32333,replication,final,b,0,-1.8052855
+32333,replication,final,non,0,1.720171
+7262,replication,none,none,0,0.0
+7262,replication,embedding,a,0,0.0
+7262,replication,embedding,b,1,12.924011
+7262,replication,embedding,non,0,0.0
+7262,replication,after layer 1,a,0,2.319265
+7262,replication,after layer 1,b,1,7.8628426
+7262,replication,after layer 1,non,0,0.9905753
+7262,replication,after layer 2,a,0,6.6756186
+7262,replication,after layer 2,b,0,-0.18207836
+7262,replication,after layer 2,non,0,-0.053814888
+7262,replication,final,a,1,11.147516
+7262,replication,final,b,0,-0.9005718
+7262,replication,final,non,0,2.3766642
+39160,replication,none,none,0,0.0
+39160,replication,embedding,a,0,0.0
+39160,replication,embedding,b,1,27.734554
+39160,replication,embedding,non,0,0.0
+39160,replication,after layer 1,a,0,8.580516
+39160,replication,after layer 1,b,0,11.449788
+39160,replication,after layer 1,non,0,2.3853016
+39160,replication,after layer 2,a,0,14.285232
+39160,replication,after layer 2,b,0,0.016756058
+39160,replication,after layer 2,non,0,0.40964413
+39160,replication,final,a,1,28.610352
+39160,replication,final,b,0,-0.8755894
+39160,replication,final,non,0,1.0769024
+6731,replication,none,none,0,0.0
+6731,replication,embedding,a,0,0.0
+6731,replication,embedding,b,1,17.650368
+6731,replication,embedding,non,0,0.0
+6731,replication,after layer 1,a,0,7.269388
+6731,replication,after layer 1,b,1,14.05838
+6731,replication,after layer 1,non,0,4.045185
+6731,replication,after layer 2,a,0,9.943476
+6731,replication,after layer 2,b,0,5.3954372
+6731,replication,after layer 2,non,0,-0.27873898
+6731,replication,final,a,1,18.737003
+6731,replication,final,b,0,-0.21101856
+6731,replication,final,non,1,6.6709604
+25163,replication,none,none,0,0.0
+25163,replication,embedding,a,0,0.0
+25163,replication,embedding,b,1,20.990952
+25163,replication,embedding,non,0,0.0
+25163,replication,after layer 1,a,0,10.4835005
+25163,replication,after layer 1,b,1,9.110068
+25163,replication,after layer 1,non,0,3.8479643
+25163,replication,after layer 2,a,0,12.742554
+25163,replication,after layer 2,b,0,-4.2171907
+25163,replication,after layer 2,non,0,0.4687004
+25163,replication,final,a,1,20.159344
+25163,replication,final,b,0,-3.220233
+25163,replication,final,non,0,2.012351
+41120,replication,none,none,0,0.0
+41120,replication,embedding,a,0,0.0
+41120,replication,embedding,b,1,16.82764
+41120,replication,embedding,non,0,0.0
+41120,replication,after layer 1,a,0,7.292059
+41120,replication,after layer 1,b,1,11.483433
+41120,replication,after layer 1,non,0,1.1509066
+41120,replication,after layer 2,a,0,11.569623
+41120,replication,after layer 2,b,0,-0.30773258
+41120,replication,after layer 2,non,0,-0.15823174
+41120,replication,final,a,1,16.938702
+41120,replication,final,b,0,-0.6755791
+41120,replication,final,non,0,-0.21313858
+2138,replication,none,none,0,0.0
+2138,replication,embedding,a,0,0.0
+2138,replication,embedding,b,1,14.231245
+2138,replication,embedding,non,0,0.0
+2138,replication,after layer 1,a,0,2.766758
+2138,replication,after layer 1,b,1,5.6977863
+2138,replication,after layer 1,non,0,0.47965336
+2138,replication,after layer 2,a,1,7.8912506
+2138,replication,after layer 2,b,0,-0.1760912
+2138,replication,after layer 2,non,0,-0.71657276
+2138,replication,final,a,1,14.530712
+2138,replication,final,b,0,0.2861929
+2138,replication,final,non,0,4.745345
+36124,replication,none,none,0,0.0
+36124,replication,embedding,a,0,0.0
+36124,replication,embedding,b,1,21.657743
+36124,replication,embedding,non,0,0.0
+36124,replication,after layer 1,a,0,9.562624
+36124,replication,after layer 1,b,1,18.679808
+36124,replication,after layer 1,non,0,4.15664
+36124,replication,after layer 2,a,0,16.761753
+36124,replication,after layer 2,b,1,3.7445393
+36124,replication,after layer 2,non,0,0.09040737
+36124,replication,final,a,1,21.43208
+36124,replication,final,b,0,-0.6728287
+36124,replication,final,non,1,5.0091276
+47489,replication,none,none,0,0.0
+47489,replication,embedding,a,0,0.0
+47489,replication,embedding,b,1,20.050709
+47489,replication,embedding,non,0,0.0
+47489,replication,after layer 1,a,0,6.1127167
+47489,replication,after layer 1,b,1,13.701406
+47489,replication,after layer 1,non,0,2.6953783
+47489,replication,after layer 2,a,1,16.77927
+47489,replication,after layer 2,b,0,-2.8396645
+47489,replication,after layer 2,non,0,-1.8632221
+47489,replication,final,a,1,19.091827
+47489,replication,final,b,0,-3.2354555
+47489,replication,final,non,0,1.5151434
+29906,replication,none,none,0,0.0
+29906,replication,embedding,a,0,0.0
+29906,replication,embedding,b,1,31.074413
+29906,replication,embedding,non,0,0.0
+29906,replication,after layer 1,a,0,14.204058
+29906,replication,after layer 1,b,1,23.241262
+29906,replication,after layer 1,non,0,1.2478285
+29906,replication,after layer 2,a,1,25.004126
+29906,replication,after layer 2,b,0,-2.0512886
+29906,replication,after layer 2,non,0,1.2027626
+29906,replication,final,a,1,30.482952
+29906,replication,final,b,0,-2.155427
+29906,replication,final,non,0,1.5938225
+27777,replication,none,none,0,0.0
+27777,replication,embedding,a,0,0.0
+27777,replication,embedding,b,1,22.923254
+27777,replication,embedding,non,0,0.0
+27777,replication,after layer 1,a,0,8.071471
+27777,replication,after layer 1,b,1,16.318735
+27777,replication,after layer 1,non,0,5.6452665
+27777,replication,after layer 2,a,0,13.51892
+27777,replication,after layer 2,b,0,0.086974144
+27777,replication,after layer 2,non,0,0.6916075
+27777,replication,final,a,1,22.090092
+27777,replication,final,b,0,-2.0530329
+27777,replication,final,non,1,5.451906
+17518,replication,none,none,0,0.0
+17518,replication,embedding,a,0,0.0
+17518,replication,embedding,b,1,28.374191
+17518,replication,embedding,non,0,0.0
+17518,replication,after layer 1,a,0,16.741402
+17518,replication,after layer 1,b,1,21.33683
+17518,replication,after layer 1,non,0,5.3262415
+17518,replication,after layer 2,a,0,23.044312
+17518,replication,after layer 2,b,0,-0.75430775
+17518,replication,after layer 2,non,0,0.68405724
+17518,replication,final,a,1,28.57527
+17518,replication,final,b,0,-1.8999634
+17518,replication,final,non,1,15.829034
+20875,replication,none,none,0,0.0
+20875,replication,embedding,a,0,0.0
+20875,replication,embedding,b,1,13.43864
+20875,replication,embedding,non,0,0.0
+20875,replication,after layer 1,a,0,3.9844313
+20875,replication,after layer 1,b,0,2.6033392
+20875,replication,after layer 1,non,0,3.7028933
+20875,replication,after layer 2,a,1,7.491954
+20875,replication,after layer 2,b,0,-2.1272507
+20875,replication,after layer 2,non,0,1.5149441
+20875,replication,final,a,1,11.117786
+20875,replication,final,b,0,-0.82798576
+20875,replication,final,non,0,2.591833
+27819,replication,none,none,0,0.0
+27819,replication,embedding,a,0,0.0
+27819,replication,embedding,b,1,26.816149
+27819,replication,embedding,non,0,0.0
+27819,replication,after layer 1,a,0,12.720671
+27819,replication,after layer 1,b,1,21.996386
+27819,replication,after layer 1,non,0,6.245075
+27819,replication,after layer 2,a,0,18.56058
+27819,replication,after layer 2,b,0,-0.90456295
+27819,replication,after layer 2,non,0,0.5769682
+27819,replication,final,a,1,25.835121
+27819,replication,final,b,0,-3.1180143
+27819,replication,final,non,0,5.4761515
+34330,replication,none,none,0,0.0
+34330,replication,embedding,a,0,0.0
+34330,replication,embedding,b,1,30.5094
+34330,replication,embedding,non,0,0.0
+34330,replication,after layer 1,a,0,16.849072
+34330,replication,after layer 1,b,1,21.224316
+34330,replication,after layer 1,non,0,3.3278332
+34330,replication,after layer 2,a,0,22.834026
+34330,replication,after layer 2,b,0,-1.3534498
+34330,replication,after layer 2,non,0,-0.22342205
+34330,replication,final,a,1,30.259178
+34330,replication,final,b,0,-1.6546955
+34330,replication,final,non,0,6.3946495
+45627,replication,none,none,0,0.0
+45627,replication,embedding,a,0,0.0
+45627,replication,embedding,b,1,17.011707
+45627,replication,embedding,non,0,0.0
+45627,replication,after layer 1,a,0,6.6140785
+45627,replication,after layer 1,b,1,6.3356943
+45627,replication,after layer 1,non,0,5.6961946
+45627,replication,after layer 2,a,1,14.834344
+45627,replication,after layer 2,b,0,-0.56373787
+45627,replication,after layer 2,non,0,-0.18135262
+45627,replication,final,a,1,18.426994
+45627,replication,final,b,0,1.0772877
+45627,replication,final,non,0,1.2991819
+27670,replication,none,none,0,0.0
+27670,replication,embedding,a,0,0.0
+27670,replication,embedding,b,1,27.07143
+27670,replication,embedding,non,0,0.0
+27670,replication,after layer 1,a,0,7.3460236
+27670,replication,after layer 1,b,1,17.851887
+27670,replication,after layer 1,non,0,4.4714212
+27670,replication,after layer 2,a,0,16.136883
+27670,replication,after layer 2,b,0,-2.118209
+27670,replication,after layer 2,non,0,-0.96284866
+27670,replication,final,a,1,28.612995
+27670,replication,final,b,0,-2.2348995
+27670,replication,final,non,0,-0.10270023
+20374,replication,none,none,0,0.0
+20374,replication,embedding,a,0,0.0
+20374,replication,embedding,b,1,28.177694
+20374,replication,embedding,non,0,0.0
+20374,replication,after layer 1,a,0,11.877444
+20374,replication,after layer 1,b,1,16.974762
+20374,replication,after layer 1,non,0,5.986429
+20374,replication,after layer 2,a,0,19.67489
+20374,replication,after layer 2,b,0,-2.48744
+20374,replication,after layer 2,non,0,-2.940177
+20374,replication,final,a,1,25.905989
+20374,replication,final,b,0,-3.568675
+20374,replication,final,non,0,-2.3681803
+4797,replication,none,none,0,0.0
+4797,replication,embedding,a,0,0.0
+4797,replication,embedding,b,1,25.41063
+4797,replication,embedding,non,0,0.0
+4797,replication,after layer 1,a,0,9.949845
+4797,replication,after layer 1,b,1,18.193764
+4797,replication,after layer 1,non,0,4.605688
+4797,replication,after layer 2,a,0,13.428175
+4797,replication,after layer 2,b,0,-1.7428751
+4797,replication,after layer 2,non,0,0.45483685
+4797,replication,final,a,1,23.76107
+4797,replication,final,b,0,-2.4842176
+4797,replication,final,non,0,-0.63170815
+6060,replication,none,none,0,0.0
+6060,replication,embedding,a,0,0.0
+6060,replication,embedding,b,1,15.099399
+6060,replication,embedding,non,0,0.0
+6060,replication,after layer 1,a,0,3.2440615
+6060,replication,after layer 1,b,1,10.426246
+6060,replication,after layer 1,non,0,1.2452683
+6060,replication,after layer 2,a,0,8.493992
+6060,replication,after layer 2,b,0,-0.5109701
+6060,replication,after layer 2,non,0,0.12143612
+6060,replication,final,a,1,16.508575
+6060,replication,final,b,0,-1.2187042
+6060,replication,final,non,0,0.40329838
+11029,replication,none,none,0,0.0
+11029,replication,embedding,a,0,0.0
+11029,replication,embedding,b,1,20.195738
+11029,replication,embedding,non,0,0.0
+11029,replication,after layer 1,a,1,9.181032
+11029,replication,after layer 1,b,1,9.096529
+11029,replication,after layer 1,non,1,4.9786806
+11029,replication,after layer 2,a,1,16.873064
+11029,replication,after layer 2,b,0,-5.3635674
+11029,replication,after layer 2,non,0,0.081703186
+11029,replication,final,a,1,19.980684
+11029,replication,final,b,0,-4.2790365
+11029,replication,final,non,0,2.3202467
+22152,replication,none,none,0,0.0
+22152,replication,embedding,a,0,0.0
+22152,replication,embedding,b,1,31.301197
+22152,replication,embedding,non,0,0.0
+22152,replication,after layer 1,a,0,11.970987
+22152,replication,after layer 1,b,1,22.087269
+22152,replication,after layer 1,non,0,0.48137474
+22152,replication,after layer 2,a,0,21.599323
+22152,replication,after layer 2,b,0,0.4526949
+22152,replication,after layer 2,non,0,-0.41181374
+22152,replication,final,a,1,32.037
+22152,replication,final,b,0,-0.9951477
+22152,replication,final,non,0,1.4734392
+28282,replication,none,none,0,0.0
+28282,replication,embedding,a,0,0.0
+28282,replication,embedding,b,1,21.702602
+28282,replication,embedding,non,0,0.0
+28282,replication,after layer 1,a,0,6.932292
+28282,replication,after layer 1,b,1,9.689869
+28282,replication,after layer 1,non,0,6.8710537
+28282,replication,after layer 2,a,0,14.944655
+28282,replication,after layer 2,b,0,-1.0939846
+28282,replication,after layer 2,non,0,1.1740055
+28282,replication,final,a,1,22.752296
+28282,replication,final,b,0,-1.6963139
+28282,replication,final,non,0,0.6666546
+33177,replication,none,none,0,0.0
+33177,replication,embedding,a,0,0.0
+33177,replication,embedding,b,1,18.162285
+33177,replication,embedding,non,0,0.0
+33177,replication,after layer 1,a,0,11.009066
+33177,replication,after layer 1,b,1,16.544622
+33177,replication,after layer 1,non,0,6.0284863
+33177,replication,after layer 2,a,0,10.340957
+33177,replication,after layer 2,b,0,3.902834
+33177,replication,after layer 2,non,0,-0.63766956
+33177,replication,final,a,1,19.08717
+33177,replication,final,b,0,-1.5764012
+33177,replication,final,non,0,1.8983784
+45329,replication,none,none,0,0.0
+45329,replication,embedding,a,0,0.0
+45329,replication,embedding,b,1,18.435257
+45329,replication,embedding,non,0,0.0
+45329,replication,after layer 1,a,0,4.2967415
+45329,replication,after layer 1,b,1,10.525396
+45329,replication,after layer 1,non,0,0.866704
+45329,replication,after layer 2,a,0,10.878912
+45329,replication,after layer 2,b,0,-2.3314047
+45329,replication,after layer 2,non,0,-1.1904516
+45329,replication,final,a,1,17.417402
+45329,replication,final,b,0,-0.509387
+45329,replication,final,non,1,5.0454674
+33449,replication,none,none,0,0.0
+33449,replication,embedding,a,0,0.0
+33449,replication,embedding,b,1,23.393332
+33449,replication,embedding,non,0,0.0
+33449,replication,after layer 1,a,0,10.941361
+33449,replication,after layer 1,b,1,15.263076
+33449,replication,after layer 1,non,0,5.171917
+33449,replication,after layer 2,a,0,16.6119
+33449,replication,after layer 2,b,0,0.26818562
+33449,replication,after layer 2,non,0,0.31007195
+33449,replication,final,a,1,23.85609
+33449,replication,final,b,0,-1.8773704
+33449,replication,final,non,0,-0.082746506
+40540,replication,none,none,0,0.0
+40540,replication,embedding,a,0,0.0
+40540,replication,embedding,b,1,24.18375
+40540,replication,embedding,non,0,0.0
+40540,replication,after layer 1,a,0,11.673488
+40540,replication,after layer 1,b,1,9.318219
+40540,replication,after layer 1,non,0,2.999753
+40540,replication,after layer 2,a,1,15.193116
+40540,replication,after layer 2,b,0,-1.8278189
+40540,replication,after layer 2,non,0,-0.05789852
+40540,replication,final,a,1,20.603485
+40540,replication,final,b,0,-2.13943
+40540,replication,final,non,0,1.8377256
+35637,replication,none,none,0,0.0
+35637,replication,embedding,a,0,0.0
+35637,replication,embedding,b,1,16.6973
+35637,replication,embedding,non,0,0.0
+35637,replication,after layer 1,a,0,5.8265357
+35637,replication,after layer 1,b,1,7.594752
+35637,replication,after layer 1,non,0,1.4155192
+35637,replication,after layer 2,a,0,9.360287
+35637,replication,after layer 2,b,0,-0.3701558
+35637,replication,after layer 2,non,0,-1.0688691
+35637,replication,final,a,1,13.139824
+35637,replication,final,b,0,-1.9003859
+35637,replication,final,non,0,3.1579423
+46207,replication,none,none,0,0.0
+46207,replication,embedding,a,0,0.0
+46207,replication,embedding,b,1,20.63358
+46207,replication,embedding,non,0,0.0
+46207,replication,after layer 1,a,0,5.551698
+46207,replication,after layer 1,b,1,15.613592
+46207,replication,after layer 1,non,0,1.0401039
+46207,replication,after layer 2,a,0,8.634477
+46207,replication,after layer 2,b,0,-1.2063189
+46207,replication,after layer 2,non,0,-0.06625557
+46207,replication,final,a,1,19.640976
+46207,replication,final,b,0,-1.287962
+46207,replication,final,non,1,3.4036484
+13195,replication,none,none,0,0.0
+13195,replication,embedding,a,0,0.0
+13195,replication,embedding,b,1,24.956713
+13195,replication,embedding,non,0,0.0
+13195,replication,after layer 1,a,0,6.309657
+13195,replication,after layer 1,b,1,20.052887
+13195,replication,after layer 1,non,0,4.1438274
+13195,replication,after layer 2,a,0,16.987268
+13195,replication,after layer 2,b,0,0.8004761
+13195,replication,after layer 2,non,0,1.0500345
+13195,replication,final,a,1,23.84702
+13195,replication,final,b,0,-2.6248045
+13195,replication,final,non,0,1.4026852
+19350,replication,none,none,0,0.0
+19350,replication,embedding,a,0,0.0
+19350,replication,embedding,b,1,26.777094
+19350,replication,embedding,non,0,0.0
+19350,replication,after layer 1,a,0,13.473845
+19350,replication,after layer 1,b,1,19.236336
+19350,replication,after layer 1,non,0,3.673975
+19350,replication,after layer 2,a,0,19.162014
+19350,replication,after layer 2,b,0,-3.2584038
+19350,replication,after layer 2,non,0,0.4793749
+19350,replication,final,a,1,26.796238
+19350,replication,final,b,0,-2.8607464
+19350,replication,final,non,0,0.49795723
+31862,replication,none,none,0,0.0
+31862,replication,embedding,a,0,0.0
+31862,replication,embedding,b,1,25.951717
+31862,replication,embedding,non,0,0.0
+31862,replication,after layer 1,a,0,14.132617
+31862,replication,after layer 1,b,1,16.563686
+31862,replication,after layer 1,non,0,2.7416935
+31862,replication,after layer 2,a,0,18.534264
+31862,replication,after layer 2,b,0,-1.9743462
+31862,replication,after layer 2,non,0,-0.4508114
+31862,replication,final,a,1,24.59262
+31862,replication,final,b,0,-3.0892076
+31862,replication,final,non,0,-0.9010277
+28649,replication,none,none,0,0.0
+28649,replication,embedding,a,0,0.0
+28649,replication,embedding,b,1,26.191746
+28649,replication,embedding,non,0,0.0
+28649,replication,after layer 1,a,0,8.466048
+28649,replication,after layer 1,b,1,18.125555
+28649,replication,after layer 1,non,0,0.9873247
+28649,replication,after layer 2,a,0,14.528357
+28649,replication,after layer 2,b,0,1.1599531
+28649,replication,after layer 2,non,0,1.358036
+28649,replication,final,a,1,25.168121
+28649,replication,final,b,0,-1.0571918
+28649,replication,final,non,0,3.22935
+14390,replication,none,none,0,0.0
+14390,replication,embedding,a,0,0.0
+14390,replication,embedding,b,1,19.27235
+14390,replication,embedding,non,0,0.0
+14390,replication,after layer 1,a,0,8.66914
+14390,replication,after layer 1,b,1,14.690685
+14390,replication,after layer 1,non,0,2.504138
+14390,replication,after layer 2,a,1,11.117244
+14390,replication,after layer 2,b,0,1.9756918
+14390,replication,after layer 2,non,0,0.47621632
+14390,replication,final,a,1,18.983067
+14390,replication,final,b,0,-0.76764965
+14390,replication,final,non,0,3.896378
+29127,replication,none,none,0,0.0
+29127,replication,embedding,a,0,0.0
+29127,replication,embedding,b,1,24.866644
+29127,replication,embedding,non,0,0.0
+29127,replication,after layer 1,a,0,11.825465
+29127,replication,after layer 1,b,0,8.5092745
+29127,replication,after layer 1,non,0,0.4265623
+29127,replication,after layer 2,a,0,15.574375
+29127,replication,after layer 2,b,0,-0.4912386
+29127,replication,after layer 2,non,0,1.7775803
+29127,replication,final,a,1,25.71064
+29127,replication,final,b,0,-1.6289625
+29127,replication,final,non,0,2.2803154
+24624,replication,none,none,0,0.0
+24624,replication,embedding,a,0,0.0
+24624,replication,embedding,b,1,24.72993
+24624,replication,embedding,non,0,0.0
+24624,replication,after layer 1,a,0,4.4701443
+24624,replication,after layer 1,b,1,20.707664
+24624,replication,after layer 1,non,0,2.631814
+24624,replication,after layer 2,a,0,12.007601
+24624,replication,after layer 2,b,0,-1.0373764
+24624,replication,after layer 2,non,0,0.30779648
+24624,replication,final,a,1,23.614693
+24624,replication,final,b,0,-2.1563158
+24624,replication,final,non,0,0.04821396
+51379,replication,none,none,0,0.0
+51379,replication,embedding,a,0,0.0
+51379,replication,embedding,b,1,20.285278
+51379,replication,embedding,non,0,0.0
+51379,replication,after layer 1,a,0,10.014008
+51379,replication,after layer 1,b,1,9.824744
+51379,replication,after layer 1,non,0,3.8693705
+51379,replication,after layer 2,a,1,13.998484
+51379,replication,after layer 2,b,0,-0.4548397
+51379,replication,after layer 2,non,0,2.2999973
+51379,replication,final,a,1,21.367205
+51379,replication,final,b,0,-1.0509205
+51379,replication,final,non,0,2.8392906
+31060,replication,none,none,0,0.0
+31060,replication,embedding,a,0,0.0
+31060,replication,embedding,b,1,24.533798
+31060,replication,embedding,non,0,0.0
+31060,replication,after layer 1,a,0,8.654376
+31060,replication,after layer 1,b,1,9.5241995
+31060,replication,after layer 1,non,0,2.7234325
+31060,replication,after layer 2,a,0,12.231205
+31060,replication,after layer 2,b,0,-2.5894356
+31060,replication,after layer 2,non,0,0.5877819
+31060,replication,final,a,1,22.866875
+31060,replication,final,b,0,-2.3340569
+31060,replication,final,non,0,0.23894215
+5860,replication,none,none,0,0.0
+5860,replication,embedding,a,0,0.0
+5860,replication,embedding,b,1,31.889196
+5860,replication,embedding,non,0,0.0
+5860,replication,after layer 1,a,0,11.919764
+5860,replication,after layer 1,b,1,21.22588
+5860,replication,after layer 1,non,0,1.7238398
+5860,replication,after layer 2,a,0,16.770424
+5860,replication,after layer 2,b,0,0.63607407
+5860,replication,after layer 2,non,0,0.12147522
+5860,replication,final,a,1,30.631905
+5860,replication,final,b,0,-0.669425
+5860,replication,final,non,0,3.114912
+47662,replication,none,none,0,0.0
+47662,replication,embedding,a,0,0.0
+47662,replication,embedding,b,1,21.194344
+47662,replication,embedding,non,0,0.0
+47662,replication,after layer 1,a,0,9.140014
+47662,replication,after layer 1,b,1,12.652235
+47662,replication,after layer 1,non,0,3.1675973
+47662,replication,after layer 2,a,1,13.822051
+47662,replication,after layer 2,b,0,-1.0941935
+47662,replication,after layer 2,non,0,2.5575857
+47662,replication,final,a,1,22.120941
+47662,replication,final,b,0,-0.22703648
+47662,replication,final,non,0,8.092689
+2330,replication,none,none,0,0.0
+2330,replication,embedding,a,0,0.0
+2330,replication,embedding,b,1,20.54124
+2330,replication,embedding,non,0,0.0
+2330,replication,after layer 1,a,0,7.504649
+2330,replication,after layer 1,b,1,17.030483
+2330,replication,after layer 1,non,0,2.1525822
+2330,replication,after layer 2,a,0,15.275216
+2330,replication,after layer 2,b,0,-2.7220984
+2330,replication,after layer 2,non,0,-1.2282057
+2330,replication,final,a,1,21.844633
+2330,replication,final,b,0,-1.9044752
+2330,replication,final,non,0,2.2191544
+46136,replication,none,none,0,0.0
+46136,replication,embedding,a,0,0.0
+46136,replication,embedding,b,1,26.939835
+46136,replication,embedding,non,0,0.0
+46136,replication,after layer 1,a,1,16.963146
+46136,replication,after layer 1,b,1,15.593778
+46136,replication,after layer 1,non,0,3.5184183
+46136,replication,after layer 2,a,1,22.35268
+46136,replication,after layer 2,b,0,-1.0156336
+46136,replication,after layer 2,non,0,0.1590023
+46136,replication,final,a,1,25.682543
+46136,replication,final,b,0,-0.9735756
+46136,replication,final,non,0,2.1211352
+11900,replication,none,none,0,0.0
+11900,replication,embedding,a,0,0.0
+11900,replication,embedding,b,1,22.588516
+11900,replication,embedding,non,0,0.0
+11900,replication,after layer 1,a,0,4.8177013
+11900,replication,after layer 1,b,1,15.101542
+11900,replication,after layer 1,non,0,3.332405
+11900,replication,after layer 2,a,0,12.334535
+11900,replication,after layer 2,b,0,2.6307936
+11900,replication,after layer 2,non,0,0.93885326
+11900,replication,final,a,1,23.32484
+11900,replication,final,b,0,0.48823833
+11900,replication,final,non,0,2.9766188
+33512,replication,none,none,0,0.0
+33512,replication,embedding,a,0,0.0
+33512,replication,embedding,b,1,24.558214
+33512,replication,embedding,non,0,0.0
+33512,replication,after layer 1,a,0,7.603878
+33512,replication,after layer 1,b,1,15.388433
+33512,replication,after layer 1,non,0,0.057985306
+33512,replication,after layer 2,a,0,15.147074
+33512,replication,after layer 2,b,0,-2.6470413
+33512,replication,after layer 2,non,0,0.28319168
+33512,replication,final,a,1,24.423243
+33512,replication,final,b,0,-2.6699867
+33512,replication,final,non,0,0.24215078
+42699,replication,none,none,0,0.0
+42699,replication,embedding,a,0,0.0
+42699,replication,embedding,b,1,21.730497
+42699,replication,embedding,non,0,0.0
+42699,replication,after layer 1,a,0,8.154761
+42699,replication,after layer 1,b,0,7.4428673
+42699,replication,after layer 1,non,0,1.6257629
+42699,replication,after layer 2,a,0,13.125267
+42699,replication,after layer 2,b,0,-0.6837368
+42699,replication,after layer 2,non,0,-2.1435242
+42699,replication,final,a,1,23.80509
+42699,replication,final,b,0,-1.3857412
+42699,replication,final,non,0,6.553775
+1122,replication,none,none,0,0.0
+1122,replication,embedding,a,0,0.0
+1122,replication,embedding,b,1,25.61438
+1122,replication,embedding,non,0,0.0
+1122,replication,after layer 1,a,0,12.129182
+1122,replication,after layer 1,b,1,17.878368
+1122,replication,after layer 1,non,0,6.7854404
+1122,replication,after layer 2,a,0,16.745708
+1122,replication,after layer 2,b,0,-3.3531084
+1122,replication,after layer 2,non,0,-0.517725
+1122,replication,final,a,1,25.067043
+1122,replication,final,b,0,-2.2871733
+1122,replication,final,non,0,2.5347366
+52839,replication,none,none,0,0.0
+52839,replication,embedding,a,0,0.0
+52839,replication,embedding,b,1,20.106865
+52839,replication,embedding,non,0,0.0
+52839,replication,after layer 1,a,0,4.750178
+52839,replication,after layer 1,b,0,6.0476418
+52839,replication,after layer 1,non,0,0.90408707
+52839,replication,after layer 2,a,0,15.683102
+52839,replication,after layer 2,b,0,-0.8186779
+52839,replication,after layer 2,non,0,-1.3983593
+52839,replication,final,a,1,22.704802
+52839,replication,final,b,0,-0.8833513
+52839,replication,final,non,0,-0.8069525
+15596,replication,none,none,0,0.0
+15596,replication,embedding,a,0,0.0
+15596,replication,embedding,b,1,24.11557
+15596,replication,embedding,non,0,0.0
+15596,replication,after layer 1,a,0,5.2526493
+15596,replication,after layer 1,b,1,14.337182
+15596,replication,after layer 1,non,0,2.21142
+15596,replication,after layer 2,a,0,13.021302
+15596,replication,after layer 2,b,0,-2.0745306
+15596,replication,after layer 2,non,0,-1.6466541
+15596,replication,final,a,1,24.061394
+15596,replication,final,b,0,-1.7740383
+15596,replication,final,non,0,1.6909924
+29425,replication,none,none,0,0.0
+29425,replication,embedding,a,0,0.0
+29425,replication,embedding,b,1,27.437534
+29425,replication,embedding,non,0,0.0
+29425,replication,after layer 1,a,0,4.8669653
+29425,replication,after layer 1,b,1,20.325008
+29425,replication,after layer 1,non,0,3.052867
+29425,replication,after layer 2,a,0,8.987672
+29425,replication,after layer 2,b,0,-0.85790443
+29425,replication,after layer 2,non,0,1.4989157
+29425,replication,final,a,1,26.6011
+29425,replication,final,b,0,-1.8606634
+29425,replication,final,non,0,3.9102993
+29160,replication,none,none,0,0.0
+29160,replication,embedding,a,0,0.0
+29160,replication,embedding,b,1,22.557194
+29160,replication,embedding,non,0,0.0
+29160,replication,after layer 1,a,0,9.505113
+29160,replication,after layer 1,b,1,5.557955
+29160,replication,after layer 1,non,0,3.0341196
+29160,replication,after layer 2,a,0,12.15815
+29160,replication,after layer 2,b,0,-3.362752
+29160,replication,after layer 2,non,0,-0.8590965
+29160,replication,final,a,1,20.925764
+29160,replication,final,b,0,-4.1028633
+29160,replication,final,non,0,-0.3683281
+18867,replication,none,none,0,0.0
+18867,replication,embedding,a,0,0.0
+18867,replication,embedding,b,1,16.70335
+18867,replication,embedding,non,0,0.0
+18867,replication,after layer 1,a,0,5.742981
+18867,replication,after layer 1,b,1,5.24006
+18867,replication,after layer 1,non,0,2.623145
+18867,replication,after layer 2,a,0,9.893161
+18867,replication,after layer 2,b,0,-2.0038328
+18867,replication,after layer 2,non,0,0.94407654
+18867,replication,final,a,1,16.12776
+18867,replication,final,b,0,-1.6553907
+18867,replication,final,non,0,2.3907623
+13898,replication,none,none,0,0.0
+13898,replication,embedding,a,0,0.0
+13898,replication,embedding,b,1,29.476812
+13898,replication,embedding,non,0,0.0
+13898,replication,after layer 1,a,0,10.098795
+13898,replication,after layer 1,b,1,23.355808
+13898,replication,after layer 1,non,0,0.60313225
+13898,replication,after layer 2,a,0,20.071663
+13898,replication,after layer 2,b,0,1.279252
+13898,replication,after layer 2,non,0,0.5607548
+13898,replication,final,a,1,30.243935
+13898,replication,final,b,0,0.05351448
+13898,replication,final,non,0,8.27841
+5101,replication,none,none,0,0.0
+5101,replication,embedding,a,0,0.0
+5101,replication,embedding,b,1,23.037395
+5101,replication,embedding,non,0,0.0
+5101,replication,after layer 1,a,0,4.622604
+5101,replication,after layer 1,b,1,17.752125
+5101,replication,after layer 1,non,0,2.470119
+5101,replication,after layer 2,a,0,13.529612
+5101,replication,after layer 2,b,0,6.237697
+5101,replication,after layer 2,non,0,-1.2352376
+5101,replication,final,a,1,22.36278
+5101,replication,final,b,0,0.02394247
+5101,replication,final,non,0,1.5829959
+35884,replication,none,none,0,0.0
+35884,replication,embedding,a,0,0.0
+35884,replication,embedding,b,1,24.931728
+35884,replication,embedding,non,0,0.0
+35884,replication,after layer 1,a,0,13.361419
+35884,replication,after layer 1,b,1,21.01638
+35884,replication,after layer 1,non,0,1.9350948
+35884,replication,after layer 2,a,1,21.760487
+35884,replication,after layer 2,b,0,-2.9242172
+35884,replication,after layer 2,non,0,1.5945892
+35884,replication,final,a,1,25.117626
+35884,replication,final,b,0,-2.97499
+35884,replication,final,non,0,1.2434301
+18045,replication,none,none,0,0.0
+18045,replication,embedding,a,0,0.0
+18045,replication,embedding,b,1,23.616932
+18045,replication,embedding,non,0,0.0
+18045,replication,after layer 1,a,0,9.632446
+18045,replication,after layer 1,b,1,15.603931
+18045,replication,after layer 1,non,0,5.3465586
+18045,replication,after layer 2,a,0,16.46302
+18045,replication,after layer 2,b,0,-2.9314299
+18045,replication,after layer 2,non,0,0.5236654
+18045,replication,final,a,1,23.131088
+18045,replication,final,b,0,-3.5325365
+18045,replication,final,non,0,3.863141
+15593,replication,none,none,0,0.0
+15593,replication,embedding,a,0,0.0
+15593,replication,embedding,b,1,19.26954
+15593,replication,embedding,non,0,0.0
+15593,replication,after layer 1,a,0,-0.006339073
+15593,replication,after layer 1,b,1,14.071653
+15593,replication,after layer 1,non,0,2.6580925
+15593,replication,after layer 2,a,0,10.9828825
+15593,replication,after layer 2,b,0,-1.0511684
+15593,replication,after layer 2,non,0,-1.2282352
+15593,replication,final,a,1,19.520761
+15593,replication,final,b,0,-1.8618622
+15593,replication,final,non,1,9.298032
+17142,replication,none,none,0,0.0
+17142,replication,embedding,a,0,0.0
+17142,replication,embedding,b,1,28.004936
+17142,replication,embedding,non,0,0.0
+17142,replication,after layer 1,a,0,13.236353
+17142,replication,after layer 1,b,1,16.588203
+17142,replication,after layer 1,non,0,1.8268437
+17142,replication,after layer 2,a,0,14.927372
+17142,replication,after layer 2,b,0,-2.344966
+17142,replication,after layer 2,non,0,0.6122265
+17142,replication,final,a,1,25.595154
+17142,replication,final,b,0,-2.5285492
+17142,replication,final,non,0,-0.45245457
+29005,replication,none,none,0,0.0
+29005,replication,embedding,a,0,0.0
+29005,replication,embedding,b,1,16.199635
+29005,replication,embedding,non,0,0.0
+29005,replication,after layer 1,a,0,6.227748
+29005,replication,after layer 1,b,1,12.255982
+29005,replication,after layer 1,non,1,3.0735464
+29005,replication,after layer 2,a,1,12.680084
+29005,replication,after layer 2,b,1,2.616084
+29005,replication,after layer 2,non,0,-0.58688927
+29005,replication,final,a,1,16.956205
+29005,replication,final,b,0,-0.40025043
+29005,replication,final,non,1,4.8321486
+51838,replication,none,none,0,0.0
+51838,replication,embedding,a,0,0.0
+51838,replication,embedding,b,1,19.448565
+51838,replication,embedding,non,0,0.0
+51838,replication,after layer 1,a,0,6.868225
+51838,replication,after layer 1,b,1,11.660101
+51838,replication,after layer 1,non,0,2.0313501
+51838,replication,after layer 2,a,0,12.9435005
+51838,replication,after layer 2,b,0,-3.885313
+51838,replication,after layer 2,non,0,0.19521236
+51838,replication,final,a,1,19.098635
+51838,replication,final,b,0,-2.6427593
+51838,replication,final,non,0,0.9101
+41737,replication,none,none,0,0.0
+41737,replication,embedding,a,0,0.0
+41737,replication,embedding,b,1,25.51085
+41737,replication,embedding,non,0,0.0
+41737,replication,after layer 1,a,0,7.1226063
+41737,replication,after layer 1,b,1,15.1366005
+41737,replication,after layer 1,non,0,2.5726604
+41737,replication,after layer 2,a,0,11.517488
+41737,replication,after layer 2,b,0,0.7121663
+41737,replication,after layer 2,non,0,1.4850826
+41737,replication,final,a,1,25.33729
+41737,replication,final,b,0,-0.034142494
+41737,replication,final,non,0,3.8575792
+10849,replication,none,none,0,0.0
+10849,replication,embedding,a,0,0.0
+10849,replication,embedding,b,1,24.30144
+10849,replication,embedding,non,0,0.0
+10849,replication,after layer 1,a,0,8.709898
+10849,replication,after layer 1,b,1,11.625483
+10849,replication,after layer 1,non,0,1.4601469
+10849,replication,after layer 2,a,0,14.558218
+10849,replication,after layer 2,b,0,0.32278633
+10849,replication,after layer 2,non,0,1.0307798
+10849,replication,final,a,1,25.353157
+10849,replication,final,b,0,-0.644948
+10849,replication,final,non,0,8.600381
+26350,replication,none,none,0,0.0
+26350,replication,embedding,a,0,0.0
+26350,replication,embedding,b,1,25.760618
+26350,replication,embedding,non,0,0.0
+26350,replication,after layer 1,a,0,7.938839
+26350,replication,after layer 1,b,1,21.30428
+26350,replication,after layer 1,non,0,3.649747
+26350,replication,after layer 2,a,0,15.293518
+26350,replication,after layer 2,b,0,1.95156
+26350,replication,after layer 2,non,0,-0.84306335
+26350,replication,final,a,1,25.208347
+26350,replication,final,b,0,-0.22249317
+26350,replication,final,non,0,6.8086653
+3829,replication,none,none,0,0.0
+3829,replication,embedding,a,0,0.0
+3829,replication,embedding,b,1,27.739586
+3829,replication,embedding,non,0,0.0
+3829,replication,after layer 1,a,0,5.693083
+3829,replication,after layer 1,b,1,19.530842
+3829,replication,after layer 1,non,0,1.6531801
+3829,replication,after layer 2,a,0,11.843181
+3829,replication,after layer 2,b,0,-2.9790468
+3829,replication,after layer 2,non,0,2.3496628
+3829,replication,final,a,1,28.511684
+3829,replication,final,b,0,-2.6844854
+3829,replication,final,non,1,11.37142
+8653,replication,none,none,0,0.0
+8653,replication,embedding,a,0,0.0
+8653,replication,embedding,b,1,27.801836
+8653,replication,embedding,non,0,0.0
+8653,replication,after layer 1,a,0,2.8379078
+8653,replication,after layer 1,b,1,14.859217
+8653,replication,after layer 1,non,0,1.5451069
+8653,replication,after layer 2,a,1,21.584867
+8653,replication,after layer 2,b,0,-1.5305023
+8653,replication,after layer 2,non,0,-2.3878126
+8653,replication,final,a,1,27.849632
+8653,replication,final,b,0,-1.9243546
+8653,replication,final,non,0,-3.2729473
+48767,replication,none,none,0,0.0
+48767,replication,embedding,a,0,0.0
+48767,replication,embedding,b,1,13.212086
+48767,replication,embedding,non,0,0.0
+48767,replication,after layer 1,a,0,4.9093413
+48767,replication,after layer 1,b,1,5.3164926
+48767,replication,after layer 1,non,0,1.5550628
+48767,replication,after layer 2,a,1,8.581904
+48767,replication,after layer 2,b,0,-0.84989023
+48767,replication,after layer 2,non,0,0.5550084
+48767,replication,final,a,1,9.616939
+48767,replication,final,b,0,-0.22289419
+48767,replication,final,non,0,3.8490272
+34072,replication,none,none,0,0.0
+34072,replication,embedding,a,0,0.0
+34072,replication,embedding,b,1,14.435793
+34072,replication,embedding,non,0,0.0
+34072,replication,after layer 1,a,0,4.59622
+34072,replication,after layer 1,b,1,7.1548576
+34072,replication,after layer 1,non,0,1.20615
+34072,replication,after layer 2,a,1,9.890907
+34072,replication,after layer 2,b,0,-0.868031
+34072,replication,after layer 2,non,0,0.20705986
+34072,replication,final,a,1,13.912003
+34072,replication,final,b,0,1.276969
+34072,replication,final,non,0,5.295518
+51536,replication,none,none,0,0.0
+51536,replication,embedding,a,0,0.0
+51536,replication,embedding,b,1,23.84253
+51536,replication,embedding,non,0,0.0
+51536,replication,after layer 1,a,0,7.0080147
+51536,replication,after layer 1,b,1,17.03155
+51536,replication,after layer 1,non,0,2.6630917
+51536,replication,after layer 2,a,0,14.875698
+51536,replication,after layer 2,b,0,0.06679058
+51536,replication,after layer 2,non,0,-3.1419277
+51536,replication,final,a,1,25.51065
+51536,replication,final,b,0,-1.6025801
+51536,replication,final,non,0,4.204525
+34668,replication,none,none,0,0.0
+34668,replication,embedding,a,0,0.0
+34668,replication,embedding,b,1,26.927044
+34668,replication,embedding,non,0,0.0
+34668,replication,after layer 1,a,0,6.4617553
+34668,replication,after layer 1,b,1,19.735765
+34668,replication,after layer 1,non,0,-0.30378246
+34668,replication,after layer 2,a,0,12.352827
+34668,replication,after layer 2,b,0,-1.9018211
+34668,replication,after layer 2,non,0,0.8074093
+34668,replication,final,a,1,25.929823
+34668,replication,final,b,0,-2.9073706
+34668,replication,final,non,0,0.41413307
+31357,replication,none,none,0,0.0
+31357,replication,embedding,a,0,0.0
+31357,replication,embedding,b,1,19.216743
+31357,replication,embedding,non,0,0.0
+31357,replication,after layer 1,a,0,6.465372
+31357,replication,after layer 1,b,1,12.961502
+31357,replication,after layer 1,non,0,5.1847086
+31357,replication,after layer 2,a,0,13.026231
+31357,replication,after layer 2,b,0,-0.4695568
+31357,replication,after layer 2,non,0,3.2509918
+31357,replication,final,a,1,21.065813
+31357,replication,final,b,0,-2.079198
+31357,replication,final,non,0,1.3043709
+22377,replication,none,none,0,0.0
+22377,replication,embedding,a,0,0.0
+22377,replication,embedding,b,1,20.189373
+22377,replication,embedding,non,0,0.0
+22377,replication,after layer 1,a,0,3.42134
+22377,replication,after layer 1,b,1,15.16213
+22377,replication,after layer 1,non,0,2.6927576
+22377,replication,after layer 2,a,0,10.271959
+22377,replication,after layer 2,b,0,1.8458958
+22377,replication,after layer 2,non,0,-0.46794367
+22377,replication,final,a,1,21.675373
+22377,replication,final,b,0,-0.24568272
+22377,replication,final,non,0,1.3881912
+24536,replication,none,none,0,0.0
+24536,replication,embedding,a,0,0.0
+24536,replication,embedding,b,1,17.997131
+24536,replication,embedding,non,0,0.0
+24536,replication,after layer 1,a,0,-2.607995
+24536,replication,after layer 1,b,1,13.318238
+24536,replication,after layer 1,non,0,2.399681
+24536,replication,after layer 2,a,1,12.694803
+24536,replication,after layer 2,b,0,-0.61954594
+24536,replication,after layer 2,non,0,0.70898247
+24536,replication,final,a,1,18.395428
+24536,replication,final,b,0,-0.93245506
+24536,replication,final,non,1,4.4654903
+41043,replication,none,none,0,0.0
+41043,replication,embedding,a,0,0.0
+41043,replication,embedding,b,1,17.87421
+41043,replication,embedding,non,0,0.0
+41043,replication,after layer 1,a,0,5.635185
+41043,replication,after layer 1,b,1,14.951573
+41043,replication,after layer 1,non,0,1.3337145
+41043,replication,after layer 2,a,0,12.47395
+41043,replication,after layer 2,b,0,-2.316432
+41043,replication,after layer 2,non,0,-0.7037573
+41043,replication,final,a,1,18.254642
+41043,replication,final,b,0,-2.1882572
+41043,replication,final,non,0,-0.30404568
+25847,replication,none,none,0,0.0
+25847,replication,embedding,a,0,0.0
+25847,replication,embedding,b,1,28.913715
+25847,replication,embedding,non,0,0.0
+25847,replication,after layer 1,a,1,13.626609
+25847,replication,after layer 1,b,1,18.102188
+25847,replication,after layer 1,non,0,1.7662716
+25847,replication,after layer 2,a,1,17.629099
+25847,replication,after layer 2,b,0,0.1560297
+25847,replication,after layer 2,non,0,0.27441883
+25847,replication,final,a,1,28.56974
+25847,replication,final,b,0,-0.17113686
+25847,replication,final,non,0,0.83526516
+26535,replication,none,none,0,0.0
+26535,replication,embedding,a,0,0.0
+26535,replication,embedding,b,1,14.007124
+26535,replication,embedding,non,0,0.0
+26535,replication,after layer 1,a,0,5.5691957
+26535,replication,after layer 1,b,1,9.152284
+26535,replication,after layer 1,non,0,2.2355957
+26535,replication,after layer 2,a,0,7.522377
+26535,replication,after layer 2,b,1,2.0090828
+26535,replication,after layer 2,non,0,1.4409494
+26535,replication,final,a,1,15.504768
+26535,replication,final,b,0,-1.0292234
+26535,replication,final,non,1,4.024391
+20858,replication,none,none,0,0.0
+20858,replication,embedding,a,0,0.0
+20858,replication,embedding,b,1,24.61478
+20858,replication,embedding,non,0,0.0
+20858,replication,after layer 1,a,0,5.707677
+20858,replication,after layer 1,b,1,13.675261
+20858,replication,after layer 1,non,0,3.191123
+20858,replication,after layer 2,a,0,9.667074
+20858,replication,after layer 2,b,0,-3.4239607
+20858,replication,after layer 2,non,0,0.65978336
+20858,replication,final,a,1,22.920383
+20858,replication,final,b,0,-3.025529
+20858,replication,final,non,0,0.4181223
+8096,replication,none,none,0,0.0
+8096,replication,embedding,a,0,0.0
+8096,replication,embedding,b,1,25.14476
+8096,replication,embedding,non,0,0.0
+8096,replication,after layer 1,a,0,15.520367
+8096,replication,after layer 1,b,1,12.833239
+8096,replication,after layer 1,non,0,4.3028746
+8096,replication,after layer 2,a,0,21.686453
+8096,replication,after layer 2,b,0,-3.3292913
+8096,replication,after layer 2,non,0,2.2161713
+8096,replication,final,a,1,26.418976
+8096,replication,final,b,0,-3.1937323
+8096,replication,final,non,0,3.5801888
+53885,replication,none,none,0,0.0
+53885,replication,embedding,a,0,0.0
+53885,replication,embedding,b,1,19.806316
+53885,replication,embedding,non,0,0.0
+53885,replication,after layer 1,a,0,8.222353
+53885,replication,after layer 1,b,0,5.8585844
+53885,replication,after layer 1,non,0,1.236453
+53885,replication,after layer 2,a,0,10.245931
+53885,replication,after layer 2,b,0,-1.1758795
+53885,replication,after layer 2,non,0,1.3241711
+53885,replication,final,a,1,20.572502
+53885,replication,final,b,0,-1.5328255
+53885,replication,final,non,0,2.509368
+11502,replication,none,none,0,0.0
+11502,replication,embedding,a,0,0.0
+11502,replication,embedding,b,1,32.52373
+11502,replication,embedding,non,0,0.0
+11502,replication,after layer 1,a,0,11.346709
+11502,replication,after layer 1,b,1,17.036737
+11502,replication,after layer 1,non,0,0.42514324
+11502,replication,after layer 2,a,0,23.688297
+11502,replication,after layer 2,b,0,-0.3645296
+11502,replication,after layer 2,non,0,0.7073469
+11502,replication,final,a,1,33.3903
+11502,replication,final,b,0,-0.84600925
+11502,replication,final,non,0,3.426962
+36725,replication,none,none,0,0.0
+36725,replication,embedding,a,0,0.0
+36725,replication,embedding,b,1,21.63406
+36725,replication,embedding,non,0,0.0
+36725,replication,after layer 1,a,1,12.581669
+36725,replication,after layer 1,b,1,11.65742
+36725,replication,after layer 1,non,0,4.040923
+36725,replication,after layer 2,a,1,17.11519
+36725,replication,after layer 2,b,0,-2.1848497
+36725,replication,after layer 2,non,0,-4.72423
+36725,replication,final,a,1,20.53748
+36725,replication,final,b,0,-4.8617992
+36725,replication,final,non,0,-3.4520597
+47528,replication,none,none,0,0.0
+47528,replication,embedding,a,0,0.0
+47528,replication,embedding,b,1,21.923801
+47528,replication,embedding,non,0,0.0
+47528,replication,after layer 1,a,0,6.0846214
+47528,replication,after layer 1,b,1,18.041595
+47528,replication,after layer 1,non,0,5.068407
+47528,replication,after layer 2,a,1,17.641735
+47528,replication,after layer 2,b,0,-2.1253443
+47528,replication,after layer 2,non,0,0.03648472
+47528,replication,final,a,1,22.195515
+47528,replication,final,b,0,-2.9125414
+47528,replication,final,non,0,-0.44903278
+19910,replication,none,none,0,0.0
+19910,replication,embedding,a,0,0.0
+19910,replication,embedding,b,1,21.564194
+19910,replication,embedding,non,0,0.0
+19910,replication,after layer 1,a,0,1.4547272
+19910,replication,after layer 1,b,1,10.616683
+19910,replication,after layer 1,non,0,3.6764717
+19910,replication,after layer 2,a,1,16.363243
+19910,replication,after layer 2,b,0,-2.9883528
+19910,replication,after layer 2,non,0,-6.8133736
+19910,replication,final,a,1,21.22426
+19910,replication,final,b,0,-1.1380711
+19910,replication,final,non,1,5.846773
+18563,replication,none,none,0,0.0
+18563,replication,embedding,a,0,0.0
+18563,replication,embedding,b,1,24.613934
+18563,replication,embedding,non,0,0.0
+18563,replication,after layer 1,a,0,6.6434417
+18563,replication,after layer 1,b,1,13.61565
+18563,replication,after layer 1,non,0,0.22387314
+18563,replication,after layer 2,a,0,11.584377
+18563,replication,after layer 2,b,0,-0.6764412
+18563,replication,after layer 2,non,0,-1.2959156
+18563,replication,final,a,1,22.065578
+18563,replication,final,b,0,-1.316989
+18563,replication,final,non,0,4.697151
+42828,replication,none,none,0,0.0
+42828,replication,embedding,a,0,0.0
+42828,replication,embedding,b,1,27.67066
+42828,replication,embedding,non,0,0.0
+42828,replication,after layer 1,a,0,13.218949
+42828,replication,after layer 1,b,1,17.89193
+42828,replication,after layer 1,non,0,1.8469543
+42828,replication,after layer 2,a,1,19.268646
+42828,replication,after layer 2,b,0,-1.1065187
+42828,replication,after layer 2,non,0,0.27702618
+42828,replication,final,a,1,27.590874
+42828,replication,final,b,0,-1.2190781
+42828,replication,final,non,0,0.19683266

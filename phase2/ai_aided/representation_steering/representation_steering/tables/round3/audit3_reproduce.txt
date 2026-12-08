@@ -1,0 +1,42 @@
+[A] saved table: 3658 rewrites, 521 sources
+[A1] fresh, unbatched pooled cosines vs saved cos_1..cos_4: max |difference| = 3.53e-07
+[A2] live predictions identical to saved: 3658/3658; outcome by an independent evaluator agrees: 3658/3658; rewrite == source as a function (independent evaluator): 3658/3658
+[A2] sources or rewrites that are verbatim training strings: 0 / 0
+[A3] edit distance recomputed on 300 random rewrites equals the saved stratum key: 300/300
+[A4] within-source, within-stratum gap (final layer): +0.100 [+0.087, +0.114], n=388 sources; sign-flip permutation p = 0.00000; sources with positive gap: 83.0%
+[A4]   pooled-cosine gap at embedding: -0.000 [-0.000, +0.000]
+[A4]   pooled-cosine gap at layer 1: +0.020 [+0.010, +0.031]
+[A4]   pooled-cosine gap at layer 2: +0.062 [+0.049, +0.075]
+[A4]   pooled-cosine gap at layer 3: +0.100 [+0.087, +0.114]
+[A5] AUC pooled final-layer cosine                      any pair in source: 0.791 [0.766, 0.816] (n=414)   same-severity pairs only: 0.775 [0.741, 0.809] (n=388)
+[A5] AUC position-aligned final-layer cosine            any pair in source: 0.762 [0.736, 0.787] (n=414)   same-severity pairs only: 0.730 [0.693, 0.766] (n=388)
+[A5] AUC position-aligned EMBEDDING cosine (surface)    any pair in source: 0.647 [0.618, 0.675] (n=414)   same-severity pairs only: 0.553 [0.513, 0.594] (n=388)
+[A5] AUC -Hamming (surface)                             any pair in source: 0.639 [0.611, 0.666] (n=414)   same-severity pairs only: 0.540 [0.503, 0.578] (n=388)
+[A] done 77s
+[B1] brute-force check of 'unseen' (no training source within 3 edits): violations 0/25; 'near: edit<=3' confirmed 15/15
+[B2] 'always answer the most frequent training function' (up to renaming) would hit 2.9% of the 900 unseen queries (that class is 3.5% of training rows); top-5 classes cover 14.6%
+[B3] strict hit labels re-derived with the independent evaluator agree on 150/150 sampled encoder neighbours
+[B4] unseen strict hits: encoder 59/900, char n-grams 21/900; discordant pairs 54 vs 16; exact McNemar p = 5.85e-06
+[B5] encoder strict hits by model outcome on the rewrite: {'failed': {'sum': 12, 'count': 547}, 'retained': {'sum': 47, 'count': 353}}
+[B] done 103s
+[D1] first variable of TRAINING targets: x 0.779, y 0.122, c 0.017, d 0.017, e 0.016
+[D2] name-blind log-odds recomputed with fresh code vs round 2: max |difference| = 9.54e-06
+[D2] name-blind next-letter probabilities at the first variable slot (n=223): x 0.812, y 0.133, a 0.00011
+[D3] first variable slot split by ROLE of the expected letter (x-role: a expected; y-role: b expected)
+   x-role slots: n=195 (archived renames correct: 9);  name-blind default -14.11 [-14.55, -13.65];  hidden from decoder only -11.06 [-11.73, -10.35];  with renamed memory -3.76 [-4.42, -3.07];  renamed letter wins in 21.0%
+   y-role slots: n=28 (archived renames correct: 22);  name-blind default -13.21 [-13.88, -12.57];  hidden from decoder only -8.63 [-9.74, -7.48];  with renamed memory +7.89 [+5.88, +9.79];  renamed letter wins in 92.9%
+[D3] composition of round-2 groups: 'failure' group first-slot roles {'x': 186, 'y': 6}, 'success' group {'y': 22, 'x': 9}
+[D3] within x-role slots only: correct renames n=9, evidence (renamed - blind) success +13.31 vs failure +10.21; default success -9.07 vs failure -14.36
+[D] done 109s
+[E1] u recomputed from the 64 exploration cases vs the saved vector: cosine 1.000000; u from the 200 replication cases vs u from exploration: cosine 0.9994
+[E1] split-half stability over 200 random halves of the 64: cosine mean 0.9975, min 0.9942; share of each replication case's donor change (squared norm) lying on u: mean 0.897, min 0.645
+[E1] step size alpha (median per-position donor change, exploration) = 5.56; saved 5.56; typical norm of a final-layer state at an a position = 5.6
+[E2] overlap exploration / replication: rows 0, source strings 0
+[E2] overlap exploration / unseen test: rows 0, source strings 0
+[E2] overlap replication / unseen test: rows 0, source strings 0
+[E2] exploration/replication/test sources that are verbatim training strings: 0/0/0
+[E3] out-of-sample test re-run on 186 unseen failures (u and alpha from the 64 exploration cases only):
+   renamed input                    next token a: 4.8%;  FREE-RUNNING whole output correct: 0.0% (independent evaluator 0.0%);  output contains x or y: 53.8%
+   + u at a positions               next token a: 94.6%;  FREE-RUNNING whole output correct: 64.0% (independent evaluator 64.0%);  output contains x or y: 0.5%
+   + random direction, same size    next token a: 9.7%;  FREE-RUNNING whole output correct: 1.1% (independent evaluator 1.1%);  output contains x or y: 47.3%
+[done] 135s

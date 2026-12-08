@@ -1,0 +1,34 @@
+  0/264  5s
+  60/264  24s
+  120/264  46s
+  180/264  67s
+  240/264  82s
+[grid] share of 264 cases whose next token becomes a (fresh code):
+stage  embedding  after layer 1  after layer 2  final
+site                                                 
+a            0.0            4.5           31.4   98.9
+b          100.0           89.0            4.2    0.8
+non          0.0            4.9            0.4   20.1
+[grid] case-level agreement with round 2 for 'donor at a, final': 1.000
+[controls] exploration (n=64): change in log-odds a:x [95% CI over cases]; share emitting a
+   donor states at a                              +22.05 [+20.66, +23.43]   96.9%
+   u only (same norms)                            +22.51 [+21.33, +23.69]   96.9%
+   donor minus its u component                    +0.23 [+0.03, +0.43]   0.0%
+   random direction at a (same norms)             +1.20 [+1.01, +1.41]   4.8%
+   random direction at non-letters (same norms)   -0.25 [-0.35, -0.16]   0.8%
+[controls] replication (n=200): change in log-odds a:x [95% CI over cases]; share emitting a
+   donor states at a                              +23.07 [+22.35, +23.77]   99.5%
+   u only (same norms)                            +23.34 [+22.69, +23.96]   99.5%
+   donor minus its u component                    +0.25 [+0.13, +0.38]   0.0%
+   random direction at a (same norms)             +1.23 [+1.13, +1.32]   2.2%
+   random direction at non-letters (same norms)   -0.28 [-0.33, -0.23]   0.4%
+[whole expression] free-running decoding with the patch held
+                                 first_a  correct
+cohort      condition                            
+exploration donor states at a      0.953    0.656
+            none                   0.000    0.000
+            u only (same norms)    0.953    0.672
+replication donor states at a      0.980    0.800
+            none                   0.000    0.000
+            u only (same norms)    0.960    0.770
+[done] 90s

@@ -1,0 +1,31 @@
+Free-running outputs. 'as predicted' = equals the target with letters re-assigned as a role swap predicts;
+counted only on inputs where that predicted answer differs from the correct one.
+--- {a,y}: - u at a   (predicted: x slots -> x, y slots -> a;  n=223, distinguishable n=223)
+    unchanged      correct 91.5%   as predicted by the swap 0.0%
+    push along u   correct 6.7%   as predicted by the swap 72.6%
+    random push    correct 92.8%   as predicted by the swap 0.0%
+--- {t,y}: - u at t   (predicted: x slots -> x, y slots -> t;  n=223, distinguishable n=223)
+    unchanged      correct 92.4%   as predicted by the swap 0.0%
+    push along u   correct 5.4%   as predicted by the swap 78.5%
+    random push    correct 92.8%   as predicted by the swap 0.0%
+--- {x,b}: + u at b   (predicted: x slots -> b, y slots -> y;  n=223, distinguishable n=223)
+    unchanged      correct 93.7%   as predicted by the swap 0.0%
+    push along u   correct 0.4%   as predicted by the swap 90.1%
+    random push    correct 93.3%   as predicted by the swap 0.0%
+--- {x,d}: + u at d   (predicted: x slots -> d, y slots -> y;  n=223, distinguishable n=223)
+    unchanged      correct 92.8%   as predicted by the swap 0.4%
+    push along u   correct 1.8%   as predicted by the swap 88.8%
+    random push    correct 92.4%   as predicted by the swap 0.4%
+--- {x,y}: - u at x   (predicted: x slots -> x, y slots -> x;  n=223, distinguishable n=184)
+    unchanged      correct 100.0%   as predicted by the swap 0.0%
+    push along u   correct 20.6%   as predicted by the swap 69.0%
+    random push    correct 98.2%   as predicted by the swap 0.0%
+--- {a,b}: + u at a   (predicted: x slots -> a, y slots -> b;  n=223, distinguishable n=0)
+    unchanged      correct 13.9%   as predicted by the swap nan%
+    push along u   correct 45.7%   as predicted by the swap nan%
+    random push    correct 12.6%   as predicted by the swap nan%
+--- {a,b}: + u at b   (predicted: x slots -> b, y slots -> b;  n=223, distinguishable n=195)
+    unchanged      correct 13.9%   as predicted by the swap 17.4%
+    push along u   correct 13.5%   as predicted by the swap 64.1%
+    random push    correct 12.1%   as predicted by the swap 22.6%
+[done] 73s

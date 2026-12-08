@@ -1,0 +1,6 @@
+method,n,neighbour_matches_wrong_prediction,neighbour_matches_expected
+Bag of signed terms,547,0.0091,0.0183
+Char n-grams,547,0.0146,0.0183
+Encoder layer 1,547,0.0219,0.0165
+Encoder layer 3 (Codex),547,0.1481,0.0219
+Rename-canonical char n-grams,547,0.0055,0.0037

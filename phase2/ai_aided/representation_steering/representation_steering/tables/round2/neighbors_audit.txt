@@ -1,0 +1,187 @@
+[bank] 43539 training rows; 37521 distinct sources; 4053 distinct targets
+[queries] fresh unseen cohort 900; skipped as exact/near-duplicate while sampling: {('swap operands', 'near/exact skipped'): 1944, ('reorder terms', 'near/exact skipped'): 1191, ('add cancelling terms', 'near/exact skipped'): 1077, ('swap x and y', 'near/exact skipped'): 998, ('rename x -> c', 'near/exact skipped'): 4769, ('rename x,y -> a,b', 'near/exact skipped'): 4620}
+[queries] fresh outcomes by probe:
+outcome               failed  retained
+probe                                 
+add cancelling terms     125        25
+rename x -> c             14       136
+rename x,y -> a,b        130        20
+reorder terms            133        17
+swap operands             58        92
+swap x and y              87        63
+[overlap] Codex cohort classes: {'near: edit <= 3': 115, 'exact': 89, 'near: renamed/reordered': 26, 'unseen': 5, 'near: reordered terms': 5}
+[bank] encoder bank built 230s
+[fingerprints] 240s
+[retrieval] Char n-grams done 250s
+[retrieval] Rename-canonical char n-grams done 261s
+[retrieval] Bag of signed terms done 264s
+[retrieval] Encoder layer 1 done 270s
+[retrieval] Encoder layer 3 (Codex) done 276s
+[check] fingerprint top-1 hits not confirmed by nr.verdict: 0
+
+[hit1] rate [95% CI] and encoder-layer-3 minus method (paired bootstrap over queries)
+  Codex cohort (240) · exact · n=89
+    Bag of signed terms                    0/89   0.000   enc3 − this: +0.157 [+0.090, +0.236]
+    Char n-grams                           2/89   0.022   enc3 − this: +0.135 [+0.056, +0.225]
+    Encoder layer 1                       10/89   0.112   enc3 − this: +0.045 [-0.034, +0.124]
+    Encoder layer 3 (Codex)               14/89   0.157
+    Rename-canonical char n-grams          2/89   0.022   enc3 − this: +0.135 [+0.056, +0.213]
+    Chance (random training row)                  0.005
+  Codex cohort (240) · near-duplicate · n=146
+    Bag of signed terms                    2/146  0.014   enc3 − this: +0.199 [+0.130, +0.267]
+    Char n-grams                           4/146  0.027   enc3 − this: +0.185 [+0.110, +0.260]
+    Encoder layer 1                       16/146  0.110   enc3 − this: +0.103 [+0.034, +0.178]
+    Encoder layer 3 (Codex)               31/146  0.212
+    Rename-canonical char n-grams          5/146  0.034   enc3 − this: +0.178 [+0.110, +0.247]
+    Chance (random training row)                  0.004
+  Codex cohort (240) · unseen · n=5
+    Bag of signed terms                    0/5    0.000   enc3 − this: +0.000 [+0.000, +0.000]
+    Char n-grams                           0/5    0.000   enc3 − this: +0.000 [+0.000, +0.000]
+    Encoder layer 1                        0/5    0.000   enc3 − this: +0.000 [+0.000, +0.000]
+    Encoder layer 3 (Codex)                0/5    0.000
+    Rename-canonical char n-grams          0/5    0.000   enc3 − this: +0.000 [+0.000, +0.000]
+    Chance (random training row)                  0.004
+  Fresh unseen (900) · unseen · n=900
+    Bag of signed terms                   23/900  0.026   enc3 − this: +0.040 [+0.023, +0.057]
+    Char n-grams                          21/900  0.023   enc3 − this: +0.042 [+0.024, +0.060]
+    Encoder layer 1                       27/900  0.030   enc3 − this: +0.036 [+0.020, +0.052]
+    Encoder layer 3 (Codex)               59/900  0.066
+    Rename-canonical char n-grams         10/900  0.011   enc3 − this: +0.054 [+0.040, +0.070]
+    Chance (random training row)                  0.002
+  Codex cohort (240) · all · n=240
+    Bag of signed terms                    2/240  0.008   enc3 − this: +0.179 [+0.129, +0.229]
+    Char n-grams                           6/240  0.025   enc3 − this: +0.163 [+0.108, +0.217]
+    Encoder layer 1                       26/240  0.108   enc3 − this: +0.079 [+0.025, +0.133]
+    Encoder layer 3 (Codex)               45/240  0.188
+    Rename-canonical char n-grams          7/240  0.029   enc3 − this: +0.158 [+0.108, +0.212]
+    Chance (random training row)                  0.005
+  Fresh unseen (900) · all · n=900
+    Bag of signed terms                   23/900  0.026   enc3 − this: +0.040 [+0.023, +0.057]
+    Char n-grams                          21/900  0.023   enc3 − this: +0.042 [+0.024, +0.060]
+    Encoder layer 1                       27/900  0.030   enc3 − this: +0.036 [+0.020, +0.052]
+    Encoder layer 3 (Codex)               59/900  0.066
+    Rename-canonical char n-grams         10/900  0.011   enc3 − this: +0.054 [+0.040, +0.070]
+    Chance (random training row)                  0.002
+
+[alpha1] rate [95% CI] and encoder-layer-3 minus method (paired bootstrap over queries)
+  Codex cohort (240) · exact · n=89
+    Bag of signed terms                    0/89   0.000   enc3 − this: +0.348 [+0.247, +0.449]
+    Char n-grams                           2/89   0.022   enc3 − this: +0.326 [+0.213, +0.438]
+    Encoder layer 1                       20/89   0.225   enc3 − this: +0.124 [+0.022, +0.225]
+    Encoder layer 3 (Codex)               31/89   0.348
+    Rename-canonical char n-grams          9/89   0.101   enc3 − this: +0.247 [+0.135, +0.360]
+    Chance (random training row)                  0.014
+  Codex cohort (240) · near-duplicate · n=146
+    Bag of signed terms                    3/146  0.021   enc3 − this: +0.308 [+0.226, +0.390]
+    Char n-grams                           7/146  0.048   enc3 − this: +0.281 [+0.199, +0.363]
+    Encoder layer 1                       25/146  0.171   enc3 − this: +0.158 [+0.075, +0.247]
+    Encoder layer 3 (Codex)               48/146  0.329
+    Rename-canonical char n-grams         23/146  0.158   enc3 − this: +0.171 [+0.089, +0.253]
+    Chance (random training row)                  0.013
+  Codex cohort (240) · unseen · n=5
+    Bag of signed terms                    0/5    0.000   enc3 − this: +0.600 [+0.200, +1.000]
+    Char n-grams                           0/5    0.000   enc3 − this: +0.600 [+0.200, +1.000]
+    Encoder layer 1                        0/5    0.000   enc3 − this: +0.600 [+0.200, +1.000]
+    Encoder layer 3 (Codex)                3/5    0.600
+    Rename-canonical char n-grams          0/5    0.000   enc3 − this: +0.600 [+0.200, +1.000]
+    Chance (random training row)                  0.017
+  Fresh unseen (900) · unseen · n=900
+    Bag of signed terms                   31/900  0.034   enc3 − this: +0.216 [+0.187, +0.246]
+    Char n-grams                          36/900  0.040   enc3 − this: +0.210 [+0.179, +0.241]
+    Encoder layer 1                       94/900  0.104   enc3 − this: +0.146 [+0.114, +0.178]
+    Encoder layer 3 (Codex)              225/900  0.250
+    Rename-canonical char n-grams         68/900  0.076   enc3 − this: +0.174 [+0.143, +0.207]
+    Chance (random training row)                  0.011
+  Codex cohort (240) · all · n=240
+    Bag of signed terms                    3/240  0.013   enc3 − this: +0.329 [+0.267, +0.392]
+    Char n-grams                           9/240  0.037   enc3 − this: +0.304 [+0.242, +0.371]
+    Encoder layer 1                       45/240  0.188   enc3 − this: +0.154 [+0.092, +0.221]
+    Encoder layer 3 (Codex)               82/240  0.342
+    Rename-canonical char n-grams         32/240  0.133   enc3 − this: +0.208 [+0.146, +0.275]
+    Chance (random training row)                  0.013
+  Fresh unseen (900) · all · n=900
+    Bag of signed terms                   31/900  0.034   enc3 − this: +0.216 [+0.187, +0.246]
+    Char n-grams                          36/900  0.040   enc3 − this: +0.210 [+0.179, +0.241]
+    Encoder layer 1                       94/900  0.104   enc3 − this: +0.146 [+0.114, +0.178]
+    Encoder layer 3 (Codex)              225/900  0.250
+    Rename-canonical char n-grams         68/900  0.076   enc3 − this: +0.174 [+0.143, +0.207]
+    Chance (random training row)                  0.011
+
+[hit5] rate [95% CI] and encoder-layer-3 minus method (paired bootstrap over queries)
+  Codex cohort (240) · exact · n=89
+    Bag of signed terms                    6/89   0.067   enc3 − this: +0.213 [+0.101, +0.315]
+    Char n-grams                          12/89   0.135   enc3 − this: +0.146 [+0.056, +0.247]
+    Encoder layer 1                       17/89   0.191   enc3 − this: +0.090 [+0.000, +0.180]
+    Encoder layer 3 (Codex)               25/89   0.281
+    Rename-canonical char n-grams          8/89   0.090   enc3 − this: +0.191 [+0.101, +0.292]
+  Codex cohort (240) · near-duplicate · n=146
+    Bag of signed terms                    9/146  0.062   enc3 − this: +0.329 [+0.247, +0.411]
+    Char n-grams                          13/146  0.089   enc3 − this: +0.301 [+0.212, +0.390]
+    Encoder layer 1                       31/146  0.212   enc3 − this: +0.178 [+0.103, +0.260]
+    Encoder layer 3 (Codex)               57/146  0.390
+    Rename-canonical char n-grams         20/146  0.137   enc3 − this: +0.253 [+0.171, +0.336]
+  Codex cohort (240) · unseen · n=5
+    Bag of signed terms                    1/5    0.200   enc3 − this: +0.200 [-0.400, +0.800]
+    Char n-grams                           0/5    0.000   enc3 − this: +0.400 [+0.000, +0.800]
+    Encoder layer 1                        1/5    0.200   enc3 − this: +0.200 [+0.000, +0.600]
+    Encoder layer 3 (Codex)                2/5    0.400
+    Rename-canonical char n-grams          1/5    0.200   enc3 − this: +0.200 [+0.000, +0.600]
+  Fresh unseen (900) · unseen · n=900
+    Bag of signed terms                   82/900  0.091   enc3 − this: +0.064 [+0.039, +0.091]
+    Char n-grams                          71/900  0.079   enc3 − this: +0.077 [+0.052, +0.101]
+    Encoder layer 1                       88/900  0.098   enc3 − this: +0.058 [+0.032, +0.082]
+    Encoder layer 3 (Codex)              140/900  0.156
+    Rename-canonical char n-grams         34/900  0.038   enc3 − this: +0.118 [+0.096, +0.140]
+  Codex cohort (240) · all · n=240
+    Bag of signed terms                   16/240  0.067   enc3 − this: +0.283 [+0.217, +0.350]
+    Char n-grams                          25/240  0.104   enc3 − this: +0.246 [+0.179, +0.317]
+    Encoder layer 1                       49/240  0.204   enc3 − this: +0.146 [+0.087, +0.204]
+    Encoder layer 3 (Codex)               84/240  0.350
+    Rename-canonical char n-grams         29/240  0.121   enc3 − this: +0.229 [+0.167, +0.292]
+  Fresh unseen (900) · all · n=900
+    Bag of signed terms                   82/900  0.091   enc3 − this: +0.064 [+0.039, +0.091]
+    Char n-grams                          71/900  0.079   enc3 − this: +0.077 [+0.052, +0.101]
+    Encoder layer 1                       88/900  0.098   enc3 − this: +0.058 [+0.032, +0.082]
+    Encoder layer 3 (Codex)              140/900  0.156
+    Rename-canonical char n-grams         34/900  0.038   enc3 − this: +0.118 [+0.096, +0.140]
+
+[near-duplicate neighbors] share of top-1 neighbors that are near-duplicates of the query (and their hit rate)
+                                                                   n  near_dup   hit1
+set                overlap3       method                                             
+Codex cohort (240) exact          Bag of signed terms             89     0.258  0.000
+                                  Char n-grams                    89     0.112  0.022
+                                  Encoder layer 1                 89     0.360  0.112
+                                  Encoder layer 3 (Codex)         89     0.303  0.157
+                                  Rename-canonical char n-grams   89     0.449  0.022
+                   near-duplicate Bag of signed terms            146     0.260  0.014
+                                  Char n-grams                   146     0.137  0.027
+                                  Encoder layer 1                146     0.349  0.110
+                                  Encoder layer 3 (Codex)        146     0.384  0.212
+                                  Rename-canonical char n-grams  146     0.507  0.034
+                   unseen         Bag of signed terms              5     0.000  0.000
+                                  Char n-grams                     5     0.000  0.000
+                                  Encoder layer 1                  5     0.000  0.000
+                                  Encoder layer 3 (Codex)          5     0.000  0.000
+                                  Rename-canonical char n-grams    5     0.000  0.000
+Fresh unseen (900) unseen         Bag of signed terms            900     0.000  0.026
+                                  Char n-grams                   900     0.000  0.023
+                                  Encoder layer 1                900     0.000  0.030
+                                  Encoder layer 3 (Codex)        900     0.000  0.066
+                                  Rename-canonical char n-grams  900     0.000  0.011
+
+[fresh unseen] alpha-equivalent top-1 rate by probe
+method                Bag of signed terms  Char n-grams  Encoder layer 1  Encoder layer 3 (Codex)  Rename-canonical char n-grams
+probe                                                                                                                           
+add cancelling terms                0.040         0.060            0.060                    0.153                          0.060
+rename x -> c                       0.053         0.040            0.200                    0.407                          0.127
+rename x,y -> a,b                   0.020         0.033            0.120                    0.373                          0.100
+reorder terms                       0.047         0.047            0.047                    0.093                          0.040
+swap operands                       0.020         0.027            0.060                    0.167                          0.073
+swap x and y                        0.027         0.033            0.140                    0.307                          0.053
+
+[fresh unseen] strict top-1 rate by outcome
+method    Bag of signed terms  Char n-grams  Encoder layer 1  Encoder layer 3 (Codex)  Rename-canonical char n-grams
+outcome                                                                                                             
+failed                  0.018         0.018            0.016                    0.022                          0.004
+retained                0.037         0.031            0.051                    0.133                          0.023
+[done] 281s

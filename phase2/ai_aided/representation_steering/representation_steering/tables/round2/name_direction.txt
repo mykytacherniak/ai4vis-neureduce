@@ -1,0 +1,39 @@
+[u] estimated from 64 exploration cases; median per-site donor change norm 5.56
+[association] n=223 (31 successes). Spearman(projection of a sites on u, encoder evidence toward a) = 0.56; AUC(success > failure) of projection = 0.729
+  mean projection: renamed a sites failure -2.39, success -1.85; x sites in the original x,y input -0.07; b sites -2.60
+[intervention] 186 unseen failures whose first renamed letter is a (fixed correct prefix):
+  u05   change in log-odds a:x +11.50 [+10.96, +12.04]; next token a in 69.4% (unpatched 4.8%)
+  u10   change in log-odds a:x +21.27 [+20.62, +21.92]; next token a in 94.6% (unpatched 4.8%)
+  u15   change in log-odds a:x +22.68 [+21.98, +23.33]; next token a in 96.2% (unpatched 4.8%)
+  rand  change in log-odds a:x +1.13 [+1.02, +1.23]; next token a in 7.7% (unpatched 4.8%)
+[training contexts] mean projection on u of a letter's final-layer states, by letter and input variable set
+letter variable_set   n  projection
+     b        {b,x} 150       -4.52
+     e        {e,x} 150       -3.71
+     d        {d,x} 150       -3.60
+     t        {t,x} 150       -3.36
+     c        {c,x} 150       -3.32
+     a        {a,x} 150       -3.27
+     x        {a,x} 150       -0.25
+     x        {b,x} 150       -0.23
+     x        {e,x} 150       -0.22
+     x        {t,x} 150       -0.22
+     x        {c,x} 150       -0.21
+     x      {x,y,z} 150       -0.20
+     x        {d,x} 150       -0.17
+     x        {x,y} 150       -0.16
+     y      {x,y,z} 150       -0.05
+     y        {x,y} 150        0.04
+     y        {b,y} 150        0.08
+     y        {d,y} 150        0.12
+     z      {x,y,z} 150        0.14
+     y        {e,y} 150        0.15
+     y        {a,y} 150        0.17
+     y        {t,y} 150        0.19
+     y        {c,y} 150        0.19
+     b        {b,y} 150        1.30
+     t        {t,y} 150        2.49
+     c        {c,y} 150        2.56
+     d        {d,y} 150        2.66
+     a        {a,y} 150        2.74
+     e        {e,y} 150        2.75

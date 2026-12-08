@@ -1,0 +1,1585 @@
+row,cohort,condition,d_lo,top_a
+346,exploration,none,0.0,0.0
+346,exploration,donor states at a,21.429977,1.0
+346,exploration,u only (same norms),20.268688,1.0
+346,exploration,donor minus its u component,0.21930885,0.0
+346,exploration,random direction at a (same norms),0.6966839,0.0
+346,exploration,random direction at non-letters (same norms),-0.29659653,0.0
+2040,exploration,none,0.0,0.0
+2040,exploration,donor states at a,27.331003,1.0
+2040,exploration,u only (same norms),26.24101,1.0
+2040,exploration,donor minus its u component,0.57987404,0.0
+2040,exploration,random direction at a (same norms),0.97447205,0.0
+2040,exploration,random direction at non-letters (same norms),-0.1805811,0.0
+31044,exploration,none,0.0,0.0
+31044,exploration,donor states at a,24.456238,1.0
+31044,exploration,u only (same norms),24.954437,1.0
+31044,exploration,donor minus its u component,-0.23432446,0.0
+31044,exploration,random direction at a (same norms),1.1586938,0.0
+31044,exploration,random direction at non-letters (same norms),-0.24193144,0.0
+28524,exploration,none,0.0,0.0
+28524,exploration,donor states at a,26.508877,1.0
+28524,exploration,u only (same norms),25.766468,1.0
+28524,exploration,donor minus its u component,-0.46180773,0.0
+28524,exploration,random direction at a (same norms),1.9285579,0.0
+28524,exploration,random direction at non-letters (same norms),-0.18833065,0.0
+21327,exploration,none,0.0,0.0
+21327,exploration,donor states at a,25.14662,1.0
+21327,exploration,u only (same norms),24.097658,1.0
+21327,exploration,donor minus its u component,3.2187386,0.0
+21327,exploration,random direction at a (same norms),1.7097759,0.0
+21327,exploration,random direction at non-letters (same norms),-0.3028202,0.0
+50116,exploration,none,0.0,0.0
+50116,exploration,donor states at a,29.348873,1.0
+50116,exploration,u only (same norms),28.944786,1.0
+50116,exploration,donor minus its u component,0.97177696,0.0
+50116,exploration,random direction at a (same norms),0.55922794,0.0
+50116,exploration,random direction at non-letters (same norms),0.13844776,0.0
+45817,exploration,none,0.0,0.0
+45817,exploration,donor states at a,26.400373,1.0
+45817,exploration,u only (same norms),27.46541,1.0
+45817,exploration,donor minus its u component,0.26995087,0.0
+45817,exploration,random direction at a (same norms),1.9633007,0.0
+45817,exploration,random direction at non-letters (same norms),0.33558273,0.0
+46015,exploration,none,0.0,0.0
+46015,exploration,donor states at a,17.102394,1.0
+46015,exploration,u only (same norms),18.533627,1.0
+46015,exploration,donor minus its u component,-0.61647797,0.0
+46015,exploration,random direction at a (same norms),1.0960404,0.08333333333333333
+46015,exploration,random direction at non-letters (same norms),-0.23042834,0.0
+20716,exploration,none,0.0,0.0
+20716,exploration,donor states at a,11.82692,1.0
+20716,exploration,u only (same norms),16.367828,1.0
+20716,exploration,donor minus its u component,-0.37195873,0.0
+20716,exploration,random direction at a (same norms),0.31223416,0.0
+20716,exploration,random direction at non-letters (same norms),0.8089421,0.0
+6048,exploration,none,0.0,0.0
+6048,exploration,donor states at a,23.408981,1.0
+6048,exploration,u only (same norms),23.275124,1.0
+6048,exploration,donor minus its u component,0.87413025,0.0
+6048,exploration,random direction at a (same norms),0.8515582,0.0
+6048,exploration,random direction at non-letters (same norms),-0.35230827,0.0
+45547,exploration,none,0.0,0.0
+45547,exploration,donor states at a,29.67329,1.0
+45547,exploration,u only (same norms),30.690617,1.0
+45547,exploration,donor minus its u component,0.6499224,0.0
+45547,exploration,random direction at a (same norms),2.6684585,0.0
+45547,exploration,random direction at non-letters (same norms),-0.60039234,0.0
+768,exploration,none,0.0,0.0
+768,exploration,donor states at a,21.738148,1.0
+768,exploration,u only (same norms),22.293472,1.0
+768,exploration,donor minus its u component,0.8607445,0.0
+768,exploration,random direction at a (same norms),1.7083838,0.0
+768,exploration,random direction at non-letters (same norms),-0.7562671,0.0
+44140,exploration,none,0.0,0.0
+44140,exploration,donor states at a,20.834152,1.0
+44140,exploration,u only (same norms),23.115395,1.0
+44140,exploration,donor minus its u component,-0.94857216,0.0
+44140,exploration,random direction at a (same norms),4.3618712,0.4166666666666667
+44140,exploration,random direction at non-letters (same norms),-0.36258197,0.0
+9604,exploration,none,0.0,0.0
+9604,exploration,donor states at a,22.488438,1.0
+9604,exploration,u only (same norms),23.46156,1.0
+9604,exploration,donor minus its u component,-0.33696556,0.0
+9604,exploration,random direction at a (same norms),1.5863817,0.0
+9604,exploration,random direction at non-letters (same norms),-0.47508383,0.0
+833,exploration,none,0.0,0.0
+833,exploration,donor states at a,29.139149,1.0
+833,exploration,u only (same norms),29.117691,1.0
+833,exploration,donor minus its u component,0.10531902,0.0
+833,exploration,random direction at a (same norms),1.3239326,0.0
+833,exploration,random direction at non-letters (same norms),0.10799122,0.0
+2938,exploration,none,0.0,0.0
+2938,exploration,donor states at a,15.63623,1.0
+2938,exploration,u only (same norms),15.824317,1.0
+2938,exploration,donor minus its u component,-0.12231827,0.0
+2938,exploration,random direction at a (same norms),0.7443223,0.0
+2938,exploration,random direction at non-letters (same norms),-0.3338604,0.0
+49235,exploration,none,0.0,0.0
+49235,exploration,donor states at a,25.469023,1.0
+49235,exploration,u only (same norms),26.443779,1.0
+49235,exploration,donor minus its u component,0.46181297,0.0
+49235,exploration,random direction at a (same norms),1.0579934,0.0
+49235,exploration,random direction at non-letters (same norms),-0.73131084,0.0
+39779,exploration,none,0.0,0.0
+39779,exploration,donor states at a,25.83215,1.0
+39779,exploration,u only (same norms),24.188889,1.0
+39779,exploration,donor minus its u component,0.4859457,0.0
+39779,exploration,random direction at a (same norms),0.47980595,0.0
+39779,exploration,random direction at non-letters (same norms),0.4012804,0.0
+48913,exploration,none,0.0,0.0
+48913,exploration,donor states at a,17.331017,1.0
+48913,exploration,u only (same norms),18.021675,1.0
+48913,exploration,donor minus its u component,0.09885025,0.0
+48913,exploration,random direction at a (same norms),0.8513616,0.6666666666666666
+48913,exploration,random direction at non-letters (same norms),-0.040042713,0.4166666666666667
+35271,exploration,none,0.0,0.0
+35271,exploration,donor states at a,30.861967,1.0
+35271,exploration,u only (same norms),30.130741,1.0
+35271,exploration,donor minus its u component,2.3771296,0.0
+35271,exploration,random direction at a (same norms),2.0244517,0.0
+35271,exploration,random direction at non-letters (same norms),-0.6662178,0.0
+3621,exploration,none,0.0,0.0
+3621,exploration,donor states at a,27.714382,1.0
+3621,exploration,u only (same norms),26.697956,1.0
+3621,exploration,donor minus its u component,0.04474163,0.0
+3621,exploration,random direction at a (same norms),1.0090365,0.0
+3621,exploration,random direction at non-letters (same norms),-0.7525792,0.0
+1132,exploration,none,0.0,0.0
+1132,exploration,donor states at a,32.96142,1.0
+1132,exploration,u only (same norms),32.764374,1.0
+1132,exploration,donor minus its u component,1.2758217,0.0
+1132,exploration,random direction at a (same norms),3.3610992,0.0
+1132,exploration,random direction at non-letters (same norms),-0.37419415,0.0
+17241,exploration,none,0.0,0.0
+17241,exploration,donor states at a,31.699427,1.0
+17241,exploration,u only (same norms),31.2925,1.0
+17241,exploration,donor minus its u component,1.3840809,0.0
+17241,exploration,random direction at a (same norms),3.734252,0.0
+17241,exploration,random direction at non-letters (same norms),-0.32914734,0.0
+39734,exploration,none,0.0,0.0
+39734,exploration,donor states at a,24.757439,1.0
+39734,exploration,u only (same norms),24.640564,1.0
+39734,exploration,donor minus its u component,0.576982,0.0
+39734,exploration,random direction at a (same norms),2.3298526,0.08333333333333333
+39734,exploration,random direction at non-letters (same norms),-0.2484479,0.0
+50809,exploration,none,0.0,0.0
+50809,exploration,donor states at a,20.794254,1.0
+50809,exploration,u only (same norms),19.22276,1.0
+50809,exploration,donor minus its u component,0.48440647,0.0
+50809,exploration,random direction at a (same norms),0.7812135,0.0
+50809,exploration,random direction at non-letters (same norms),-0.9673228,0.0
+38234,exploration,none,0.0,0.0
+38234,exploration,donor states at a,16.419838,1.0
+38234,exploration,u only (same norms),17.476624,1.0
+38234,exploration,donor minus its u component,-0.62912655,0.0
+38234,exploration,random direction at a (same norms),1.3050404,0.08333333333333333
+38234,exploration,random direction at non-letters (same norms),-0.29474068,0.0
+46275,exploration,none,0.0,0.0
+46275,exploration,donor states at a,26.579758,1.0
+46275,exploration,u only (same norms),25.590626,1.0
+46275,exploration,donor minus its u component,1.0809946,0.0
+46275,exploration,random direction at a (same norms),0.71770954,0.0
+46275,exploration,random direction at non-letters (same norms),-0.090494156,0.0
+13031,exploration,none,0.0,0.0
+13031,exploration,donor states at a,18.397606,1.0
+13031,exploration,u only (same norms),19.773634,1.0
+13031,exploration,donor minus its u component,-0.1507473,0.0
+13031,exploration,random direction at a (same norms),0.7073188,0.0
+13031,exploration,random direction at non-letters (same norms),0.22529411,0.0
+47105,exploration,none,0.0,0.0
+47105,exploration,donor states at a,28.39007,1.0
+47105,exploration,u only (same norms),27.996738,1.0
+47105,exploration,donor minus its u component,2.1173096,0.0
+47105,exploration,random direction at a (same norms),2.605585,0.0
+47105,exploration,random direction at non-letters (same norms),-0.22221184,0.0
+47504,exploration,none,0.0,0.0
+47504,exploration,donor states at a,22.373466,1.0
+47504,exploration,u only (same norms),21.245037,1.0
+47504,exploration,donor minus its u component,1.0603352,0.0
+47504,exploration,random direction at a (same norms),0.5395131,0.0
+47504,exploration,random direction at non-letters (same norms),-0.35818672,0.0
+53006,exploration,none,0.0,0.0
+53006,exploration,donor states at a,24.55531,1.0
+53006,exploration,u only (same norms),24.303173,1.0
+53006,exploration,donor minus its u component,0.0932703,0.0
+53006,exploration,random direction at a (same norms),0.91455746,0.0
+53006,exploration,random direction at non-letters (same norms),-0.10410309,0.0
+8275,exploration,none,0.0,0.0
+8275,exploration,donor states at a,14.470649,1.0
+8275,exploration,u only (same norms),17.018764,1.0
+8275,exploration,donor minus its u component,-0.39325142,0.0
+8275,exploration,random direction at a (same norms),0.7419325,0.16666666666666666
+8275,exploration,random direction at non-letters (same norms),-0.6659908,0.0
+17555,exploration,none,0.0,0.0
+17555,exploration,donor states at a,16.14788,1.0
+17555,exploration,u only (same norms),16.141323,1.0
+17555,exploration,donor minus its u component,-0.08300018,0.0
+17555,exploration,random direction at a (same norms),1.3121364,0.0
+17555,exploration,random direction at non-letters (same norms),-0.05090618,0.0
+18310,exploration,none,0.0,0.0
+18310,exploration,donor states at a,23.781614,1.0
+18310,exploration,u only (same norms),25.578253,1.0
+18310,exploration,donor minus its u component,-0.49450016,0.0
+18310,exploration,random direction at a (same norms),0.9916401,0.0
+18310,exploration,random direction at non-letters (same norms),-0.11747551,0.0
+29501,exploration,none,0.0,0.0
+29501,exploration,donor states at a,26.37061,1.0
+29501,exploration,u only (same norms),26.903404,1.0
+29501,exploration,donor minus its u component,-0.7958808,0.0
+29501,exploration,random direction at a (same norms),1.6257486,0.0
+29501,exploration,random direction at non-letters (same norms),0.07296181,0.0
+49507,exploration,none,0.0,0.0
+49507,exploration,donor states at a,15.347694,0.0
+49507,exploration,u only (same norms),18.282742,0.0
+49507,exploration,donor minus its u component,-0.3481655,0.0
+49507,exploration,random direction at a (same norms),1.4191747,0.0
+49507,exploration,random direction at non-letters (same norms),0.45991135,0.0
+46006,exploration,none,0.0,0.0
+46006,exploration,donor states at a,18.681768,1.0
+46006,exploration,u only (same norms),19.797737,1.0
+46006,exploration,donor minus its u component,-0.5794258,0.0
+46006,exploration,random direction at a (same norms),0.9889497,0.5
+46006,exploration,random direction at non-letters (same norms),-0.5292882,0.0
+18912,exploration,none,0.0,0.0
+18912,exploration,donor states at a,23.826654,1.0
+18912,exploration,u only (same norms),24.271444,1.0
+18912,exploration,donor minus its u component,0.05230713,0.0
+18912,exploration,random direction at a (same norms),1.3736022,0.0
+18912,exploration,random direction at non-letters (same norms),-0.4950266,0.0
+29455,exploration,none,0.0,0.0
+29455,exploration,donor states at a,22.301819,1.0
+29455,exploration,u only (same norms),21.329685,1.0
+29455,exploration,donor minus its u component,1.7814913,0.0
+29455,exploration,random direction at a (same norms),1.715517,0.0
+29455,exploration,random direction at non-letters (same norms),-1.0342689,0.0
+49218,exploration,none,0.0,0.0
+49218,exploration,donor states at a,24.29171,1.0
+49218,exploration,u only (same norms),24.625723,1.0
+49218,exploration,donor minus its u component,0.29834843,0.0
+49218,exploration,random direction at a (same norms),1.0692201,0.0
+49218,exploration,random direction at non-letters (same norms),0.14851713,0.0
+22474,exploration,none,0.0,0.0
+22474,exploration,donor states at a,25.920605,1.0
+22474,exploration,u only (same norms),26.491642,1.0
+22474,exploration,donor minus its u component,0.14028358,0.0
+22474,exploration,random direction at a (same norms),1.1228361,0.0
+22474,exploration,random direction at non-letters (same norms),-0.31624413,0.0
+50398,exploration,none,0.0,0.0
+50398,exploration,donor states at a,11.3450775,1.0
+50398,exploration,u only (same norms),14.105537,1.0
+50398,exploration,donor minus its u component,0.11788702,0.0
+50398,exploration,random direction at a (same norms),0.34431982,0.0
+50398,exploration,random direction at non-letters (same norms),0.10388398,0.0
+14562,exploration,none,0.0,0.0
+14562,exploration,donor states at a,27.493744,1.0
+14562,exploration,u only (same norms),26.870872,1.0
+14562,exploration,donor minus its u component,0.55868626,0.0
+14562,exploration,random direction at a (same norms),0.87324905,0.0
+14562,exploration,random direction at non-letters (same norms),0.0085020065,0.0
+1880,exploration,none,0.0,0.0
+1880,exploration,donor states at a,22.260979,1.0
+1880,exploration,u only (same norms),22.850964,1.0
+1880,exploration,donor minus its u component,-0.42191124,0.0
+1880,exploration,random direction at a (same norms),0.5074465,0.08333333333333333
+1880,exploration,random direction at non-letters (same norms),-0.55818295,0.0
+431,exploration,none,0.0,0.0
+431,exploration,donor states at a,17.688393,1.0
+431,exploration,u only (same norms),16.164902,1.0
+431,exploration,donor minus its u component,0.005197525,0.0
+431,exploration,random direction at a (same norms),0.20438051,0.0
+431,exploration,random direction at non-letters (same norms),-1.4188547,0.0
+25626,exploration,none,0.0,0.0
+25626,exploration,donor states at a,14.449738,1.0
+25626,exploration,u only (same norms),18.299532,1.0
+25626,exploration,donor minus its u component,-0.13127375,0.0
+25626,exploration,random direction at a (same norms),0.14196777,0.0
+25626,exploration,random direction at non-letters (same norms),-0.12659836,0.0
+31853,exploration,none,0.0,0.0
+31853,exploration,donor states at a,9.997475,1.0
+31853,exploration,u only (same norms),10.919794,1.0
+31853,exploration,donor minus its u component,0.27395725,0.0
+31853,exploration,random direction at a (same norms),0.5029423,0.0
+31853,exploration,random direction at non-letters (same norms),0.009809494,0.0
+48753,exploration,none,0.0,0.0
+48753,exploration,donor states at a,19.806097,1.0
+48753,exploration,u only (same norms),20.525387,1.0
+48753,exploration,donor minus its u component,-0.6197119,0.0
+48753,exploration,random direction at a (same norms),1.3049277,0.6666666666666666
+48753,exploration,random direction at non-letters (same norms),-0.8260168,0.08333333333333333
+7955,exploration,none,0.0,0.0
+7955,exploration,donor states at a,20.68224,1.0
+7955,exploration,u only (same norms),20.66438,1.0
+7955,exploration,donor minus its u component,-1.8252182,0.0
+7955,exploration,random direction at a (same norms),0.1231339,0.0
+7955,exploration,random direction at non-letters (same norms),-0.35884857,0.0
+9812,exploration,none,0.0,0.0
+9812,exploration,donor states at a,18.6908,1.0
+9812,exploration,u only (same norms),20.30864,1.0
+9812,exploration,donor minus its u component,-0.7614193,0.0
+9812,exploration,random direction at a (same norms),-0.13583899,0.0
+9812,exploration,random direction at non-letters (same norms),0.14164042,0.0
+50422,exploration,none,0.0,0.0
+50422,exploration,donor states at a,29.289375,1.0
+50422,exploration,u only (same norms),28.903622,1.0
+50422,exploration,donor minus its u component,1.1384163,0.0
+50422,exploration,random direction at a (same norms),1.5156231,0.0
+50422,exploration,random direction at non-letters (same norms),-0.47539043,0.0
+50808,exploration,none,0.0,0.0
+50808,exploration,donor states at a,25.836502,1.0
+50808,exploration,u only (same norms),25.169132,1.0
+50808,exploration,donor minus its u component,-0.1806364,0.0
+50808,exploration,random direction at a (same norms),1.7665606,0.0
+50808,exploration,random direction at non-letters (same norms),0.35013962,0.0
+52921,exploration,none,0.0,0.0
+52921,exploration,donor states at a,18.410496,1.0
+52921,exploration,u only (same norms),21.1861,1.0
+52921,exploration,donor minus its u component,-0.21052837,0.0
+52921,exploration,random direction at a (same norms),1.2116828,0.0
+52921,exploration,random direction at non-letters (same norms),-0.09781647,0.0
+10298,exploration,none,0.0,0.0
+10298,exploration,donor states at a,26.212093,1.0
+10298,exploration,u only (same norms),26.907442,1.0
+10298,exploration,donor minus its u component,0.7459507,0.0
+10298,exploration,random direction at a (same norms),0.5802803,0.0
+10298,exploration,random direction at non-letters (same norms),-0.13616657,0.0
+17707,exploration,none,0.0,0.0
+17707,exploration,donor states at a,27.034065,1.0
+17707,exploration,u only (same norms),25.104265,1.0
+17707,exploration,donor minus its u component,1.0220041,0.0
+17707,exploration,random direction at a (same norms),0.76809597,0.0
+17707,exploration,random direction at non-letters (same norms),-0.7251034,0.0
+31262,exploration,none,0.0,0.0
+31262,exploration,donor states at a,25.635345,1.0
+31262,exploration,u only (same norms),26.103054,1.0
+31262,exploration,donor minus its u component,0.25635242,0.0
+31262,exploration,random direction at a (same norms),1.6140146,0.0
+31262,exploration,random direction at non-letters (same norms),0.066308975,0.0
+35790,exploration,none,0.0,0.0
+35790,exploration,donor states at a,14.957642,1.0
+35790,exploration,u only (same norms),15.90793,1.0
+35790,exploration,donor minus its u component,-0.07221413,0.0
+35790,exploration,random direction at a (same norms),0.4962306,0.0
+35790,exploration,random direction at non-letters (same norms),0.028751373,0.0
+31541,exploration,none,0.0,0.0
+31541,exploration,donor states at a,21.397558,1.0
+31541,exploration,u only (same norms),21.596653,1.0
+31541,exploration,donor minus its u component,0.27437878,0.0
+31541,exploration,random direction at a (same norms),0.83597684,0.08333333333333333
+31541,exploration,random direction at non-letters (same norms),-0.49054384,0.0
+39594,exploration,none,0.0,0.0
+39594,exploration,donor states at a,11.093871,1.0
+39594,exploration,u only (same norms),12.857304,1.0
+39594,exploration,donor minus its u component,-0.13497543,0.0
+39594,exploration,random direction at a (same norms),0.44345474,0.08333333333333333
+39594,exploration,random direction at non-letters (same norms),-0.21443093,0.0
+51061,exploration,none,0.0,0.0
+51061,exploration,donor states at a,19.014124,1.0
+51061,exploration,u only (same norms),19.062855,1.0
+51061,exploration,donor minus its u component,-0.37482452,0.0
+51061,exploration,random direction at a (same norms),0.93220556,0.16666666666666666
+51061,exploration,random direction at non-letters (same norms),-0.2403295,0.0
+50734,exploration,none,0.0,0.0
+50734,exploration,donor states at a,23.702997,1.0
+50734,exploration,u only (same norms),22.086575,1.0
+50734,exploration,donor minus its u component,0.3914566,0.0
+50734,exploration,random direction at a (same norms),1.1740589,0.0
+50734,exploration,random direction at non-letters (same norms),-0.50950766,0.0
+23845,exploration,none,0.0,0.0
+23845,exploration,donor states at a,8.112803,1.0
+23845,exploration,u only (same norms),13.009787,1.0
+23845,exploration,donor minus its u component,-0.6885214,0.0
+23845,exploration,random direction at a (same norms),1.0221543,0.0
+23845,exploration,random direction at non-letters (same norms),-0.18364763,0.0
+49840,exploration,none,0.0,0.0
+49840,exploration,donor states at a,13.33778,0.0
+49840,exploration,u only (same norms),15.077578,0.0
+49840,exploration,donor minus its u component,-0.06751728,0.0
+49840,exploration,random direction at a (same norms),1.183505,0.0
+49840,exploration,random direction at non-letters (same norms),-0.4024725,0.0
+12947,exploration,none,0.0,0.0
+12947,exploration,donor states at a,26.72784,1.0
+12947,exploration,u only (same norms),26.376202,1.0
+12947,exploration,donor minus its u component,0.11259937,0.0
+12947,exploration,random direction at a (same norms),1.0530701,0.0
+12947,exploration,random direction at non-letters (same norms),0.016021729,0.0
+4103,replication,none,0.0,0.0
+4103,replication,donor states at a,27.288025,1.0
+4103,replication,u only (same norms),27.644882,1.0
+4103,replication,donor minus its u component,0.24050331,0.0
+4103,replication,random direction at a (same norms),1.4913445,0.0
+4103,replication,random direction at non-letters (same norms),-0.09170818,0.0
+5370,replication,none,0.0,0.0
+5370,replication,donor states at a,21.561253,1.0
+5370,replication,u only (same norms),21.437134,1.0
+5370,replication,donor minus its u component,0.88718414,0.0
+5370,replication,random direction at a (same norms),2.0941982,0.0
+5370,replication,random direction at non-letters (same norms),-0.59765863,0.0
+789,replication,none,0.0,0.0
+789,replication,donor states at a,22.122063,1.0
+789,replication,u only (same norms),22.389149,1.0
+789,replication,donor minus its u component,-0.12733555,0.0
+789,replication,random direction at a (same norms),0.78478,0.0
+789,replication,random direction at non-letters (same norms),-0.39836073,0.0
+7468,replication,none,0.0,0.0
+7468,replication,donor states at a,25.19405,1.0
+7468,replication,u only (same norms),25.948849,1.0
+7468,replication,donor minus its u component,-0.13459682,0.0
+7468,replication,random direction at a (same norms),1.6958346,0.0
+7468,replication,random direction at non-letters (same norms),-0.27031422,0.0
+26298,replication,none,0.0,0.0
+26298,replication,donor states at a,21.684328,1.0
+26298,replication,u only (same norms),23.300884,1.0
+26298,replication,donor minus its u component,-0.08410549,0.0
+26298,replication,random direction at a (same norms),1.3602867,0.0
+26298,replication,random direction at non-letters (same norms),-0.94779205,0.0
+44422,replication,none,0.0,0.0
+44422,replication,donor states at a,27.247818,1.0
+44422,replication,u only (same norms),27.318058,1.0
+44422,replication,donor minus its u component,0.15030766,0.0
+44422,replication,random direction at a (same norms),2.5387006,0.0
+44422,replication,random direction at non-letters (same norms),-0.03158474,0.0
+49987,replication,none,0.0,0.0
+49987,replication,donor states at a,7.3829384,1.0
+49987,replication,u only (same norms),12.879501,1.0
+49987,replication,donor minus its u component,-0.05619049,0.0
+49987,replication,random direction at a (same norms),0.5206375,0.0
+49987,replication,random direction at non-letters (same norms),0.13946295,0.0
+29505,replication,none,0.0,0.0
+29505,replication,donor states at a,16.533691,1.0
+29505,replication,u only (same norms),18.422216,1.0
+29505,replication,donor minus its u component,-1.0367656,0.0
+29505,replication,random direction at a (same norms),0.90532804,0.0
+29505,replication,random direction at non-letters (same norms),0.0027053356,0.0
+23230,replication,none,0.0,0.0
+23230,replication,donor states at a,15.8909855,1.0
+23230,replication,u only (same norms),16.341309,1.0
+23230,replication,donor minus its u component,-0.41710663,0.0
+23230,replication,random direction at a (same norms),0.3232628,0.08333333333333333
+23230,replication,random direction at non-letters (same norms),0.056367636,0.0
+28300,replication,none,0.0,0.0
+28300,replication,donor states at a,23.82119,1.0
+28300,replication,u only (same norms),23.631989,1.0
+28300,replication,donor minus its u component,-0.51186275,0.0
+28300,replication,random direction at a (same norms),1.5919621,0.0
+28300,replication,random direction at non-letters (same norms),-0.27867174,0.0
+47875,replication,none,0.0,0.0
+47875,replication,donor states at a,21.26128,1.0
+47875,replication,u only (same norms),19.444447,1.0
+47875,replication,donor minus its u component,2.3547192,0.0
+47875,replication,random direction at a (same norms),0.87808156,0.0
+47875,replication,random direction at non-letters (same norms),0.0057344437,0.0
+38494,replication,none,0.0,0.0
+38494,replication,donor states at a,17.94957,1.0
+38494,replication,u only (same norms),18.443176,1.0
+38494,replication,donor minus its u component,-1.2234039,0.0
+38494,replication,random direction at a (same norms),0.6360314,0.08333333333333333
+38494,replication,random direction at non-letters (same norms),0.066287994,0.0
+34008,replication,none,0.0,0.0
+34008,replication,donor states at a,27.376427,1.0
+34008,replication,u only (same norms),26.988247,1.0
+34008,replication,donor minus its u component,0.30529213,0.0
+34008,replication,random direction at a (same norms),0.72952557,0.0
+34008,replication,random direction at non-letters (same norms),-0.22664642,0.0
+18738,replication,none,0.0,0.0
+18738,replication,donor states at a,26.3031,1.0
+18738,replication,u only (same norms),26.078358,1.0
+18738,replication,donor minus its u component,1.0392427,0.0
+18738,replication,random direction at a (same norms),2.0340257,0.0
+18738,replication,random direction at non-letters (same norms),-0.4271798,0.0
+50231,replication,none,0.0,0.0
+50231,replication,donor states at a,31.437412,1.0
+50231,replication,u only (same norms),31.371319,1.0
+50231,replication,donor minus its u component,2.6083612,0.0
+50231,replication,random direction at a (same norms),4.085824,0.0
+50231,replication,random direction at non-letters (same norms),-0.32953072,0.0
+14990,replication,none,0.0,0.0
+14990,replication,donor states at a,28.29192,1.0
+14990,replication,u only (same norms),27.47961,1.0
+14990,replication,donor minus its u component,0.82078266,0.0
+14990,replication,random direction at a (same norms),1.2964811,0.0
+14990,replication,random direction at non-letters (same norms),0.021655083,0.0
+20101,replication,none,0.0,0.0
+20101,replication,donor states at a,20.360424,1.0
+20101,replication,u only (same norms),22.615868,1.0
+20101,replication,donor minus its u component,0.43464565,0.0
+20101,replication,random direction at a (same norms),0.4115677,0.0
+20101,replication,random direction at non-letters (same norms),0.20746613,0.0
+44295,replication,none,0.0,0.0
+44295,replication,donor states at a,24.226276,1.0
+44295,replication,u only (same norms),22.07401,1.0
+44295,replication,donor minus its u component,1.5464087,0.0
+44295,replication,random direction at a (same norms),1.8442581,0.0
+44295,replication,random direction at non-letters (same norms),-0.5689416,0.0
+40778,replication,none,0.0,0.0
+40778,replication,donor states at a,13.658026,1.0
+40778,replication,u only (same norms),13.859182,1.0
+40778,replication,donor minus its u component,-0.3856001,0.0
+40778,replication,random direction at a (same norms),0.65075517,0.08333333333333333
+40778,replication,random direction at non-letters (same norms),-0.425596,0.0
+3443,replication,none,0.0,0.0
+3443,replication,donor states at a,24.871376,1.0
+3443,replication,u only (same norms),23.300575,1.0
+3443,replication,donor minus its u component,0.6393366,0.0
+3443,replication,random direction at a (same norms),1.5084324,0.0
+3443,replication,random direction at non-letters (same norms),-0.8725171,0.0
+10634,replication,none,0.0,0.0
+10634,replication,donor states at a,30.640018,1.0
+10634,replication,u only (same norms),30.355396,1.0
+10634,replication,donor minus its u component,1.3036337,0.0
+10634,replication,random direction at a (same norms),1.5654068,0.0
+10634,replication,random direction at non-letters (same norms),0.0038557053,0.0
+13263,replication,none,0.0,0.0
+13263,replication,donor states at a,25.2139,1.0
+13263,replication,u only (same norms),24.483906,1.0
+13263,replication,donor minus its u component,-0.2419424,0.0
+13263,replication,random direction at a (same norms),1.2512417,0.0
+13263,replication,random direction at non-letters (same norms),0.21891594,0.0
+41425,replication,none,0.0,0.0
+41425,replication,donor states at a,28.628735,1.0
+41425,replication,u only (same norms),28.244581,1.0
+41425,replication,donor minus its u component,0.07947922,0.0
+41425,replication,random direction at a (same norms),0.66889477,0.0
+41425,replication,random direction at non-letters (same norms),0.2434988,0.0
+12468,replication,none,0.0,0.0
+12468,replication,donor states at a,29.979013,1.0
+12468,replication,u only (same norms),31.374504,1.0
+12468,replication,donor minus its u component,0.76324844,0.0
+12468,replication,random direction at a (same norms),1.6813993,0.0
+12468,replication,random direction at non-letters (same norms),-0.36199665,0.0
+47499,replication,none,0.0,0.0
+47499,replication,donor states at a,27.347622,1.0
+47499,replication,u only (same norms),26.892391,1.0
+47499,replication,donor minus its u component,0.7415714,0.0
+47499,replication,random direction at a (same norms),0.8407779,0.0
+47499,replication,random direction at non-letters (same norms),-0.01748991,0.0
+5516,replication,none,0.0,0.0
+5516,replication,donor states at a,21.44429,1.0
+5516,replication,u only (same norms),20.733421,1.0
+5516,replication,donor minus its u component,0.6031203,0.0
+5516,replication,random direction at a (same norms),0.9240203,0.0
+5516,replication,random direction at non-letters (same norms),-0.33514452,0.0
+42780,replication,none,0.0,0.0
+42780,replication,donor states at a,23.76346,1.0
+42780,replication,u only (same norms),22.813698,1.0
+42780,replication,donor minus its u component,-0.02350235,0.0
+42780,replication,random direction at a (same norms),0.86463594,0.0
+42780,replication,random direction at non-letters (same norms),-0.044116974,0.0
+53616,replication,none,0.0,0.0
+53616,replication,donor states at a,18.430893,1.0
+53616,replication,u only (same norms),21.0657,1.0
+53616,replication,donor minus its u component,-0.6799016,0.0
+53616,replication,random direction at a (same norms),0.92455816,0.0
+53616,replication,random direction at non-letters (same norms),-0.2931323,0.0
+39990,replication,none,0.0,0.0
+39990,replication,donor states at a,25.03726,1.0
+39990,replication,u only (same norms),25.791151,1.0
+39990,replication,donor minus its u component,0.42385674,0.0
+39990,replication,random direction at a (same norms),1.7907419,0.0
+39990,replication,random direction at non-letters (same norms),-0.17000723,0.0
+8477,replication,none,0.0,0.0
+8477,replication,donor states at a,23.346277,1.0
+8477,replication,u only (same norms),23.649014,1.0
+8477,replication,donor minus its u component,-0.081627846,0.0
+8477,replication,random direction at a (same norms),1.9693727,0.0
+8477,replication,random direction at non-letters (same norms),0.38205957,0.0
+6378,replication,none,0.0,0.0
+6378,replication,donor states at a,20.787466,1.0
+6378,replication,u only (same norms),21.87485,1.0
+6378,replication,donor minus its u component,-0.2573223,0.0
+6378,replication,random direction at a (same norms),1.1655564,0.0
+6378,replication,random direction at non-letters (same norms),-0.09186697,0.0
+48204,replication,none,0.0,0.0
+48204,replication,donor states at a,9.268624,0.0
+48204,replication,u only (same norms),8.778227,0.0
+48204,replication,donor minus its u component,0.06979132,0.0
+48204,replication,random direction at a (same norms),0.09988594,0.0
+48204,replication,random direction at non-letters (same norms),-0.14175463,0.0
+32023,replication,none,0.0,0.0
+32023,replication,donor states at a,26.726038,1.0
+32023,replication,u only (same norms),24.91192,1.0
+32023,replication,donor minus its u component,0.68060875,0.0
+32023,replication,random direction at a (same norms),0.92662716,0.0
+32023,replication,random direction at non-letters (same norms),0.16826916,0.0
+10850,replication,none,0.0,0.0
+10850,replication,donor states at a,17.195326,1.0
+10850,replication,u only (same norms),15.237231,1.0
+10850,replication,donor minus its u component,0.7253208,0.0
+10850,replication,random direction at a (same norms),0.38086605,0.0
+10850,replication,random direction at non-letters (same norms),-0.40127373,0.0
+428,replication,none,0.0,0.0
+428,replication,donor states at a,23.185926,1.0
+428,replication,u only (same norms),22.936203,1.0
+428,replication,donor minus its u component,0.8925104,0.0
+428,replication,random direction at a (same norms),1.2897453,0.0
+428,replication,random direction at non-letters (same norms),-0.3683281,0.0
+12985,replication,none,0.0,0.0
+12985,replication,donor states at a,29.581768,1.0
+12985,replication,u only (same norms),29.208105,1.0
+12985,replication,donor minus its u component,-0.27103615,0.0
+12985,replication,random direction at a (same norms),1.5316553,0.0
+12985,replication,random direction at non-letters (same norms),-0.70440483,0.0
+13528,replication,none,0.0,0.0
+13528,replication,donor states at a,29.478207,1.0
+13528,replication,u only (same norms),29.28024,1.0
+13528,replication,donor minus its u component,1.1590939,0.0
+13528,replication,random direction at a (same norms),0.93712616,0.0
+13528,replication,random direction at non-letters (same norms),-0.22890759,0.0
+9489,replication,none,0.0,0.0
+9489,replication,donor states at a,21.635895,1.0
+9489,replication,u only (same norms),22.0677,1.0
+9489,replication,donor minus its u component,-0.6078901,0.0
+9489,replication,random direction at a (same norms),2.0231721,0.0
+9489,replication,random direction at non-letters (same norms),-0.847569,0.0
+46146,replication,none,0.0,0.0
+46146,replication,donor states at a,31.863178,1.0
+46146,replication,u only (same norms),29.333122,1.0
+46146,replication,donor minus its u component,2.6841354,0.0
+46146,replication,random direction at a (same norms),2.1301842,0.0
+46146,replication,random direction at non-letters (same norms),-0.15808487,0.0
+23841,replication,none,0.0,0.0
+23841,replication,donor states at a,20.459549,1.0
+23841,replication,u only (same norms),21.95913,1.0
+23841,replication,donor minus its u component,0.36574173,0.0
+23841,replication,random direction at a (same norms),2.0589535,0.0
+23841,replication,random direction at non-letters (same norms),-0.03468752,0.0
+50742,replication,none,0.0,0.0
+50742,replication,donor states at a,19.497417,1.0
+50742,replication,u only (same norms),19.367794,1.0
+50742,replication,donor minus its u component,0.580039,0.0
+50742,replication,random direction at a (same norms),0.31471753,0.0
+50742,replication,random direction at non-letters (same norms),-0.91961265,0.0
+22863,replication,none,0.0,0.0
+22863,replication,donor states at a,31.283178,1.0
+22863,replication,u only (same norms),29.608532,1.0
+22863,replication,donor minus its u component,0.7100563,0.0
+22863,replication,random direction at a (same norms),1.2558336,0.0
+22863,replication,random direction at non-letters (same norms),-1.1148806,0.0
+15364,replication,none,0.0,0.0
+15364,replication,donor states at a,25.011038,1.0
+15364,replication,u only (same norms),25.36489,1.0
+15364,replication,donor minus its u component,0.11416292,0.0
+15364,replication,random direction at a (same norms),1.0461493,0.0
+15364,replication,random direction at non-letters (same norms),-0.28458738,0.0
+52143,replication,none,0.0,0.0
+52143,replication,donor states at a,20.061546,1.0
+52143,replication,u only (same norms),21.562943,1.0
+52143,replication,donor minus its u component,-0.599638,0.0
+52143,replication,random direction at a (same norms),0.7291939,0.0
+52143,replication,random direction at non-letters (same norms),-0.16520548,0.0
+14510,replication,none,0.0,0.0
+14510,replication,donor states at a,19.774029,1.0
+14510,replication,u only (same norms),20.900963,1.0
+14510,replication,donor minus its u component,-0.21269703,0.0
+14510,replication,random direction at a (same norms),1.5407465,0.08333333333333333
+14510,replication,random direction at non-letters (same norms),0.16812539,0.0
+38059,replication,none,0.0,0.0
+38059,replication,donor states at a,24.487299,1.0
+38059,replication,u only (same norms),23.543734,1.0
+38059,replication,donor minus its u component,0.23384333,0.0
+38059,replication,random direction at a (same norms),1.518661,0.0
+38059,replication,random direction at non-letters (same norms),-0.50409937,0.0
+11635,replication,none,0.0,0.0
+11635,replication,donor states at a,22.837738,1.0
+11635,replication,u only (same norms),24.103035,1.0
+11635,replication,donor minus its u component,-0.7087059,0.0
+11635,replication,random direction at a (same norms),1.4493594,0.0
+11635,replication,random direction at non-letters (same norms),-0.025901794,0.0
+41916,replication,none,0.0,0.0
+41916,replication,donor states at a,28.478273,1.0
+41916,replication,u only (same norms),28.718002,1.0
+41916,replication,donor minus its u component,0.22375488,0.0
+41916,replication,random direction at a (same norms),0.9588957,0.0
+41916,replication,random direction at non-letters (same norms),-0.0032291412,0.0
+3959,replication,none,0.0,0.0
+3959,replication,donor states at a,34.325233,1.0
+3959,replication,u only (same norms),33.91268,1.0
+3959,replication,donor minus its u component,0.76390743,0.0
+3959,replication,random direction at a (same norms),2.494834,0.0
+3959,replication,random direction at non-letters (same norms),-0.47044945,0.0
+9774,replication,none,0.0,0.0
+9774,replication,donor states at a,24.476982,1.0
+9774,replication,u only (same norms),27.124687,1.0
+9774,replication,donor minus its u component,-0.66662407,0.0
+9774,replication,random direction at a (same norms),1.4297419,0.0
+9774,replication,random direction at non-letters (same norms),-0.44929123,0.0
+1402,replication,none,0.0,0.0
+1402,replication,donor states at a,27.098,1.0
+1402,replication,u only (same norms),27.202225,1.0
+1402,replication,donor minus its u component,1.3341475,0.0
+1402,replication,random direction at a (same norms),1.9577174,0.0
+1402,replication,random direction at non-letters (same norms),-0.81160927,0.0
+44639,replication,none,0.0,0.0
+44639,replication,donor states at a,26.294796,1.0
+44639,replication,u only (same norms),27.553482,1.0
+44639,replication,donor minus its u component,-0.22582436,0.0
+44639,replication,random direction at a (same norms),2.285089,0.0
+44639,replication,random direction at non-letters (same norms),-0.9925833,0.0
+9606,replication,none,0.0,0.0
+9606,replication,donor states at a,24.182545,1.0
+9606,replication,u only (same norms),23.867313,1.0
+9606,replication,donor minus its u component,1.5809984,0.0
+9606,replication,random direction at a (same norms),2.1424513,0.0
+9606,replication,random direction at non-letters (same norms),-0.1038537,0.0
+29829,replication,none,0.0,0.0
+29829,replication,donor states at a,15.524382,1.0
+29829,replication,u only (same norms),15.335956,1.0
+29829,replication,donor minus its u component,0.42495728,0.0
+29829,replication,random direction at a (same norms),1.2450297,0.0
+29829,replication,random direction at non-letters (same norms),-0.7501707,0.0
+4067,replication,none,0.0,0.0
+4067,replication,donor states at a,22.557068,1.0
+4067,replication,u only (same norms),24.26293,1.0
+4067,replication,donor minus its u component,-1.0506134,0.0
+4067,replication,random direction at a (same norms),0.8299663,0.0
+4067,replication,random direction at non-letters (same norms),-0.55498075,0.0
+41816,replication,none,0.0,0.0
+41816,replication,donor states at a,24.369621,1.0
+41816,replication,u only (same norms),24.500877,1.0
+41816,replication,donor minus its u component,0.3816557,0.0
+41816,replication,random direction at a (same norms),0.5039449,0.0
+41816,replication,random direction at non-letters (same norms),0.31679773,0.0
+21259,replication,none,0.0,0.0
+21259,replication,donor states at a,18.262112,1.0
+21259,replication,u only (same norms),19.084805,1.0
+21259,replication,donor minus its u component,-0.1273489,0.0
+21259,replication,random direction at a (same norms),1.2695825,0.0
+21259,replication,random direction at non-letters (same norms),-0.21611595,0.0
+53812,replication,none,0.0,0.0
+53812,replication,donor states at a,21.273006,1.0
+53812,replication,u only (same norms),21.29189,1.0
+53812,replication,donor minus its u component,-0.0019283295,0.0
+53812,replication,random direction at a (same norms),1.188008,0.0
+53812,replication,random direction at non-letters (same norms),-0.31362987,0.0
+33443,replication,none,0.0,0.0
+33443,replication,donor states at a,24.159119,1.0
+33443,replication,u only (same norms),23.560562,1.0
+33443,replication,donor minus its u component,0.9853077,0.0
+33443,replication,random direction at a (same norms),1.2542133,0.0
+33443,replication,random direction at non-letters (same norms),-0.31764698,0.0
+29724,replication,none,0.0,0.0
+29724,replication,donor states at a,27.571714,1.0
+29724,replication,u only (same norms),26.837364,1.0
+29724,replication,donor minus its u component,0.40132713,0.0
+29724,replication,random direction at a (same norms),0.5346174,0.0
+29724,replication,random direction at non-letters (same norms),-0.16073227,0.0
+52402,replication,none,0.0,0.0
+52402,replication,donor states at a,20.713917,1.0
+52402,replication,u only (same norms),22.056355,1.0
+52402,replication,donor minus its u component,-0.7575712,0.0
+52402,replication,random direction at a (same norms),2.5532744,0.8333333333333334
+52402,replication,random direction at non-letters (same norms),-0.65207785,0.08333333333333333
+25,replication,none,0.0,0.0
+25,replication,donor states at a,22.727314,1.0
+25,replication,u only (same norms),22.005138,1.0
+25,replication,donor minus its u component,1.3875027,0.0
+25,replication,random direction at a (same norms),0.7890904,0.0
+25,replication,random direction at non-letters (same norms),-0.2792554,0.0
+21488,replication,none,0.0,0.0
+21488,replication,donor states at a,19.049837,1.0
+21488,replication,u only (same norms),20.43274,1.0
+21488,replication,donor minus its u component,-0.40447474,0.0
+21488,replication,random direction at a (same norms),0.96284413,0.0
+21488,replication,random direction at non-letters (same norms),0.37420964,0.0
+16114,replication,none,0.0,0.0
+16114,replication,donor states at a,31.619522,1.0
+16114,replication,u only (same norms),32.141785,1.0
+16114,replication,donor minus its u component,0.98582935,0.0
+16114,replication,random direction at a (same norms),1.6056442,0.0
+16114,replication,random direction at non-letters (same norms),-0.5714874,0.0
+39424,replication,none,0.0,0.0
+39424,replication,donor states at a,23.27752,1.0
+39424,replication,u only (same norms),24.579771,1.0
+39424,replication,donor minus its u component,-0.05274582,0.0
+39424,replication,random direction at a (same norms),0.58273745,0.0
+39424,replication,random direction at non-letters (same norms),-0.21779251,0.0
+15549,replication,none,0.0,0.0
+15549,replication,donor states at a,24.434143,1.0
+15549,replication,u only (same norms),25.069736,1.0
+15549,replication,donor minus its u component,0.53982353,0.0
+15549,replication,random direction at a (same norms),1.5835166,0.0
+15549,replication,random direction at non-letters (same norms),-0.8774457,0.0
+33521,replication,none,0.0,0.0
+33521,replication,donor states at a,12.209879,1.0
+33521,replication,u only (same norms),15.019858,1.0
+33521,replication,donor minus its u component,-0.3619089,0.0
+33521,replication,random direction at a (same norms),0.31643206,0.16666666666666666
+33521,replication,random direction at non-letters (same norms),-0.70818293,0.08333333333333333
+4568,replication,none,0.0,0.0
+4568,replication,donor states at a,27.901333,1.0
+4568,replication,u only (same norms),27.075052,1.0
+4568,replication,donor minus its u component,1.2949829,0.0
+4568,replication,random direction at a (same norms),1.9709716,0.0
+4568,replication,random direction at non-letters (same norms),-1.3810511,0.0
+31699,replication,none,0.0,0.0
+31699,replication,donor states at a,26.601627,1.0
+31699,replication,u only (same norms),25.42073,1.0
+31699,replication,donor minus its u component,0.59782887,0.0
+31699,replication,random direction at a (same norms),0.8157406,0.0
+31699,replication,random direction at non-letters (same norms),-0.48435974,0.0
+20134,replication,none,0.0,0.0
+20134,replication,donor states at a,29.582184,1.0
+20134,replication,u only (same norms),31.034828,1.0
+20134,replication,donor minus its u component,-0.3150797,0.0
+20134,replication,random direction at a (same norms),0.75403595,0.0
+20134,replication,random direction at non-letters (same norms),0.1502819,0.0
+27492,replication,none,0.0,0.0
+27492,replication,donor states at a,29.68241,1.0
+27492,replication,u only (same norms),28.19284,1.0
+27492,replication,donor minus its u component,0.71595716,0.0
+27492,replication,random direction at a (same norms),0.8059807,0.0
+27492,replication,random direction at non-letters (same norms),0.3293562,0.0
+31446,replication,none,0.0,0.0
+31446,replication,donor states at a,20.942057,1.0
+31446,replication,u only (same norms),21.566843,1.0
+31446,replication,donor minus its u component,-0.42947674,0.0
+31446,replication,random direction at a (same norms),1.9793718,0.0
+31446,replication,random direction at non-letters (same norms),-0.96081924,0.0
+12707,replication,none,0.0,0.0
+12707,replication,donor states at a,14.437484,1.0
+12707,replication,u only (same norms),15.523819,1.0
+12707,replication,donor minus its u component,-0.16053009,0.0
+12707,replication,random direction at a (same norms),1.2011629,0.25
+12707,replication,random direction at non-letters (same norms),-0.088924885,0.08333333333333333
+27410,replication,none,0.0,0.0
+27410,replication,donor states at a,21.651934,1.0
+27410,replication,u only (same norms),21.981102,1.0
+27410,replication,donor minus its u component,0.098918915,0.0
+27410,replication,random direction at a (same norms),0.75454473,0.0
+27410,replication,random direction at non-letters (same norms),-0.24668455,0.0
+44565,replication,none,0.0,0.0
+44565,replication,donor states at a,28.94647,1.0
+44565,replication,u only (same norms),26.805748,1.0
+44565,replication,donor minus its u component,2.5370636,0.0
+44565,replication,random direction at a (same norms),1.0867205,0.0
+44565,replication,random direction at non-letters (same norms),-0.08702278,0.0
+10815,replication,none,0.0,0.0
+10815,replication,donor states at a,20.97845,1.0
+10815,replication,u only (same norms),20.632412,1.0
+10815,replication,donor minus its u component,0.83244133,0.0
+10815,replication,random direction at a (same norms),0.55616343,0.0
+10815,replication,random direction at non-letters (same norms),-0.16142964,0.0
+22738,replication,none,0.0,0.0
+22738,replication,donor states at a,24.845882,1.0
+22738,replication,u only (same norms),25.308847,1.0
+22738,replication,donor minus its u component,0.15081978,0.0
+22738,replication,random direction at a (same norms),1.6330981,0.0
+22738,replication,random direction at non-letters (same norms),-0.6063132,0.0
+38787,replication,none,0.0,0.0
+38787,replication,donor states at a,23.26987,1.0
+38787,replication,u only (same norms),23.562588,1.0
+38787,replication,donor minus its u component,0.9597311,0.0
+38787,replication,random direction at a (same norms),0.83506536,0.0
+38787,replication,random direction at non-letters (same norms),-0.16148138,0.0
+49896,replication,none,0.0,0.0
+49896,replication,donor states at a,31.21136,1.0
+49896,replication,u only (same norms),32.14708,1.0
+49896,replication,donor minus its u component,0.8100462,0.0
+49896,replication,random direction at a (same norms),2.4914107,0.0
+49896,replication,random direction at non-letters (same norms),-0.6634016,0.0
+1717,replication,none,0.0,0.0
+1717,replication,donor states at a,24.059795,1.0
+1717,replication,u only (same norms),25.28805,1.0
+1717,replication,donor minus its u component,-1.0290871,0.0
+1717,replication,random direction at a (same norms),1.808079,0.0
+1717,replication,random direction at non-letters (same norms),-0.43199968,0.0
+5682,replication,none,0.0,0.0
+5682,replication,donor states at a,32.303375,1.0
+5682,replication,u only (same norms),30.915842,1.0
+5682,replication,donor minus its u component,1.3730392,0.0
+5682,replication,random direction at a (same norms),1.210741,0.0
+5682,replication,random direction at non-letters (same norms),-0.13685131,0.0
+24396,replication,none,0.0,0.0
+24396,replication,donor states at a,28.236565,1.0
+24396,replication,u only (same norms),28.71739,1.0
+24396,replication,donor minus its u component,0.059075356,0.0
+24396,replication,random direction at a (same norms),2.2397976,0.0
+24396,replication,random direction at non-letters (same norms),-0.5255394,0.0
+39005,replication,none,0.0,0.0
+39005,replication,donor states at a,32.57692,1.0
+39005,replication,u only (same norms),32.275375,1.0
+39005,replication,donor minus its u component,-0.22567463,0.0
+39005,replication,random direction at a (same norms),2.243741,0.0
+39005,replication,random direction at non-letters (same norms),-0.45802975,0.0
+6968,replication,none,0.0,0.0
+6968,replication,donor states at a,17.274757,1.0
+6968,replication,u only (same norms),20.90912,1.0
+6968,replication,donor minus its u component,-0.95232964,0.0
+6968,replication,random direction at a (same norms),1.3347256,0.16666666666666666
+6968,replication,random direction at non-letters (same norms),-0.33081818,0.0
+35171,replication,none,0.0,0.0
+35171,replication,donor states at a,11.284542,1.0
+35171,replication,u only (same norms),13.3903885,1.0
+35171,replication,donor minus its u component,0.06534767,0.0
+35171,replication,random direction at a (same norms),0.26618934,0.0
+35171,replication,random direction at non-letters (same norms),-0.4394288,0.0
+1394,replication,none,0.0,0.0
+1394,replication,donor states at a,23.98255,1.0
+1394,replication,u only (same norms),26.067074,1.0
+1394,replication,donor minus its u component,-0.119057655,0.0
+1394,replication,random direction at a (same norms),0.9372115,0.0
+1394,replication,random direction at non-letters (same norms),-0.28529978,0.0
+2137,replication,none,0.0,0.0
+2137,replication,donor states at a,31.355652,1.0
+2137,replication,u only (same norms),31.605978,1.0
+2137,replication,donor minus its u component,0.7432213,0.0
+2137,replication,random direction at a (same norms),2.1160765,0.0
+2137,replication,random direction at non-letters (same norms),0.17117786,0.0
+7394,replication,none,0.0,0.0
+7394,replication,donor states at a,20.046816,1.0
+7394,replication,u only (same norms),21.135813,1.0
+7394,replication,donor minus its u component,0.055067062,0.0
+7394,replication,random direction at a (same norms),0.42268443,0.16666666666666666
+7394,replication,random direction at non-letters (same norms),-0.7929795,0.0
+27661,replication,none,0.0,0.0
+27661,replication,donor states at a,28.603466,1.0
+27661,replication,u only (same norms),30.335205,1.0
+27661,replication,donor minus its u component,0.3466339,0.0
+27661,replication,random direction at a (same norms),2.0893316,0.0
+27661,replication,random direction at non-letters (same norms),-0.5440626,0.0
+15528,replication,none,0.0,0.0
+15528,replication,donor states at a,27.516438,1.0
+15528,replication,u only (same norms),26.759544,1.0
+15528,replication,donor minus its u component,2.5018644,0.0
+15528,replication,random direction at a (same norms),1.8113165,0.0
+15528,replication,random direction at non-letters (same norms),-0.36083984,0.0
+12854,replication,none,0.0,0.0
+12854,replication,donor states at a,19.214733,1.0
+12854,replication,u only (same norms),19.846933,1.0
+12854,replication,donor minus its u component,-0.571496,0.0
+12854,replication,random direction at a (same norms),0.60666275,0.0
+12854,replication,random direction at non-letters (same norms),-0.073245764,0.0
+51308,replication,none,0.0,0.0
+51308,replication,donor states at a,21.368603,1.0
+51308,replication,u only (same norms),23.018764,1.0
+51308,replication,donor minus its u component,-0.7380595,0.0
+51308,replication,random direction at a (same norms),-0.118496895,0.0
+51308,replication,random direction at non-letters (same norms),-0.09877682,0.0
+2800,replication,none,0.0,0.0
+2800,replication,donor states at a,20.99201,1.0
+2800,replication,u only (same norms),20.446976,1.0
+2800,replication,donor minus its u component,0.3570242,0.0
+2800,replication,random direction at a (same norms),0.67565656,0.0
+2800,replication,random direction at non-letters (same norms),-0.18595314,0.0
+7949,replication,none,0.0,0.0
+7949,replication,donor states at a,15.339924,1.0
+7949,replication,u only (same norms),17.29772,1.0
+7949,replication,donor minus its u component,-1.0900831,0.0
+7949,replication,random direction at a (same norms),1.184103,0.16666666666666666
+7949,replication,random direction at non-letters (same norms),-1.7906475,0.0
+3895,replication,none,0.0,0.0
+3895,replication,donor states at a,26.3172,1.0
+3895,replication,u only (same norms),24.654354,1.0
+3895,replication,donor minus its u component,0.2919073,0.0
+3895,replication,random direction at a (same norms),2.2552748,0.0
+3895,replication,random direction at non-letters (same norms),-0.14360714,0.0
+34116,replication,none,0.0,0.0
+34116,replication,donor states at a,19.241064,1.0
+34116,replication,u only (same norms),19.72108,1.0
+34116,replication,donor minus its u component,-0.022510052,0.0
+34116,replication,random direction at a (same norms),0.9595542,0.0
+34116,replication,random direction at non-letters (same norms),0.08039141,0.0
+45843,replication,none,0.0,0.0
+45843,replication,donor states at a,27.986076,1.0
+45843,replication,u only (same norms),28.17361,1.0
+45843,replication,donor minus its u component,-0.60592175,0.0
+45843,replication,random direction at a (same norms),2.2449808,0.0
+45843,replication,random direction at non-letters (same norms),-0.5031767,0.0
+51482,replication,none,0.0,0.0
+51482,replication,donor states at a,24.844166,1.0
+51482,replication,u only (same norms),24.85243,1.0
+51482,replication,donor minus its u component,0.3463297,0.0
+51482,replication,random direction at a (same norms),0.36746216,0.0
+51482,replication,random direction at non-letters (same norms),0.0025291443,0.0
+3977,replication,none,0.0,0.0
+3977,replication,donor states at a,21.002151,1.0
+3977,replication,u only (same norms),23.487915,1.0
+3977,replication,donor minus its u component,-0.2488575,0.0
+3977,replication,random direction at a (same norms),0.8494668,0.0
+3977,replication,random direction at non-letters (same norms),0.3408904,0.0
+8191,replication,none,0.0,0.0
+8191,replication,donor states at a,21.185707,1.0
+8191,replication,u only (same norms),21.73034,1.0
+8191,replication,donor minus its u component,0.017439842,0.0
+8191,replication,random direction at a (same norms),0.8705746,0.08333333333333333
+8191,replication,random direction at non-letters (same norms),-0.41016793,0.0
+32783,replication,none,0.0,0.0
+32783,replication,donor states at a,13.186372,1.0
+32783,replication,u only (same norms),15.823111,1.0
+32783,replication,donor minus its u component,-0.106310844,0.0
+32783,replication,random direction at a (same norms),0.43906927,0.0
+32783,replication,random direction at non-letters (same norms),0.070403576,0.0
+9379,replication,none,0.0,0.0
+9379,replication,donor states at a,19.800753,1.0
+9379,replication,u only (same norms),20.38393,1.0
+9379,replication,donor minus its u component,0.009493828,0.0
+9379,replication,random direction at a (same norms),1.2386692,0.0
+9379,replication,random direction at non-letters (same norms),0.19326508,0.0
+6081,replication,none,0.0,0.0
+6081,replication,donor states at a,27.52542,1.0
+6081,replication,u only (same norms),27.207151,1.0
+6081,replication,donor minus its u component,1.4563198,0.0
+6081,replication,random direction at a (same norms),1.2037387,0.0
+6081,replication,random direction at non-letters (same norms),-0.6396928,0.0
+16220,replication,none,0.0,0.0
+16220,replication,donor states at a,21.209442,1.0
+16220,replication,u only (same norms),21.883759,1.0
+16220,replication,donor minus its u component,-1.5414333,0.0
+16220,replication,random direction at a (same norms),2.6523092,0.25
+16220,replication,random direction at non-letters (same norms),-0.4033785,0.0
+35540,replication,none,0.0,0.0
+35540,replication,donor states at a,22.429531,1.0
+35540,replication,u only (same norms),22.55151,1.0
+35540,replication,donor minus its u component,-0.20061207,0.0
+35540,replication,random direction at a (same norms),0.6091428,0.0
+35540,replication,random direction at non-letters (same norms),-0.4149542,0.0
+36096,replication,none,0.0,0.0
+36096,replication,donor states at a,21.988352,1.0
+36096,replication,u only (same norms),21.905361,1.0
+36096,replication,donor minus its u component,0.943758,0.0
+36096,replication,random direction at a (same norms),1.495184,0.0
+36096,replication,random direction at non-letters (same norms),-0.09993458,0.0
+10927,replication,none,0.0,0.0
+10927,replication,donor states at a,30.46143,1.0
+10927,replication,u only (same norms),27.79461,1.0
+10927,replication,donor minus its u component,1.2161846,0.0
+10927,replication,random direction at a (same norms),0.79030895,0.0
+10927,replication,random direction at non-letters (same norms),0.5511141,0.0
+26083,replication,none,0.0,0.0
+26083,replication,donor states at a,14.934255,1.0
+26083,replication,u only (same norms),13.225599,1.0
+26083,replication,donor minus its u component,0.2536831,0.0
+26083,replication,random direction at a (same norms),1.0176172,0.25
+26083,replication,random direction at non-letters (same norms),-0.025130153,0.0
+44280,replication,none,0.0,0.0
+44280,replication,donor states at a,24.408232,1.0
+44280,replication,u only (same norms),25.364786,1.0
+44280,replication,donor minus its u component,-0.095274925,0.0
+44280,replication,random direction at a (same norms),2.2451196,0.0
+44280,replication,random direction at non-letters (same norms),-0.4185114,0.0
+29656,replication,none,0.0,0.0
+29656,replication,donor states at a,16.185545,1.0
+29656,replication,u only (same norms),17.47071,1.0
+29656,replication,donor minus its u component,-1.8214006,0.0
+29656,replication,random direction at a (same norms),1.7676033,0.08333333333333333
+29656,replication,random direction at non-letters (same norms),-0.60877347,0.0
+28858,replication,none,0.0,0.0
+28858,replication,donor states at a,28.122562,1.0
+28858,replication,u only (same norms),26.378586,1.0
+28858,replication,donor minus its u component,2.9802313,0.0
+28858,replication,random direction at a (same norms),1.5104136,0.0
+28858,replication,random direction at non-letters (same norms),-0.4450636,0.0
+46805,replication,none,0.0,0.0
+46805,replication,donor states at a,10.808936,1.0
+46805,replication,u only (same norms),12.058224,1.0
+46805,replication,donor minus its u component,-0.11560249,0.0
+46805,replication,random direction at a (same norms),0.557788,0.75
+46805,replication,random direction at non-letters (same norms),0.039462805,0.5
+2682,replication,none,0.0,0.0
+2682,replication,donor states at a,26.32395,1.0
+2682,replication,u only (same norms),25.843737,1.0
+2682,replication,donor minus its u component,1.0277252,0.0
+2682,replication,random direction at a (same norms),0.63858414,0.0
+2682,replication,random direction at non-letters (same norms),0.20882988,0.0
+19890,replication,none,0.0,0.0
+19890,replication,donor states at a,23.100788,1.0
+19890,replication,u only (same norms),23.624134,1.0
+19890,replication,donor minus its u component,0.6138983,0.0
+19890,replication,random direction at a (same norms),2.0616338,0.0
+19890,replication,random direction at non-letters (same norms),-1.6427646,0.0
+27955,replication,none,0.0,0.0
+27955,replication,donor states at a,26.949688,1.0
+27955,replication,u only (same norms),27.949986,1.0
+27955,replication,donor minus its u component,-0.26115894,0.0
+27955,replication,random direction at a (same norms),1.4940467,0.0
+27955,replication,random direction at non-letters (same norms),-0.5120468,0.0
+30700,replication,none,0.0,0.0
+30700,replication,donor states at a,23.27162,1.0
+30700,replication,u only (same norms),24.173168,1.0
+30700,replication,donor minus its u component,0.22067833,0.0
+30700,replication,random direction at a (same norms),2.1479921,0.0
+30700,replication,random direction at non-letters (same norms),-0.39528322,0.0
+40728,replication,none,0.0,0.0
+40728,replication,donor states at a,27.207281,1.0
+40728,replication,u only (same norms),25.613028,1.0
+40728,replication,donor minus its u component,2.7794685,0.0
+40728,replication,random direction at a (same norms),1.4140053,0.0
+40728,replication,random direction at non-letters (same norms),-0.106796265,0.0
+32333,replication,none,0.0,0.0
+32333,replication,donor states at a,26.215248,1.0
+32333,replication,u only (same norms),25.329163,1.0
+32333,replication,donor minus its u component,0.20161629,0.0
+32333,replication,random direction at a (same norms),1.6598392,0.0
+32333,replication,random direction at non-letters (same norms),-0.36435032,0.0
+7262,replication,none,0.0,0.0
+7262,replication,donor states at a,11.147516,1.0
+7262,replication,u only (same norms),12.118553,1.0
+7262,replication,donor minus its u component,0.120586395,0.0
+7262,replication,random direction at a (same norms),0.53790617,0.0
+7262,replication,random direction at non-letters (same norms),-0.07962608,0.0
+39160,replication,none,0.0,0.0
+39160,replication,donor states at a,28.61035,1.0
+39160,replication,u only (same norms),29.801975,1.0
+39160,replication,donor minus its u component,-0.22921276,0.0
+39160,replication,random direction at a (same norms),1.3301077,0.0
+39160,replication,random direction at non-letters (same norms),0.008507729,0.0
+6731,replication,none,0.0,0.0
+6731,replication,donor states at a,18.737003,1.0
+6731,replication,u only (same norms),19.659864,1.0
+6731,replication,donor minus its u component,-1.044208,0.0
+6731,replication,random direction at a (same norms),0.85202265,0.0
+6731,replication,random direction at non-letters (same norms),-0.43103552,0.0
+25163,replication,none,0.0,0.0
+25163,replication,donor states at a,20.159344,1.0
+25163,replication,u only (same norms),18.924294,1.0
+25163,replication,donor minus its u component,0.8573866,0.0
+25163,replication,random direction at a (same norms),0.84385896,0.08333333333333333
+25163,replication,random direction at non-letters (same norms),0.020485163,0.0
+41120,replication,none,0.0,0.0
+41120,replication,donor states at a,16.938698,1.0
+41120,replication,u only (same norms),18.082418,1.0
+41120,replication,donor minus its u component,0.0688858,0.0
+41120,replication,random direction at a (same norms),0.6962156,0.0
+41120,replication,random direction at non-letters (same norms),0.26923466,0.0
+2138,replication,none,0.0,0.0
+2138,replication,donor states at a,14.530714,1.0
+2138,replication,u only (same norms),15.162596,1.0
+2138,replication,donor minus its u component,-0.011256218,0.0
+2138,replication,random direction at a (same norms),0.39764166,0.0
+2138,replication,random direction at non-letters (same norms),-0.02624607,0.0
+36124,replication,none,0.0,0.0
+36124,replication,donor states at a,21.432077,1.0
+36124,replication,u only (same norms),21.65819,1.0
+36124,replication,donor minus its u component,-1.1509094,0.0
+36124,replication,random direction at a (same norms),0.8957374,0.0
+36124,replication,random direction at non-letters (same norms),-0.066512346,0.0
+47489,replication,none,0.0,0.0
+47489,replication,donor states at a,19.091824,1.0
+47489,replication,u only (same norms),19.623968,1.0
+47489,replication,donor minus its u component,-0.03469467,0.0
+47489,replication,random direction at a (same norms),0.89448357,0.0
+47489,replication,random direction at non-letters (same norms),-0.25124025,0.0
+29906,replication,none,0.0,0.0
+29906,replication,donor states at a,30.482948,1.0
+29906,replication,u only (same norms),30.191486,1.0
+29906,replication,donor minus its u component,0.6376953,0.0
+29906,replication,random direction at a (same norms),1.1678858,0.0
+29906,replication,random direction at non-letters (same norms),-0.6333389,0.0
+27777,replication,none,0.0,0.0
+27777,replication,donor states at a,22.090092,1.0
+27777,replication,u only (same norms),22.896034,1.0
+27777,replication,donor minus its u component,-0.64494324,0.0
+27777,replication,random direction at a (same norms),1.9418122,0.0
+27777,replication,random direction at non-letters (same norms),-0.9388418,0.0
+17518,replication,none,0.0,0.0
+17518,replication,donor states at a,28.575274,1.0
+17518,replication,u only (same norms),28.939718,1.0
+17518,replication,donor minus its u component,-0.26240063,0.0
+17518,replication,random direction at a (same norms),1.6149125,0.0
+17518,replication,random direction at non-letters (same norms),-0.8467245,0.0
+20875,replication,none,0.0,0.0
+20875,replication,donor states at a,11.117786,1.0
+20875,replication,u only (same norms),13.554266,1.0
+20875,replication,donor minus its u component,-0.05446911,0.0
+20875,replication,random direction at a (same norms),0.1775012,0.0
+20875,replication,random direction at non-letters (same norms),-0.3315959,0.0
+27819,replication,none,0.0,0.0
+27819,replication,donor states at a,25.835121,1.0
+27819,replication,u only (same norms),26.198528,1.0
+27819,replication,donor minus its u component,-1.3779306,0.0
+27819,replication,random direction at a (same norms),1.9180064,0.0
+27819,replication,random direction at non-letters (same norms),0.042101383,0.0
+34330,replication,none,0.0,0.0
+34330,replication,donor states at a,30.259174,1.0
+34330,replication,u only (same norms),30.06802,1.0
+34330,replication,donor minus its u component,0.4819479,0.0
+34330,replication,random direction at a (same norms),1.6700335,0.0
+34330,replication,random direction at non-letters (same norms),-0.20778465,0.0
+45627,replication,none,0.0,0.0
+45627,replication,donor states at a,18.426996,1.0
+45627,replication,u only (same norms),18.466965,1.0
+45627,replication,donor minus its u component,-0.22363472,0.0
+45627,replication,random direction at a (same norms),1.0483295,0.0
+45627,replication,random direction at non-letters (same norms),-0.32566905,0.0
+27670,replication,none,0.0,0.0
+27670,replication,donor states at a,28.612991,1.0
+27670,replication,u only (same norms),28.054543,1.0
+27670,replication,donor minus its u component,0.58269405,0.0
+27670,replication,random direction at a (same norms),1.1890421,0.0
+27670,replication,random direction at non-letters (same norms),-0.40111542,0.0
+20374,replication,none,0.0,0.0
+20374,replication,donor states at a,25.905987,1.0
+20374,replication,u only (same norms),25.37419,1.0
+20374,replication,donor minus its u component,0.84992075,0.0
+20374,replication,random direction at a (same norms),1.9227023,0.0
+20374,replication,random direction at non-letters (same norms),-0.5381994,0.0
+4797,replication,none,0.0,0.0
+4797,replication,donor states at a,23.76107,1.0
+4797,replication,u only (same norms),23.767601,1.0
+4797,replication,donor minus its u component,-0.28547573,0.0
+4797,replication,random direction at a (same norms),2.467184,0.0
+4797,replication,random direction at non-letters (same norms),-0.3490157,0.0
+6060,replication,none,0.0,0.0
+6060,replication,donor states at a,16.508577,1.0
+6060,replication,u only (same norms),17.985802,1.0
+6060,replication,donor minus its u component,-0.53643465,0.0
+6060,replication,random direction at a (same norms),0.8964753,0.0
+6060,replication,random direction at non-letters (same norms),0.28871393,0.0
+11029,replication,none,0.0,0.0
+11029,replication,donor states at a,19.980682,1.0
+11029,replication,u only (same norms),20.542925,1.0
+11029,replication,donor minus its u component,0.0073480606,0.0
+11029,replication,random direction at a (same norms),0.9131241,0.0
+11029,replication,random direction at non-letters (same norms),-0.30210018,0.0
+22152,replication,none,0.0,0.0
+22152,replication,donor states at a,32.037,1.0
+22152,replication,u only (same norms),31.256474,1.0
+22152,replication,donor minus its u component,1.0699263,0.0
+22152,replication,random direction at a (same norms),1.7632942,0.0
+22152,replication,random direction at non-letters (same norms),-0.21548653,0.0
+28282,replication,none,0.0,0.0
+28282,replication,donor states at a,22.752296,1.0
+28282,replication,u only (same norms),21.52129,1.0
+28282,replication,donor minus its u component,0.2222271,0.0
+28282,replication,random direction at a (same norms),0.16398382,0.0
+28282,replication,random direction at non-letters (same norms),-0.30387068,0.0
+33177,replication,none,0.0,0.0
+33177,replication,donor states at a,19.08717,1.0
+33177,replication,u only (same norms),21.053844,1.0
+33177,replication,donor minus its u component,-1.5460238,0.0
+33177,replication,random direction at a (same norms),1.5905211,0.0
+33177,replication,random direction at non-letters (same norms),-0.64433527,0.0
+45329,replication,none,0.0,0.0
+45329,replication,donor states at a,17.4174,1.0
+45329,replication,u only (same norms),17.792278,1.0
+45329,replication,donor minus its u component,0.07703209,0.0
+45329,replication,random direction at a (same norms),0.38857284,0.08333333333333333
+45329,replication,random direction at non-letters (same norms),-0.6614851,0.0
+33449,replication,none,0.0,0.0
+33449,replication,donor states at a,23.856092,1.0
+33449,replication,u only (same norms),23.766296,1.0
+33449,replication,donor minus its u component,-0.24403572,0.0
+33449,replication,random direction at a (same norms),1.7563412,0.08333333333333333
+33449,replication,random direction at non-letters (same norms),-0.7333875,0.0
+40540,replication,none,0.0,0.0
+40540,replication,donor states at a,20.603483,1.0
+40540,replication,u only (same norms),21.270645,1.0
+40540,replication,donor minus its u component,-0.51821804,0.0
+40540,replication,random direction at a (same norms),1.9605315,0.08333333333333333
+40540,replication,random direction at non-letters (same norms),0.31658268,0.0
+35637,replication,none,0.0,0.0
+35637,replication,donor states at a,13.139822,1.0
+35637,replication,u only (same norms),15.654602,1.0
+35637,replication,donor minus its u component,-0.18237829,0.0
+35637,replication,random direction at a (same norms),0.81705904,0.0
+35637,replication,random direction at non-letters (same norms),-0.020354271,0.0
+46207,replication,none,0.0,0.0
+46207,replication,donor states at a,19.640976,1.0
+46207,replication,u only (same norms),18.138111,1.0
+46207,replication,donor minus its u component,0.44739532,0.0
+46207,replication,random direction at a (same norms),0.73845005,0.0
+46207,replication,random direction at non-letters (same norms),-0.026174307,0.0
+13195,replication,none,0.0,0.0
+13195,replication,donor states at a,23.847013,1.0
+13195,replication,u only (same norms),23.148672,1.0
+13195,replication,donor minus its u component,0.566144,0.0
+13195,replication,random direction at a (same norms),0.6992166,0.0
+13195,replication,random direction at non-letters (same norms),-0.8442044,0.0
+19350,replication,none,0.0,0.0
+19350,replication,donor states at a,26.796242,1.0
+19350,replication,u only (same norms),26.2794,1.0
+19350,replication,donor minus its u component,0.36485767,0.0
+19350,replication,random direction at a (same norms),1.5056024,0.0
+19350,replication,random direction at non-letters (same norms),-0.40932894,0.0
+31862,replication,none,0.0,0.0
+31862,replication,donor states at a,24.592625,1.0
+31862,replication,u only (same norms),24.39756,1.0
+31862,replication,donor minus its u component,1.2821884,0.0
+31862,replication,random direction at a (same norms),2.611289,0.0
+31862,replication,random direction at non-letters (same norms),-0.24172688,0.0
+28649,replication,none,0.0,0.0
+28649,replication,donor states at a,25.168121,1.0
+28649,replication,u only (same norms),26.420288,1.0
+28649,replication,donor minus its u component,0.17810726,0.0
+28649,replication,random direction at a (same norms),0.96589375,0.0
+28649,replication,random direction at non-letters (same norms),-0.049077034,0.0
+14390,replication,none,0.0,0.0
+14390,replication,donor states at a,18.983067,1.0
+14390,replication,u only (same norms),20.646046,1.0
+14390,replication,donor minus its u component,-0.27762604,0.0
+14390,replication,random direction at a (same norms),1.6017733,0.0
+14390,replication,random direction at non-letters (same norms),-0.017738342,0.0
+29127,replication,none,0.0,0.0
+29127,replication,donor states at a,25.71064,1.0
+29127,replication,u only (same norms),27.714321,1.0
+29127,replication,donor minus its u component,0.69105816,0.0
+29127,replication,random direction at a (same norms),1.5132341,0.0
+29127,replication,random direction at non-letters (same norms),-0.44964123,0.0
+24624,replication,none,0.0,0.0
+24624,replication,donor states at a,23.614693,1.0
+24624,replication,u only (same norms),22.757008,1.0
+24624,replication,donor minus its u component,1.2195635,0.0
+24624,replication,random direction at a (same norms),0.59013414,0.0
+24624,replication,random direction at non-letters (same norms),-0.41553783,0.0
+51379,replication,none,0.0,0.0
+51379,replication,donor states at a,21.367207,1.0
+51379,replication,u only (same norms),20.706493,1.0
+51379,replication,donor minus its u component,1.0198364,0.0
+51379,replication,random direction at a (same norms),1.5103652,0.0
+51379,replication,random direction at non-letters (same norms),-0.4431901,0.0
+31060,replication,none,0.0,0.0
+31060,replication,donor states at a,22.866867,1.0
+31060,replication,u only (same norms),22.90393,1.0
+31060,replication,donor minus its u component,-1.3070602,0.0
+31060,replication,random direction at a (same norms),1.1217954,0.0
+31060,replication,random direction at non-letters (same norms),-0.745316,0.0
+5860,replication,none,0.0,0.0
+5860,replication,donor states at a,30.631908,1.0
+5860,replication,u only (same norms),27.333755,1.0
+5860,replication,donor minus its u component,1.2870522,0.0
+5860,replication,random direction at a (same norms),0.5868521,0.0
+5860,replication,random direction at non-letters (same norms),-0.11627865,0.0
+47662,replication,none,0.0,0.0
+47662,replication,donor states at a,22.120943,1.0
+47662,replication,u only (same norms),22.565878,1.0
+47662,replication,donor minus its u component,0.12751865,0.0
+47662,replication,random direction at a (same norms),1.2161942,0.0
+47662,replication,random direction at non-letters (same norms),-0.11486244,0.0
+2330,replication,none,0.0,0.0
+2330,replication,donor states at a,21.844633,1.0
+2330,replication,u only (same norms),21.128332,1.0
+2330,replication,donor minus its u component,-0.009202957,0.0
+2330,replication,random direction at a (same norms),0.8674717,0.0
+2330,replication,random direction at non-letters (same norms),-0.7985835,0.0
+46136,replication,none,0.0,0.0
+46136,replication,donor states at a,25.682537,1.0
+46136,replication,u only (same norms),25.061008,1.0
+46136,replication,donor minus its u component,0.15273666,0.0
+46136,replication,random direction at a (same norms),2.068749,0.0
+46136,replication,random direction at non-letters (same norms),0.52242756,0.0
+11900,replication,none,0.0,0.0
+11900,replication,donor states at a,23.324844,1.0
+11900,replication,u only (same norms),25.083889,1.0
+11900,replication,donor minus its u component,-0.23593807,0.0
+11900,replication,random direction at a (same norms),0.8625717,0.0
+11900,replication,random direction at non-letters (same norms),-0.5178895,0.0
+33512,replication,none,0.0,0.0
+33512,replication,donor states at a,24.423246,1.0
+33512,replication,u only (same norms),23.037947,1.0
+33512,replication,donor minus its u component,0.5252161,0.0
+33512,replication,random direction at a (same norms),1.4888334,0.0
+33512,replication,random direction at non-letters (same norms),-0.5526109,0.0
+42699,replication,none,0.0,0.0
+42699,replication,donor states at a,23.805092,1.0
+42699,replication,u only (same norms),23.645285,1.0
+42699,replication,donor minus its u component,0.6740074,0.0
+42699,replication,random direction at a (same norms),0.5963974,0.0
+42699,replication,random direction at non-letters (same norms),-0.029792786,0.0
+1122,replication,none,0.0,0.0
+1122,replication,donor states at a,25.06704,1.0
+1122,replication,u only (same norms),26.19196,1.0
+1122,replication,donor minus its u component,0.6119852,0.0
+1122,replication,random direction at a (same norms),-0.03370619,0.0
+1122,replication,random direction at non-letters (same norms),-0.30988646,0.0
+52839,replication,none,0.0,0.0
+52839,replication,donor states at a,22.704803,1.0
+52839,replication,u only (same norms),25.148556,1.0
+52839,replication,donor minus its u component,0.4351797,0.0
+52839,replication,random direction at a (same norms),0.3329153,0.0
+52839,replication,random direction at non-letters (same norms),0.02823925,0.0
+15596,replication,none,0.0,0.0
+15596,replication,donor states at a,24.061394,1.0
+15596,replication,u only (same norms),25.45741,1.0
+15596,replication,donor minus its u component,-0.116975784,0.0
+15596,replication,random direction at a (same norms),1.2686672,0.0
+15596,replication,random direction at non-letters (same norms),-0.10885143,0.0
+29425,replication,none,0.0,0.0
+29425,replication,donor states at a,26.601109,1.0
+29425,replication,u only (same norms),24.152817,1.0
+29425,replication,donor minus its u component,1.3856764,0.0
+29425,replication,random direction at a (same norms),0.10749531,0.0
+29425,replication,random direction at non-letters (same norms),-0.12436724,0.0
+29160,replication,none,0.0,0.0
+29160,replication,donor states at a,20.925764,1.0
+29160,replication,u only (same norms),22.759283,1.0
+29160,replication,donor minus its u component,-0.6711979,0.0
+29160,replication,random direction at a (same norms),1.8043435,0.0
+29160,replication,random direction at non-letters (same norms),0.26898336,0.0
+18867,replication,none,0.0,0.0
+18867,replication,donor states at a,16.127764,1.0
+18867,replication,u only (same norms),17.735277,1.0
+18867,replication,donor minus its u component,-0.16926861,0.0
+18867,replication,random direction at a (same norms),0.54179764,0.0
+18867,replication,random direction at non-letters (same norms),-0.48340607,0.0
+13898,replication,none,0.0,0.0
+13898,replication,donor states at a,30.243933,1.0
+13898,replication,u only (same norms),30.97421,1.0
+13898,replication,donor minus its u component,0.74962234,0.0
+13898,replication,random direction at a (same norms),1.457736,0.0
+13898,replication,random direction at non-letters (same norms),0.021203041,0.0
+5101,replication,none,0.0,0.0
+5101,replication,donor states at a,22.362783,1.0
+5101,replication,u only (same norms),23.703928,1.0
+5101,replication,donor minus its u component,-1.1984496,0.0
+5101,replication,random direction at a (same norms),1.362299,0.0
+5101,replication,random direction at non-letters (same norms),-0.44309616,0.0
+35884,replication,none,0.0,0.0
+35884,replication,donor states at a,25.117626,1.0
+35884,replication,u only (same norms),24.893532,1.0
+35884,replication,donor minus its u component,3.445096,0.0
+35884,replication,random direction at a (same norms),2.0342155,0.0
+35884,replication,random direction at non-letters (same norms),-0.34862995,0.0
+18045,replication,none,0.0,0.0
+18045,replication,donor states at a,23.131088,1.0
+18045,replication,u only (same norms),23.627396,1.0
+18045,replication,donor minus its u component,0.08129597,0.0
+18045,replication,random direction at a (same norms),1.8011091,0.0
+18045,replication,random direction at non-letters (same norms),-0.20953274,0.0
+15593,replication,none,0.0,0.0
+15593,replication,donor states at a,19.520765,1.0
+15593,replication,u only (same norms),21.128992,1.0
+15593,replication,donor minus its u component,0.29547596,0.0
+15593,replication,random direction at a (same norms),0.8317604,0.0
+15593,replication,random direction at non-letters (same norms),0.2851491,0.0
+17142,replication,none,0.0,0.0
+17142,replication,donor states at a,25.59515,1.0
+17142,replication,u only (same norms),25.170586,1.0
+17142,replication,donor minus its u component,-0.21752834,0.0
+17142,replication,random direction at a (same norms),1.4458442,0.0
+17142,replication,random direction at non-letters (same norms),-0.024474144,0.0
+29005,replication,none,0.0,0.0
+29005,replication,donor states at a,16.956205,1.0
+29005,replication,u only (same norms),17.428253,1.0
+29005,replication,donor minus its u component,-0.4054594,0.0
+29005,replication,random direction at a (same norms),0.8395362,0.3333333333333333
+29005,replication,random direction at non-letters (same norms),-0.2396239,0.0
+51838,replication,none,0.0,0.0
+51838,replication,donor states at a,19.098633,1.0
+51838,replication,u only (same norms),20.421453,1.0
+51838,replication,donor minus its u component,-1.8949203,0.0
+51838,replication,random direction at a (same norms),1.4137484,0.0
+51838,replication,random direction at non-letters (same norms),-0.31687963,0.0
+41737,replication,none,0.0,0.0
+41737,replication,donor states at a,25.337292,1.0
+41737,replication,u only (same norms),24.772156,1.0
+41737,replication,donor minus its u component,1.267457,0.0
+41737,replication,random direction at a (same norms),0.26651335,0.0
+41737,replication,random direction at non-letters (same norms),-0.014173508,0.0
+10849,replication,none,0.0,0.0
+10849,replication,donor states at a,25.353157,1.0
+10849,replication,u only (same norms),25.1212,1.0
+10849,replication,donor minus its u component,0.28509617,0.0
+10849,replication,random direction at a (same norms),1.5446329,0.0
+10849,replication,random direction at non-letters (same norms),-0.04927063,0.0
+26350,replication,none,0.0,0.0
+26350,replication,donor states at a,25.208347,1.0
+26350,replication,u only (same norms),24.845276,1.0
+26350,replication,donor minus its u component,0.73515224,0.0
+26350,replication,random direction at a (same norms),1.3131843,0.0
+26350,replication,random direction at non-letters (same norms),-0.01624012,0.0
+3829,replication,none,0.0,0.0
+3829,replication,donor states at a,28.511684,1.0
+3829,replication,u only (same norms),27.415405,1.0
+3829,replication,donor minus its u component,0.9279089,0.0
+3829,replication,random direction at a (same norms),1.186285,0.0
+3829,replication,random direction at non-letters (same norms),-0.015645027,0.0
+8653,replication,none,0.0,0.0
+8653,replication,donor states at a,27.849627,1.0
+8653,replication,u only (same norms),27.210518,1.0
+8653,replication,donor minus its u component,0.82172585,0.0
+8653,replication,random direction at a (same norms),0.63828564,0.0
+8653,replication,random direction at non-letters (same norms),-0.2901821,0.0
+48767,replication,none,0.0,0.0
+48767,replication,donor states at a,9.616938,1.0
+48767,replication,u only (same norms),12.5204525,1.0
+48767,replication,donor minus its u component,-0.3292899,0.0
+48767,replication,random direction at a (same norms),0.15211582,0.0
+48767,replication,random direction at non-letters (same norms),0.062692165,0.0
+34072,replication,none,0.0,0.0
+34072,replication,donor states at a,13.912003,1.0
+34072,replication,u only (same norms),14.977825,1.0
+34072,replication,donor minus its u component,0.037051678,0.0
+34072,replication,random direction at a (same norms),0.5609679,0.0
+34072,replication,random direction at non-letters (same norms),0.1361661,0.0
+51536,replication,none,0.0,0.0
+51536,replication,donor states at a,25.51065,1.0
+51536,replication,u only (same norms),24.936365,1.0
+51536,replication,donor minus its u component,0.22925663,0.0
+51536,replication,random direction at a (same norms),0.4981513,0.0
+51536,replication,random direction at non-letters (same norms),-0.18777657,0.0
+34668,replication,none,0.0,0.0
+34668,replication,donor states at a,25.929825,1.0
+34668,replication,u only (same norms),25.161613,1.0
+34668,replication,donor minus its u component,2.1803484,0.0
+34668,replication,random direction at a (same norms),0.6643977,0.0
+34668,replication,random direction at non-letters (same norms),-0.5233226,0.0
+31357,replication,none,0.0,0.0
+31357,replication,donor states at a,21.065819,1.0
+31357,replication,u only (same norms),20.813211,1.0
+31357,replication,donor minus its u component,-0.13015175,0.0
+31357,replication,random direction at a (same norms),1.4495568,0.0
+31357,replication,random direction at non-letters (same norms),-0.39736795,0.0
+22377,replication,none,0.0,0.0
+22377,replication,donor states at a,21.675375,1.0
+22377,replication,u only (same norms),22.177876,1.0
+22377,replication,donor minus its u component,-0.34264088,0.0
+22377,replication,random direction at a (same norms),0.94858694,0.0
+22377,replication,random direction at non-letters (same norms),-0.54838896,0.0
+24536,replication,none,0.0,0.0
+24536,replication,donor states at a,18.395428,1.0
+24536,replication,u only (same norms),17.686949,1.0
+24536,replication,donor minus its u component,0.030435562,0.0
+24536,replication,random direction at a (same norms),0.6618891,0.0
+24536,replication,random direction at non-letters (same norms),-0.27407527,0.0
+41043,replication,none,0.0,0.0
+41043,replication,donor states at a,18.254642,1.0
+41043,replication,u only (same norms),18.228916,1.0
+41043,replication,donor minus its u component,-0.104870796,0.0
+41043,replication,random direction at a (same norms),0.29613876,0.0
+41043,replication,random direction at non-letters (same norms),-0.43485904,0.0
+25847,replication,none,0.0,0.0
+25847,replication,donor states at a,28.569736,1.0
+25847,replication,u only (same norms),26.60254,1.0
+25847,replication,donor minus its u component,1.158206,0.0
+25847,replication,random direction at a (same norms),0.8212242,0.0
+25847,replication,random direction at non-letters (same norms),-0.4440441,0.0
+26535,replication,none,0.0,0.0
+26535,replication,donor states at a,15.504767,1.0
+26535,replication,u only (same norms),17.42059,1.0
+26535,replication,donor minus its u component,-0.11313534,0.0
+26535,replication,random direction at a (same norms),0.7805736,0.0
+26535,replication,random direction at non-letters (same norms),-0.20972264,0.0
+20858,replication,none,0.0,0.0
+20858,replication,donor states at a,22.920383,1.0
+20858,replication,u only (same norms),21.85011,1.0
+20858,replication,donor minus its u component,0.46542835,0.0
+20858,replication,random direction at a (same norms),1.0543857,0.0
+20858,replication,random direction at non-letters (same norms),-0.06829786,0.0
+8096,replication,none,0.0,0.0
+8096,replication,donor states at a,26.418974,1.0
+8096,replication,u only (same norms),26.707302,1.0
+8096,replication,donor minus its u component,0.073280334,0.0
+8096,replication,random direction at a (same norms),3.3036933,0.0
+8096,replication,random direction at non-letters (same norms),-1.2793779,0.0
+53885,replication,none,0.0,0.0
+53885,replication,donor states at a,20.5725,1.0
+53885,replication,u only (same norms),22.274536,1.0
+53885,replication,donor minus its u component,0.022058487,0.0
+53885,replication,random direction at a (same norms),0.7448702,0.0
+53885,replication,random direction at non-letters (same norms),-0.26507378,0.0
+11502,replication,none,0.0,0.0
+11502,replication,donor states at a,33.3903,1.0
+11502,replication,u only (same norms),32.60511,1.0
+11502,replication,donor minus its u component,0.9691286,0.0
+11502,replication,random direction at a (same norms),1.2846642,0.0
+11502,replication,random direction at non-letters (same norms),-0.32248783,0.0
+36725,replication,none,0.0,0.0
+36725,replication,donor states at a,20.53748,1.0
+36725,replication,u only (same norms),22.036242,1.0
+36725,replication,donor minus its u component,-1.991394,0.0
+36725,replication,random direction at a (same norms),3.0799928,0.3333333333333333
+36725,replication,random direction at non-letters (same norms),0.06096816,0.08333333333333333
+47528,replication,none,0.0,0.0
+47528,replication,donor states at a,22.19551,1.0
+47528,replication,u only (same norms),23.61842,1.0
+47528,replication,donor minus its u component,-0.41103458,0.0
+47528,replication,random direction at a (same norms),1.8674369,0.0
+47528,replication,random direction at non-letters (same norms),-0.5159979,0.0
+19910,replication,none,0.0,0.0
+19910,replication,donor states at a,21.224262,1.0
+19910,replication,u only (same norms),21.517616,1.0
+19910,replication,donor minus its u component,0.05115795,0.0
+19910,replication,random direction at a (same norms),0.5641906,0.0
+19910,replication,random direction at non-letters (same norms),-0.55404186,0.0
+18563,replication,none,0.0,0.0
+18563,replication,donor states at a,22.065575,1.0
+18563,replication,u only (same norms),21.86829,1.0
+18563,replication,donor minus its u component,0.22692871,0.0
+18563,replication,random direction at a (same norms),0.41169834,0.0
+18563,replication,random direction at non-letters (same norms),-0.25014973,0.0
+42828,replication,none,0.0,0.0
+42828,replication,donor states at a,27.59088,1.0
+42828,replication,u only (same norms),26.703455,1.0
+42828,replication,donor minus its u component,2.0206738,0.0
+42828,replication,random direction at a (same norms),0.91552496,0.0
+42828,replication,random direction at non-letters (same norms),-0.3587103,0.0

@@ -1,0 +1,18 @@
+[u] from 64 exploration cases; alpha = 5.56
+[cohort] 223 unseen x,y sources (disjoint from the exploration cases)
+  0/223  2s
+  50/223  41s
+  100/223  98s
+  150/223  178s
+  200/223  244s
+
+[projection on u] mean over cases of the final-layer states of each letter (95% CI over cases)
+  input names a,b  x-role letter -2.32 [-2.40, -2.23]   y-role letter -2.60 [-2.67, -2.53]
+  input names b,a  x-role letter -2.61 [-2.68, -2.54]   y-role letter -2.47 [-2.56, -2.39]
+  input names c,d  x-role letter -0.89 [-0.98, -0.80]   y-role letter -1.13 [-1.21, -1.04]
+  input names t,e  x-role letter -2.46 [-2.52, -2.40]   y-role letter -2.81 [-2.87, -2.75]
+  input names a,y  x-role letter +2.73 [+2.68, +2.77]   y-role letter +0.19 [+0.13, +0.25]
+  input names x,b  x-role letter -0.16 [-0.19, -0.13]   y-role letter -4.53 [-4.55, -4.51]
+  input names x,y  x-role letter -0.07 [-0.10, -0.04]   y-role letter +0.03 [-0.02, +0.07]
+
+[teacher-forced slots] share of slots where the top token is the EXPECTED letter | the slot's DEFAULT letter (x or y)

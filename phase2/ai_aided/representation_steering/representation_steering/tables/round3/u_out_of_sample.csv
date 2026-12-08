@@ -1,0 +1,559 @@
+row,condition,next_is_a,lo,output,expected,whole_correct,whole_correct_independent,has_absent_x
+704,renamed input,0,-5.7112579345703125,-2*(~(x^b))+1,-(~(a^b))+1,False,False,True
+704,+ u at a positions,1,17.458282470703125,-2*(~(a^b))+1,-(~(a^b))+1,False,False,False
+704,"+ random direction, same size",0,-3.3324413299560547,-2*(~(b))+1,-(~(a^b))+1,False,False,False
+911,renamed input,0,-1.1885919570922852,-(b^(b),-(a^b),False,False,False
+911,+ u at a positions,1,22.292091369628906,-(a^b),-(a^b),True,True,False
+911,"+ random direction, same size",0,-1.394002914428711,-(b^(b),-(a^b),False,False,False
+1613,renamed input,0,-7.004273414611816,-2*(~(x&b))-1,-3*(~(a&b))-1,False,False,True
+1613,+ u at a positions,1,16.502979278564453,-2*(~(a&b))-1,-3*(~(a&b))-1,False,False,False
+1613,"+ random direction, same size",0,-3.1255064010620117,-2*(~(x&b))-1,-3*(~(a&b))-1,False,False,True
+1677,renamed input,0,-9.811588287353516,-(x^b),-(a^b),False,False,True
+1677,+ u at a positions,1,18.571569442749023,-(a^b),-(a^b),True,True,False
+1677,"+ random direction, same size",0,-10.030997276306152,-(x^b),-(a^b),False,False,True
+1889,renamed input,0,-2.818343162536621,-2*(~x)+1,(a|~b)-3*(~a),False,False,True
+1889,+ u at a positions,0,11.611394882202148,a+1,(a|~b)-3*(~a),False,False,False
+1889,"+ random direction, same size",0,-0.39822959899902344,-2*(~(x&a)),(a|~b)-3*(~a),False,False,True
+2048,renamed input,0,-9.302839279174805,-(~(x&b))+1,-(~(a&b))+1,False,False,True
+2048,+ u at a positions,1,15.634977340698242,-(~(a&b))+1,-(~(a&b))+1,True,True,False
+2048,"+ random direction, same size",0,-5.791727066040039,-(~(x&b))+1,-(~(a&b))+1,False,False,True
+2074,renamed input,0,-7.993288993835449,~x|b,~a|b,False,False,True
+2074,+ u at a positions,1,18.92531967163086,~a|b,~a|b,True,True,False
+2074,"+ random direction, same size",0,-8.056065559387207,~x|b,~a|b,False,False,True
+2371,renamed input,0,2.6042699813842773,-(b^(b),-(a^b),False,False,False
+2371,+ u at a positions,1,20.930570602416992,-(a^b),-(a^b),True,True,False
+2371,"+ random direction, same size",0,6.961463928222656,-(b^y),-(a^b),False,False,True
+2400,renamed input,0,-5.171073913574219,-3*(~x|b)-1,-3*(~a|b)-1,False,False,True
+2400,+ u at a positions,1,19.32504653930664,-3*(~a|b)-1,-3*(~a|b)-1,True,True,False
+2400,"+ random direction, same size",0,-4.520268440246582,-3*(~x|b)-1,-3*(~a|b)-1,False,False,True
+2902,renamed input,0,-0.17303466796875,-(b)+1,-(a|b)+1,False,False,False
+2902,+ u at a positions,1,19.885635375976562,-(a|b)+1,-(a|b)+1,True,True,False
+2902,"+ random direction, same size",0,1.2559490203857422,-(b)-(b)+1,-(a|b)+1,False,False,False
+3078,renamed input,0,-11.870020866394043,-4*(~(x&b)),-4*(~(a&b)),False,False,True
+3078,+ u at a positions,1,15.921579360961914,-4*(~(a)),-4*(~(a&b)),False,False,False
+3078,"+ random direction, same size",0,-11.857877731323242,-4*(~(x&b)),-4*(~(a&b)),False,False,True
+3109,renamed input,0,-14.012466430664062,3*(~x),3*(~a),False,False,True
+3109,+ u at a positions,1,16.13817596435547,3*(~a),3*(~a),True,True,False
+3109,"+ random direction, same size",0,-14.018392562866211,3*(~x),3*(~a),False,False,True
+3352,renamed input,0,-12.660600662231445,-3*(~x)-1,-3*(~a)-1,False,False,True
+3352,+ u at a positions,1,9.800252914428711,-3*(~a)-1,-3*(~a)-1,True,True,False
+3352,"+ random direction, same size",0,-11.402994155883789,-3*(~x)-1,-3*(~a)-1,False,False,True
+4647,renamed input,0,-5.278623104095459,-3*(~b),-3*(~a),False,False,False
+4647,+ u at a positions,1,9.79649543762207,-3*(~a),-3*(~a),True,True,False
+4647,"+ random direction, same size",0,-3.1243362426757812,-3*(~b),-3*(~a),False,False,False
+5130,renamed input,0,3.657369613647461,(b)-2*(b),(a&b)-2*(a|b),False,False,False
+5130,+ u at a positions,1,20.09682273864746,(a&b)-2*(a|b|b),(a&b)-2*(a|b),True,True,False
+5130,"+ random direction, same size",0,5.450597763061523,(b)-2*(a),(a&b)-2*(a|b),False,False,False
+5396,renamed input,0,-10.359691619873047,-(~x|b),-(a|~b)-(~a),False,False,True
+5396,+ u at a positions,0,1.8065834045410156,-(~a),-(a|~b)-(~a),False,False,False
+5396,"+ random direction, same size",0,-10.463644027709961,-(~x|b),-(a|~b)-(~a),False,False,True
+5438,renamed input,1,5.756247520446777,a,a|b,False,False,False
+5438,+ u at a positions,1,17.501516342163086,a|b,a|b,True,True,False
+5438,"+ random direction, same size",1,5.766095161437988,a,a|b,False,False,False
+5501,renamed input,0,-0.36547040939331055,x-2*b,-(a&b),False,False,True
+5501,+ u at a positions,0,14.047303199768066,a-2*b,-(a&b),False,False,False
+5501,"+ random direction, same size",0,1.9565725326538086,b,-(a&b),False,False,False
+5621,renamed input,1,0.5178251266479492,a,a&b,False,False,False
+5621,+ u at a positions,1,15.881031036376953,a&baaaaaaaaaaa,a&b,False,False,False
+5621,"+ random direction, same size",1,0.9245262145996094,a,a&b,False,False,False
+5630,renamed input,0,-5.042503356933594,-(x|~b),-(a|~b),False,False,True
+5630,+ u at a positions,1,18.509540557861328,-(a|~b),-(a|~b),True,True,False
+5630,"+ random direction, same size",0,-3.357132911682129,-(x|~b),-(a|~b),False,False,True
+5963,renamed input,0,-9.541479110717773,-3*(x&b)-(b)+1,-3*(a&b)-(a|b)+1,False,False,True
+5963,+ u at a positions,1,13.277315139770508,-3*(a)-(a|b)+1,-3*(a&b)-(a|b)+1,False,False,False
+5963,"+ random direction, same size",0,-9.537221908569336,-3*(x&b)-(x|b)+1,-3*(a&b)-(a|b)+1,False,False,True
+6320,renamed input,0,-8.503778457641602,-7*(x|~b)-3*(~x)+1,-7*(~a|b)+1,False,False,True
+6320,+ u at a positions,1,18.360498428344727,-7*(a|~b)+1,-7*(~a|b)+1,False,False,False
+6320,"+ random direction, same size",0,-5.8638081550598145,-7*(x|~b)+1,-7*(~a|b)+1,False,False,True
+6409,renamed input,0,-3.5760574340820312,-2*(x^b),-2*(a^b),False,False,True
+6409,+ u at a positions,1,17.618408203125,-2*(a^b),-2*(a^b),True,True,False
+6409,"+ random direction, same size",0,-1.979750633239746,-2*(b),-2*(a^b),False,False,False
+6720,renamed input,0,0.7119112014770508,-3*(b),-3*(a|b),False,False,False
+6720,+ u at a positions,1,21.01593780517578,-3*(a|b)-1,-3*(a|b),False,False,False
+6720,"+ random direction, same size",0,1.7811279296875,-3*(b),-3*(a|b),False,False,False
+7034,renamed input,0,-7.064750671386719,3*(~(x^b))+(~b),3*(~(a^b))-1,False,False,True
+7034,+ u at a positions,1,15.858264923095703,3*(~(a))-1,3*(~(a^b))-1,False,False,False
+7034,"+ random direction, same size",0,-6.234495162963867,3*(~(x^b))-1,3*(~(a^b))-1,False,False,True
+7046,renamed input,1,3.036085605621338,a,a|b,False,False,False
+7046,+ u at a positions,1,17.585189819335938,a|b,a|b,True,True,False
+7046,"+ random direction, same size",1,3.275341033935547,a,a|b,False,False,False
+7380,renamed input,0,-12.485183715820312,-(~(x^b))-1,-(~(a^b))-1,False,False,True
+7380,+ u at a positions,1,16.513294219970703,-(~(a))-1,-(~(a^b))-1,False,False,False
+7380,"+ random direction, same size",0,-10.066997528076172,-(~(x^b))-1,-(~(a^b))-1,False,False,True
+7633,renamed input,0,-2.997201919555664,-2*(b),-(a|b),False,False,False
+7633,+ u at a positions,1,19.635208129882812,-2*(a|b),-(a|b),False,False,False
+7633,"+ random direction, same size",0,-1.3210554122924805,-2*(b),-(a|b),False,False,False
+8031,renamed input,0,0.25317859649658203,-2*(b|~b),-2*(a|~b),False,False,False
+8031,+ u at a positions,1,19.744216918945312,-2*(a|~b),-2*(a|~b),True,True,False
+8031,"+ random direction, same size",0,0.8733749389648438,-2*(b|~b),-2*(a|~b),False,False,False
+8422,renamed input,0,-4.111111164093018,x&b,a&b,False,False,True
+8422,+ u at a positions,1,16.61848258972168,a&baaaa,a&b,False,False,False
+8422,"+ random direction, same size",0,-4.363121509552002,x&b,a&b,False,False,True
+8723,renamed input,0,-2.963414192199707,-2*(b),-2*(a^b),False,False,False
+8723,+ u at a positions,1,17.623607635498047,-2*(a^b),-2*(a^b),True,True,False
+8723,"+ random direction, same size",0,-0.833282470703125,-2*(b),-2*(a^b),False,False,False
+9219,renamed input,0,0.02853679656982422,2*(~(b)),2*(~(a|b)),False,False,False
+9219,+ u at a positions,1,18.625606536865234,2*(~(a|b)),2*(~(a|b)),True,True,False
+9219,"+ random direction, same size",0,-0.3381948471069336,2*(~(b)),2*(~(a|b)),False,False,False
+9767,renamed input,0,0.7716851234436035,-2*(~b&b),-(a^b),False,False,False
+9767,+ u at a positions,1,16.189498901367188,-2*(~a&b),-(a^b),False,False,False
+9767,"+ random direction, same size",0,2.0238308906555176,-2*(~b&b),-(a^b),False,False,False
+10321,renamed input,0,-6.906869888305664,-2*(~x|b),-2*(~a|b),False,False,True
+10321,+ u at a positions,1,17.993898391723633,-2*(~a|b),-2*(~a|b),True,True,False
+10321,"+ random direction, same size",0,-7.218195915222168,-2*(~x|b),-2*(~a|b),False,False,True
+10546,renamed input,0,-6.881773948669434,-2*(x|~b)-1,-2*(~a)-1,False,False,True
+10546,+ u at a positions,1,18.23973846435547,-2*(a|~a)-1,-2*(~a)-1,False,False,False
+10546,"+ random direction, same size",0,-6.841145038604736,-2*(x|~b)-1,-2*(~a)-1,False,False,True
+10679,renamed input,0,-6.084165573120117,-(~(x&b)),-(~(a&b)),False,False,True
+10679,+ u at a positions,1,17.78813934326172,-(~(a&b)),-(~(a&b)),True,True,False
+10679,"+ random direction, same size",0,-7.628252029418945,-(~(x&b)),-(~(a&b)),False,False,True
+11166,renamed input,0,-1.8665685653686523,-3*(b),-2*(a|b),False,False,False
+11166,+ u at a positions,1,21.433185577392578,-3*(a|b),-2*(a|b),False,False,False
+11166,"+ random direction, same size",0,-1.3090734481811523,-3*(b),-2*(a|b),False,False,False
+11303,renamed input,0,-2.0631561279296875,(~(x^b))+(~b)-1,(~(a^b))+(~b)-1,False,False,True
+11303,+ u at a positions,1,18.32684326171875,(~(a^b))+(~b)-1,(~(a^b))+(~b)-1,True,True,False
+11303,"+ random direction, same size",0,-2.249298095703125,(~(x^a))+(~a)-1,(~(a^b))+(~b)-1,False,False,True
+11320,renamed input,0,-8.755163192749023,~(x^a),a|~b,False,False,True
+11320,+ u at a positions,0,8.008246421813965,~(a^b),a|~b,False,False,False
+11320,"+ random direction, same size",0,-7.738103866577148,~(a))),a|~b,False,False,False
+11580,renamed input,0,-1.4874486923217773,x&b,a&b,False,False,True
+11580,+ u at a positions,1,16.723501205444336,a&baaaaaaaaa,a&b,False,False,False
+11580,"+ random direction, same size",0,-0.42895030975341797,x&b,a&b,False,False,True
+11775,renamed input,0,-5.562083721160889,x&~b,a&~b,False,False,True
+11775,+ u at a positions,1,13.752188682556152,a&~ba,a&~b,False,False,False
+11775,"+ random direction, same size",0,-5.336079120635986,b,a&~b,False,False,False
+11906,renamed input,0,-3.390256881713867,-2*(~(x&b)),-2*(~a),False,False,True
+11906,+ u at a positions,0,9.417442321777344,-2*(~(a&b)),-2*(~a),False,False,False
+11906,"+ random direction, same size",0,-2.0835113525390625,-2*(~(x&b)),-2*(~a),False,False,True
+11960,renamed input,0,-0.5846595764160156,-(b),-(a^b),False,False,False
+11960,+ u at a positions,1,21.681486129760742,-(a^b),-(a^b),True,True,False
+11960,"+ random direction, same size",0,-1.2372617721557617,-(b),-(a^b),False,False,False
+12013,renamed input,0,-0.5892553329467773,-2*(~b|b),-2*(~a|b),False,False,False
+12013,+ u at a positions,1,17.579975128173828,-2*(~a|b),-2*(~a|b),True,True,False
+12013,"+ random direction, same size",0,0.7466554641723633,-2*(~b|b),-2*(~a|b),False,False,False
+12349,renamed input,0,-6.628811836242676,~(x&b),~(a&b),False,False,True
+12349,+ u at a positions,1,19.643070220947266,~a,~(a&b),False,False,False
+12349,"+ random direction, same size",0,-3.8373966217041016,~(b))),~(a&b),False,False,False
+13325,renamed input,0,-0.6377315521240234,2*b-1,2*a-1,False,False,False
+13325,+ u at a positions,1,18.72641372680664,2*a-1,2*a-1,True,True,False
+13325,"+ random direction, same size",0,-0.667963981628418,2*b-1,2*a-1,False,False,False
+13435,renamed input,0,-3.5726022720336914,-(b),-(a|b),False,False,False
+13435,+ u at a positions,1,20.260530471801758,a&b,-(a|b),False,False,False
+13435,"+ random direction, same size",0,-4.840435981750488,-(x|b),-(a|b),False,False,True
+13541,renamed input,0,-8.847185134887695,-(x|b),-(a|b),False,False,True
+13541,+ u at a positions,1,19.602331161499023,-(a|b),-(a|b),True,True,False
+13541,"+ random direction, same size",0,1.0888586044311523,-(b),-(a|b),False,False,False
+14087,renamed input,0,-5.531386375427246,-(~x|b)-2*(~(b)),-(~a|b)-2*(~(a&b)),False,False,True
+14087,+ u at a positions,1,19.11700439453125,-(~a|b)-2*(~(a&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b,-(~a|b)-2*(~(a&b)),False,False,False
+14087,"+ random direction, same size",0,-5.719700813293457,-(~x|b)-2*(~(b)),-(~a|b)-2*(~(a&b)),False,False,True
+14472,renamed input,0,-0.8200607299804688,~(b))),~(a^b),False,False,False
+14472,+ u at a positions,1,21.013458251953125,~(a^b),~(a^b),True,True,False
+14472,"+ random direction, same size",0,1.091073989868164,~(b))),~(a^b),False,False,False
+14548,renamed input,0,-4.054844856262207,-3*(x^b),-3*(a^b),False,False,True
+14548,+ u at a positions,1,17.260848999023438,-3*(a^b),-3*(a^b),True,True,False
+14548,"+ random direction, same size",0,-2.022854804992676,-3*(b),-3*(a^b),False,False,False
+15273,renamed input,0,-8.798951148986816,-5*(~x)-1,-5*(~a)-1,False,False,True
+15273,+ u at a positions,1,16.83890151977539,-5*(~a)-1,-5*(~a)-1,True,True,False
+15273,"+ random direction, same size",0,-8.554452896118164,-5*(~x)-1,-5*(~a)-1,False,False,True
+15405,renamed input,0,-2.06927490234375,-b,-a,False,False,False
+15405,+ u at a positions,1,17.87775230407715,-a,-a,True,True,False
+15405,"+ random direction, same size",0,-0.06844806671142578,-b,-a,False,False,False
+15548,renamed input,0,-0.026543617248535156,-2*(~b&b),-3*(~a&b),False,False,False
+15548,+ u at a positions,1,20.521089553833008,-2*(a^b),-3*(~a&b),False,False,False
+15548,"+ random direction, same size",0,3.268731117248535,-2*(~b),-3*(~a&b),False,False,False
+15744,renamed input,0,-8.321228981018066,-(x|~b),-(a|~b),False,False,True
+15744,+ u at a positions,1,14.433019638061523,-(a|~b),-(a|~b),True,True,False
+15744,"+ random direction, same size",0,-8.120794296264648,-(x|~b),-(a|~b),False,False,True
+15909,renamed input,1,0.22952938079833984,~(a)))-1,~(a|b)-1,False,False,False
+15909,+ u at a positions,1,20.311317443847656,~(a|b)-1,~(a|b)-1,True,True,False
+15909,"+ random direction, same size",1,3.4150161743164062,~(a)))-1,~(a|b)-1,False,False,False
+16000,renamed input,0,-12.344244003295898,-2*(x&b),-(a&b),False,False,True
+16000,+ u at a positions,1,17.287662506103516,-2*(a&b),-(a&b),False,False,False
+16000,"+ random direction, same size",0,-10.471362113952637,-2*(x&b),-(a&b),False,False,True
+16453,renamed input,0,-0.36547040939331055,x-2*b,-(a&b),False,False,True
+16453,+ u at a positions,0,14.047303199768066,a-2*b,-(a&b),False,False,False
+16453,"+ random direction, same size",0,2.450991630554199,x-2*b,-(a&b),False,False,True
+16467,renamed input,0,-1.654876708984375,-(b),-(a&b),False,False,False
+16467,+ u at a positions,1,18.89515495300293,-(a&b),-(a&b),True,True,False
+16467,"+ random direction, same size",0,2.3790512084960938,-(b),-(a&b),False,False,False
+16591,renamed input,0,0.7959108352661133,x&~b,~a&b,False,False,True
+16591,+ u at a positions,1,18.25263214111328,a&~b,~a&b,False,False,False
+16591,"+ random direction, same size",1,3.43609619140625,x&~b,~a&b,False,False,True
+16654,renamed input,0,-4.6479034423828125,-3*(b),-3*(a^b),False,False,False
+16654,+ u at a positions,1,20.70792007446289,-3*(a^b),-3*(a^b),True,True,False
+16654,"+ random direction, same size",0,-1.3545122146606445,-3*(b),-3*(a^b),False,False,False
+16773,renamed input,0,-9.222719192504883,-(x|~a)-(~x),-(~(a&b)),False,False,True
+16773,+ u at a positions,1,18.149755477905273,-(a|~a),-(~(a&b)),False,False,False
+16773,"+ random direction, same size",0,-6.808752059936523,-(x|~a)-(~x),-(~(a&b)),False,False,True
+17007,renamed input,0,-9.269713401794434,-3*(x^b),-3*(a^b),False,False,True
+17007,+ u at a positions,1,19.450624465942383,-3*(a^b),-3*(a^b),True,True,False
+17007,"+ random direction, same size",0,-7.477431297302246,-3*(x^b),-3*(a^b),False,False,True
+17387,renamed input,0,-1.4977312088012695,x|~b,a|~b,False,False,True
+17387,+ u at a positions,1,15.85234260559082,a|~b,a|~b,True,True,False
+17387,"+ random direction, same size",0,-0.6428871154785156,x|~b,a|~b,False,False,True
+17479,renamed input,0,-7.643394470214844,~(x&b),~(a&b),False,False,True
+17479,+ u at a positions,1,18.816301345825195,~a,~(a&b),False,False,False
+17479,"+ random direction, same size",0,-4.322116851806641,~(x&b),~(a&b),False,False,True
+17938,renamed input,0,-5.221989154815674,-(~(x^b))-2*(~b),-(a|~b)-2*(~a),False,False,True
+17938,+ u at a positions,0,11.46230697631836,-(~a),-(a|~b)-2*(~a),False,False,False
+17938,"+ random direction, same size",0,-5.418453216552734,-(~(x^b))-2*(~b),-(a|~b)-2*(~a),False,False,True
+18020,renamed input,0,-6.67879056930542,-3*(~x|b)+(~(b))+1,-3*(~a|b)+(~(a&b))+1,False,False,True
+18020,+ u at a positions,1,15.738731384277344,-3*(~a|b)+(~(a&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b,-3*(~a|b)+(~(a&b))+1,False,False,False
+18020,"+ random direction, same size",0,-7.754453182220459,-3*(~x|b)+(~(x&b))+1,-3*(~a|b)+(~(a&b))+1,False,False,True
+18349,renamed input,0,-5.107110023498535,-3*(b),-3*(a|b),False,False,False
+18349,+ u at a positions,1,21.34839630126953,-3*(a|b),-3*(a|b),True,True,False
+18349,"+ random direction, same size",0,-8.243457794189453,-3*(b),-3*(a|b),False,False,False
+18836,renamed input,0,-4.527211666107178,x^b,a^b,False,False,True
+18836,+ u at a positions,1,10.615399360656738,a^b,a^b,True,True,False
+18836,"+ random direction, same size",0,-4.685749530792236,2*(x^b),a^b,False,False,True
+19348,renamed input,0,-4.758162498474121,-7*(~b)-(~(b)),-7*(~a|b)+(~(a&b)),False,False,False
+19348,+ u at a positions,1,18.89208221435547,-7*(~a|b)+(~(a&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b,-7*(~a|b)+(~(a&b)),False,False,False
+19348,"+ random direction, same size",0,-4.490365982055664,-7*(~b)-(~(b)),-7*(~a|b)+(~(a&b)),False,False,False
+19599,renamed input,0,-0.8712797164916992,3*x,3*a,False,False,True
+19599,+ u at a positions,1,21.013565063476562,3*a,3*a,True,True,False
+19599,"+ random direction, same size",0,-0.8655948638916016,3*x,3*a,False,False,True
+19643,renamed input,0,0.07858085632324219,-(~x),-2*(~a),False,False,True
+19643,+ u at a positions,1,20.2507381439209,-(~a),-2*(~a),False,False,False
+19643,"+ random direction, same size",1,0.3894815444946289,-(~x),-2*(~a),False,False,True
+19935,renamed input,0,-1.464345932006836,-4*(b),-4*(a&b),False,False,False
+19935,+ u at a positions,1,18.71919059753418,-4*(a&b),-4*(a&b),True,True,False
+19935,"+ random direction, same size",1,4.055145263671875,-4*(a),-4*(a&b),False,False,False
+20131,renamed input,0,-6.184096813201904,-3*(x|~b)-1,-3*(~a|b)-1,False,False,True
+20131,+ u at a positions,1,17.207683563232422,-3*(a|~b)-1,-3*(~a|b)-1,False,False,False
+20131,"+ random direction, same size",0,-3.6204018592834473,-3*(x|~b)-1,-3*(~a|b)-1,False,False,True
+20171,renamed input,0,0.3509559631347656,-5*(b),-4*(a&b),False,False,False
+20171,+ u at a positions,1,20.567428588867188,-5*(a&b),-4*(a&b),False,False,False
+20171,"+ random direction, same size",0,3.3452796936035156,-5*(b),-4*(a&b),False,False,False
+20217,renamed input,0,-5.589751243591309,~x,~a|b,False,False,True
+20217,+ u at a positions,1,18.393693923950195,~a,~a|b,False,False,False
+20217,"+ random direction, same size",0,-4.339383125305176,~x,~a|b,False,False,True
+20345,renamed input,0,-5.529214382171631,-7*(~b)+(~(b)),-7*(~a|b)+(~(a&b)),False,False,False
+20345,+ u at a positions,1,18.911508560180664,-7*(~a|b)+(~(a&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b,-7*(~a|b)+(~(a&b)),False,False,False
+20345,"+ random direction, same size",0,-6.559534072875977,-7*(~x|b)+(~(b)),-7*(~a|b)+(~(a&b)),False,False,True
+20389,renamed input,0,-6.624307632446289,~x-1,~a-1,False,False,True
+20389,+ u at a positions,1,19.294832229614258,~a-1,~a-1,True,True,False
+20389,"+ random direction, same size",0,-4.956220626831055,~x-1,~a-1,False,False,True
+20691,renamed input,0,-9.487497329711914,-5*(x^b),-5*(a^b),False,False,True
+20691,+ u at a positions,1,18.84360694885254,-5*(a^b),-5*(a^b),True,True,False
+20691,"+ random direction, same size",0,-9.21154499053955,-5*(x^b),-5*(a^b),False,False,True
+20904,renamed input,0,-4.6479034423828125,-3*(b),-3*(a^b),False,False,False
+20904,+ u at a positions,1,20.70792007446289,-3*(a^b),-3*(a^b),True,True,False
+20904,"+ random direction, same size",0,-1.5757856369018555,-3*(b),-3*(a^b),False,False,False
+21025,renamed input,0,-5.8971428871154785,-4*(~b),-4*(~a|b),False,False,False
+21025,+ u at a positions,1,13.860615730285645,-4*(~a|b),-4*(~a|b),True,True,False
+21025,"+ random direction, same size",0,-5.142688751220703,-4*(~b),-4*(~a|b),False,False,False
+21421,renamed input,0,-4.320318222045898,-2*(b),-2*(a|b),False,False,False
+21421,+ u at a positions,1,16.051586151123047,-2*(a|b),-2*(a|b),True,True,False
+21421,"+ random direction, same size",0,-0.1280202865600586,-2*(b),-2*(a|b),False,False,False
+21445,renamed input,0,-12.571264266967773,-2*(~x)-1,-2*(~a)-1,False,False,True
+21445,+ u at a positions,1,12.813791275024414,-2*(~a)-1,-2*(~a)-1,True,True,False
+21445,"+ random direction, same size",0,-11.825791358947754,-2*(~x)-1,-2*(~a)-1,False,False,True
+21560,renamed input,0,-3.141988754272461,3*x-1,3*a-1,False,False,True
+21560,+ u at a positions,1,19.496402740478516,2*a-1,3*a-1,False,False,False
+21560,"+ random direction, same size",0,-1.4608078002929688,3*b-1,3*a-1,False,False,False
+22016,renamed input,1,4.541711807250977,a,a&b,False,False,False
+22016,+ u at a positions,1,13.595063209533691,a&bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb,a&b,False,False,False
+22016,"+ random direction, same size",1,5.922438621520996,a,a&b,False,False,False
+22316,renamed input,0,-6.064879417419434,-3*(~x|b),-3*(~a|b),False,False,True
+22316,+ u at a positions,1,18.901718139648438,-3*(~a|b),-3*(~a|b),True,True,False
+22316,"+ random direction, same size",0,-6.152364730834961,-3*(~x|b),-3*(~a|b),False,False,True
+22395,renamed input,0,0.14976978302001953,2*(~b),2*(~a&b),False,False,False
+22395,+ u at a positions,1,20.279403686523438,2*(~a&b),2*(~a&b),True,True,False
+22395,"+ random direction, same size",0,1.6927404403686523,2*(~b),2*(~a&b),False,False,False
+22749,renamed input,0,-5.36985445022583,~b,a|~b,False,False,False
+22749,+ u at a positions,0,3.606934070587158,~b,a|~b,False,False,False
+22749,"+ random direction, same size",0,-3.732872486114502,~b,a|~b,False,False,False
+22980,renamed input,0,-3.124979019165039,-3*(b)-(b|b),-3*(~a|b),False,False,False
+22980,+ u at a positions,1,18.02482032775879,-3*(~a|b),-3*(~a|b),True,True,False
+22980,"+ random direction, same size",0,-2.5887041091918945,-3*(~b),-3*(~a|b),False,False,False
+23088,renamed input,0,-5.575136184692383,-4*(~x),-4*(~a),False,False,True
+23088,+ u at a positions,1,16.656742095947266,-4*(~a),-4*(~a),True,True,False
+23088,"+ random direction, same size",0,-4.962632179260254,-4*(~x),-4*(~a),False,False,True
+23489,renamed input,0,-8.9160795211792,-5*(~x)+1,-5*(~a)+1,False,False,True
+23489,+ u at a positions,1,16.18449592590332,-5*(~a)+1,-5*(~a)+1,True,True,False
+23489,"+ random direction, same size",0,-10.019298553466797,-5*(~x)+1,-5*(~a)+1,False,False,True
+23996,renamed input,0,-1.7690744400024414,~(b)))+1,~(a^b)+1,False,False,False
+23996,+ u at a positions,1,18.668434143066406,~(a^b)+1,~(a^b)+1,True,True,False
+23996,"+ random direction, same size",0,-1.1272087097167969,~(b)))+1,~(a^b)+1,False,False,False
+24384,renamed input,0,-10.923171997070312,3*(~x)+1,3*(~a)+1,False,False,True
+24384,+ u at a positions,1,16.654943466186523,3*(~a)+1,3*(~a)+1,True,True,False
+24384,"+ random direction, same size",0,-8.214548110961914,3*(~x)+1,3*(~a)+1,False,False,True
+24736,renamed input,0,-6.56429386138916,~(b))),3*(~(a|b)),False,False,False
+24736,+ u at a positions,1,17.819231033325195,~(a^b),3*(~(a|b)),False,False,False
+24736,"+ random direction, same size",0,-1.7113513946533203,~(b))),3*(~(a|b)),False,False,False
+24890,renamed input,0,-2.1569061279296875,-2*(~(b))-1,-3*(~(a&b))-1,False,False,False
+24890,+ u at a positions,1,17.770414352416992,-3*(~(a&b))-1,-3*(~(a&b))-1,True,True,False
+24890,"+ random direction, same size",0,-0.2136077880859375,-3*(~(b))-1,-3*(~(a&b))-1,False,False,False
+26044,renamed input,0,-4.228282928466797,-2*(x|~b),-2*(a|~b),False,False,True
+26044,+ u at a positions,1,13.664628028869629,-2*(a|~b),-2*(a|~b),True,True,False
+26044,"+ random direction, same size",0,-2.0052452087402344,-2*(x|~b),-2*(a|~b),False,False,True
+26406,renamed input,0,-2.9866676330566406,-(~b|b)+1,-(~a|b)+1,False,False,False
+26406,+ u at a positions,1,15.05624008178711,-(~a|b)+1,-(~a|b)+1,True,True,False
+26406,"+ random direction, same size",0,-3.569960594177246,-(~b|b)+1,-(~a|b)+1,False,False,False
+26451,renamed input,1,12.661985397338867,x-3*a,-3*a+b,False,False,True
+26451,+ u at a positions,1,16.271377563476562,a-3*b,-3*a+b,False,False,False
+26451,"+ random direction, same size",1,13.50195026397705,x-3*b,-3*a+b,False,False,True
+26474,renamed input,0,-6.323034286499023,-(x|~b)+1,-(a|~b)+1,False,False,True
+26474,+ u at a positions,1,18.225271224975586,-(a|~b)+1,-(a|~b)+1,True,True,False
+26474,"+ random direction, same size",0,0.36527442932128906,-(b)+1,-(a|~b)+1,False,False,False
+26910,renamed input,0,-4.65019416809082,-2*(~x|b)+1,-2*(~a|b)+1,False,False,True
+26910,+ u at a positions,1,19.302677154541016,-2*(~a|b)+1,-2*(~a|b)+1,True,True,False
+26910,"+ random direction, same size",0,-3.187053680419922,-2*(~x|b)+1,-2*(~a|b)+1,False,False,True
+26928,renamed input,0,-0.6186132431030273,(b|~b)-3*(~b)-1,(a|~b)-3*(~a)-1,False,False,False
+26928,+ u at a positions,1,14.900330543518066,(a|~b)-3*(~a)-1,(a|~b)-3*(~a)-1,True,True,False
+26928,"+ random direction, same size",0,-0.20853900909423828,(b|~b)-3*(~b)-1,(a|~b)-3*(~a)-1,False,False,False
+27131,renamed input,0,-1.0242400169372559,b-1,a|b,False,False,False
+27131,+ u at a positions,1,14.203695297241211,a|b,a|b,True,True,False
+27131,"+ random direction, same size",0,-0.34888792037963867,b-1,a|b,False,False,False
+27437,renamed input,0,-8.875228881835938,-2*(x|b)+1,-2*(a|b)+1,False,False,True
+27437,+ u at a positions,1,19.231714248657227,-2*(a|b)+1,-2*(a|b)+1,True,True,False
+27437,"+ random direction, same size",0,-8.873292922973633,-2*(b)+1,-2*(a|b)+1,False,False,False
+27651,renamed input,0,2.1710615158081055,-2*(~b|b),-2*(~a|b),False,False,False
+27651,+ u at a positions,1,19.07407569885254,-2*(~a|b),-2*(~a|b),True,True,False
+27651,"+ random direction, same size",1,2.1391963958740234,-2*(~a|b),-2*(~a|b),True,True,False
+27942,renamed input,0,-0.3123149871826172,2*b,2*a,False,False,False
+27942,+ u at a positions,1,18.777969360351562,2*a,2*a,True,True,False
+27942,"+ random direction, same size",0,0.27930164337158203,2*b,2*a,False,False,False
+28057,renamed input,0,-8.852582931518555,-(~(x&b)),-(~(a&b)),False,False,True
+28057,+ u at a positions,1,16.879383087158203,-(~(a&b)),-(~(a&b)),True,True,False
+28057,"+ random direction, same size",0,-7.179450988769531,-(~(x&b)),-(~(a&b)),False,False,True
+28510,renamed input,0,-2.8340978622436523,-3*(b),-3*(a&~b),False,False,False
+28510,+ u at a positions,1,19.899959564208984,-3*(a&~b),-3*(a&~b),True,True,False
+28510,"+ random direction, same size",0,-1.096999168395996,-3*(b&~b),-3*(a&~b),False,False,False
+29075,renamed input,0,0.9351930618286133,-(b^(b),-(a^b),False,False,False
+29075,+ u at a positions,1,21.458086013793945,-(a^b),-(a^b),True,True,False
+29075,"+ random direction, same size",0,0.7624740600585938,-(b),-(a^b),False,False,False
+29215,renamed input,1,0.1891651153564453,-(x|~b),-(~a),False,False,True
+29215,+ u at a positions,1,17.793113708496094,-(a|~b),-(~a),False,False,False
+29215,"+ random direction, same size",1,1.0748968124389648,-(x|~b),-(~a),False,False,True
+29280,renamed input,0,0.7396211624145508,-b,-a,False,False,False
+29280,+ u at a positions,1,14.321402549743652,-a,-a,True,True,False
+29280,"+ random direction, same size",0,2.256734848022461,-b,-a,False,False,False
+29691,renamed input,0,-15.695919036865234,-2*(x^b),-2*(a^b),False,False,True
+29691,+ u at a positions,1,13.606410026550293,-2*(a^b),-2*(a^b),True,True,False
+29691,"+ random direction, same size",0,-14.802970886230469,-2*(x^b),-2*(a^b),False,False,True
+29792,renamed input,0,-2.867279052734375,-3*(~b|b),-3*(~a|b),False,False,False
+29792,+ u at a positions,1,19.45549201965332,-3*(~a|b),-3*(~a|b),True,True,False
+29792,"+ random direction, same size",0,-1.8952713012695312,-3*(~b|b),-3*(~a|b),False,False,False
+30001,renamed input,0,-7.106880187988281,-3*(b),-3*(a|b),False,False,False
+30001,+ u at a positions,1,19.424205780029297,-3*(a|b),-3*(a|b),True,True,False
+30001,"+ random direction, same size",0,-5.332157135009766,-3*(b),-3*(a|b),False,False,False
+30076,renamed input,0,-4.352994918823242,-2*(~x|b),-2*(~a|b),False,False,True
+30076,+ u at a positions,1,18.20810317993164,-2*(~a|b),-2*(~a|b),True,True,False
+30076,"+ random direction, same size",0,-4.1023054122924805,-2*(~x|b),-2*(~a|b),False,False,True
+30489,renamed input,0,-10.16800308227539,-(~(x&b)),-(~(a&b)),False,False,True
+30489,+ u at a positions,1,15.435272216796875,-(~(a)),-(~(a&b)),False,False,False
+30489,"+ random direction, same size",0,-7.582849025726318,-(~(x&b)),-(~(a&b)),False,False,True
+31032,renamed input,0,2.5176925659179688,-(~b|y)-2*(~(b)),-3*(~(a&b)),False,False,True
+31032,+ u at a positions,1,19.810449600219727,-(~a|y)-2*(~(a&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b,-3*(~(a&b)),False,False,True
+31032,"+ random direction, same size",0,5.212371826171875,-(~b|y)-2*(~(a)),-3*(~(a&b)),False,False,True
+31078,renamed input,0,-2.0048418045043945,-(~b),-(a|~b),False,False,False
+31078,+ u at a positions,1,13.936684608459473,-(a|~b),-(a|~b),True,True,False
+31078,"+ random direction, same size",0,-0.7816553115844727,-(~b),-(a|~b),False,False,False
+31146,renamed input,0,-3.555784225463867,-2*(~x|b),-2*(~a|b),False,False,True
+31146,+ u at a positions,1,17.45954132080078,-2*(~a|b),-2*(~a|b),True,True,False
+31146,"+ random direction, same size",0,-3.509187698364258,-2*(~x|b),-2*(~a|b),False,False,True
+31331,renamed input,0,-8.40538215637207,~x,~(a&b),False,False,True
+31331,+ u at a positions,1,21.281217575073242,~a,~(a&b),False,False,False
+31331,"+ random direction, same size",0,-7.767994403839111,~x,~(a&b),False,False,True
+31546,renamed input,0,-0.8249330520629883,~(b))),~(a|b),False,False,False
+31546,+ u at a positions,1,20.907230377197266,~(a|b),~(a|b),True,True,False
+31546,"+ random direction, same size",0,-1.540675163269043,~(b))),~(a|b),False,False,False
+31750,renamed input,0,-4.102761745452881,-4*(b)-1,-4*(a&b),False,False,False
+31750,+ u at a positions,1,19.310325622558594,-4*(a&b),-4*(a&b),True,True,False
+31750,"+ random direction, same size",0,-2.7889060974121094,-4*(b),-4*(a&b),False,False,False
+31984,renamed input,0,-5.091536998748779,-x-1,-a-1,False,False,True
+31984,+ u at a positions,1,15.084993362426758,-a-1,-a-1,True,True,False
+31984,"+ random direction, same size",0,-3.8408684730529785,-x-1,-a-1,False,False,True
+32252,renamed input,0,-7.910242080688477,~x|b,-(~(a&b))-1,False,False,True
+32252,+ u at a positions,1,15.957550048828125,~(a&b),-(~(a&b))-1,False,False,False
+32252,"+ random direction, same size",0,-3.213070869445801,~(x&b),-(~(a&b))-1,False,False,True
+32921,renamed input,0,4.1530561447143555,b,a|b,False,False,False
+32921,+ u at a positions,1,16.832813262939453,a|b,a|b,True,True,False
+32921,"+ random direction, same size",0,3.7854089736938477,b,a|b,False,False,False
+33849,renamed input,0,-15.695919036865234,-2*(x^b),-2*(a^b),False,False,True
+33849,+ u at a positions,1,13.606410026550293,-2*(a^b),-2*(a^b),True,True,False
+33849,"+ random direction, same size",0,-15.692529678344727,-2*(x^b),-2*(a^b),False,False,True
+33965,renamed input,0,-2.8175411224365234,-2*(b^(b),-2*(a^b),False,False,False
+33965,+ u at a positions,1,21.30025863647461,-2*(a^b),-2*(a^b),True,True,False
+33965,"+ random direction, same size",0,-0.8163518905639648,-2*(b^(b),-2*(a^b),False,False,False
+33978,renamed input,0,-6.645696640014648,~(x^b),~(a^b),False,False,True
+33978,+ u at a positions,1,17.984214782714844,~(a^b),~(a^b),True,True,False
+33978,"+ random direction, same size",0,-4.571413040161133,~(b))),~(a^b),False,False,False
+34359,renamed input,0,-2.2953758239746094,(~(b))+(~b)+1,(~(a^b))+(~b)+1,False,False,False
+34359,+ u at a positions,1,18.234437942504883,(~(a^b))+(~b)+1,(~(a^b))+(~b)+1,True,True,False
+34359,"+ random direction, same size",0,-2.0460424423217773,(~(b))+(~b)+1,(~(a^b))+(~b)+1,False,False,False
+34386,renamed input,0,1.3067846298217773,-2*(~(b)),-2*(~(a&b)),False,False,False
+34386,+ u at a positions,1,18.954519271850586,-2*(~(a&b)),-2*(~(a&b)),True,True,False
+34386,"+ random direction, same size",0,4.108482360839844,-2*(~(b)),-2*(~(a&b)),False,False,False
+34401,renamed input,0,-4.52916145324707,-2*(b),-2*(a^b),False,False,False
+34401,+ u at a positions,1,19.919782638549805,-2*(a^b),-2*(a^b),True,True,False
+34401,"+ random direction, same size",0,-2.5964012145996094,-2*(b),-2*(a^b),False,False,False
+34848,renamed input,0,-2.480945587158203,x^b,a^b,False,False,True
+34848,+ u at a positions,1,13.672586441040039,a^b,a^b,True,True,False
+34848,"+ random direction, same size",0,-1.390324592590332,x^b,a^b,False,False,True
+35280,renamed input,0,-5.754801273345947,-x-1,-a-1,False,False,True
+35280,+ u at a positions,1,13.203779220581055,-a-1,-a-1,True,True,False
+35280,"+ random direction, same size",0,-4.649900436401367,-x-1,-a-1,False,False,True
+35499,renamed input,0,-1.7829790115356445,~(b)))-1,~(a^b)-1,False,False,False
+35499,+ u at a positions,1,18.575876235961914,~(a^b)-1,~(a^b)-1,True,True,False
+35499,"+ random direction, same size",0,-0.23079872131347656,~(b)))-1,~(a^b)-1,False,False,False
+36349,renamed input,0,-5.0497894287109375,-4*(~(b)),-4*(~(a&b)),False,False,False
+36349,+ u at a positions,1,15.756514549255371,-4*(~(a&b)),-4*(~(a&b)),True,True,False
+36349,"+ random direction, same size",0,-3.4831762313842773,-4*(~(b)),-4*(~(a&b)),False,False,False
+36688,renamed input,0,2.9819602966308594,-4*(b),-4*(a&b),False,False,False
+36688,+ u at a positions,1,20.284446716308594,-4*(a&b),-4*(a&b),True,True,False
+36688,"+ random direction, same size",1,8.683806419372559,-4*(a),-4*(a&b),False,False,False
+36703,renamed input,0,-9.480778694152832,~b,~(a^b),False,False,False
+36703,+ u at a positions,1,16.48870086669922,~(a))),~(a^b),False,False,False
+36703,"+ random direction, same size",0,-8.494011878967285,~b,~(a^b),False,False,False
+36997,renamed input,0,-10.67733383178711,-3*(~x|b)-(~(b)),-3*(~a|b)-(~(a&b)),False,False,True
+36997,+ u at a positions,1,14.949069023132324,-3*(~a|b)-(~(a&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b&b,-3*(~a|b)-(~(a&b)),False,False,False
+36997,"+ random direction, same size",0,-10.928074836730957,-3*(~x|b)-(~(b)),-3*(~a|b)-(~(a&b)),False,False,True
+37348,renamed input,0,-5.223624229431152,-4*(b)-1,-4*(a&b),False,False,False
+37348,+ u at a positions,1,17.998138427734375,-4*(a&b),-4*(a&b),True,True,False
+37348,"+ random direction, same size",0,-2.637287139892578,-4*(b)-1,-4*(a&b),False,False,False
+37418,renamed input,0,1.4587993621826172,-(b),-(a^b),False,False,False
+37418,+ u at a positions,1,21.439083099365234,-(a^b),-(a^b),True,True,False
+37418,"+ random direction, same size",0,0.17034435272216797,-(b),-(a^b),False,False,False
+37423,renamed input,0,-0.7489252090454102,-(x|~b)-1,-(~a)-1,False,False,True
+37423,+ u at a positions,1,17.386232376098633,-(a|~a)-1,-(~a)-1,False,False,False
+37423,"+ random direction, same size",1,0.27675914764404297,-(x|~b)-1,-(~a)-1,False,False,True
+37658,renamed input,0,-7.078171730041504,-3*(~x)-1,-4*(~a)-1,False,False,True
+37658,+ u at a positions,1,16.88218116760254,-4*(~a)-1,-4*(~a)-1,True,True,False
+37658,"+ random direction, same size",0,-7.4279255867004395,-3*(~x)-1,-4*(~a)-1,False,False,True
+37804,renamed input,0,-9.76322078704834,-2*(~(x^b)),-(~(a^b)),False,False,True
+37804,+ u at a positions,1,14.726651191711426,-2*(~(a)),-(~(a^b)),False,False,False
+37804,"+ random direction, same size",0,-9.864169120788574,-2*(~(x^b)),-(~(a^b)),False,False,True
+38111,renamed input,0,3.0899128913879395,-(~b),-(~a),False,False,False
+38111,+ u at a positions,1,17.71904754638672,-(~a),-(~a),True,True,False
+38111,"+ random direction, same size",0,3.0645666122436523,-(~b),-(~a),False,False,False
+38249,renamed input,0,-1.8950109481811523,-2*(b),-2*(a^b),False,False,False
+38249,+ u at a positions,1,22.310298919677734,-2*(a^b),-2*(a^b),True,True,False
+38249,"+ random direction, same size",0,-0.9278087615966797,-2*(b^b),-2*(a^b),False,False,False
+38814,renamed input,0,-6.977349758148193,-(x&~b),-(a&~b),False,False,True
+38814,+ u at a positions,1,21.01682472229004,-2*(a&~b),-(a&~b),False,False,False
+38814,"+ random direction, same size",0,-3.987248420715332,-(b),-(a&~b),False,False,False
+38834,renamed input,0,-5.536746978759766,-2*(x|~b)-2*(~x),-2*(~a),False,False,True
+38834,+ u at a positions,1,18.515592575073242,-2*(~a),-2*(~a),True,True,False
+38834,"+ random direction, same size",0,-4.889248847961426,-2*(x|~b),-2*(~a),False,False,True
+39183,renamed input,0,-4.4335479736328125,-(b)+b-1,-a+b-1,False,False,False
+39183,+ u at a positions,1,18.76250457763672,-a+b-1,-a+b-1,True,True,False
+39183,"+ random direction, same size",0,0.12165641784667969,-(a&b)+(b|b)-1,-a+b-1,False,False,False
+39412,renamed input,0,-7.787595748901367,-2*x,-2*a,False,False,True
+39412,+ u at a positions,1,14.390119552612305,-2*a,-2*a,True,True,False
+39412,"+ random direction, same size",0,-7.422708511352539,-2*x,-2*a,False,False,True
+39758,renamed input,0,-0.014962196350097656,x&b,a&b,False,False,True
+39758,+ u at a positions,1,16.879711151123047,a&baaaaaaaaa,a&b,False,False,False
+39758,"+ random direction, same size",1,0.34569835662841797,a,a&b,False,False,False
+40048,renamed input,0,-15.695919036865234,-2*(x^b),-2*(a^b),False,False,True
+40048,+ u at a positions,1,13.606410026550293,-2*(a^b),-2*(a^b),True,True,False
+40048,"+ random direction, same size",0,-16.074316024780273,-2*(x^b),-2*(a^b),False,False,True
+40082,renamed input,0,-12.006513595581055,-3*(~x)+1,-3*(~a)+1,False,False,True
+40082,+ u at a positions,1,10.546492576599121,-3*(~a)+1,-3*(~a)+1,True,True,False
+40082,"+ random direction, same size",0,-11.151178359985352,-3*(~x)+1,-3*(~a)+1,False,False,True
+40380,renamed input,0,-5.983720302581787,-x+1,-(~a|b)+1,False,False,True
+40380,+ u at a positions,1,11.546262741088867,-a+1,-(~a|b)+1,False,False,False
+40380,"+ random direction, same size",0,-6.012131690979004,-x+1,-(~a|b)+1,False,False,True
+40589,renamed input,0,-5.8971428871154785,-4*(~b),-4*(~a|b),False,False,False
+40589,+ u at a positions,1,13.860615730285645,-4*(~a|b),-4*(~a|b),True,True,False
+40589,"+ random direction, same size",0,-5.246150970458984,-4*(~b),-4*(~a|b),False,False,False
+40768,renamed input,0,-9.80663776397705,-(~(x^b))-(~b),(a|~b)-(~a),False,False,True
+40768,+ u at a positions,0,5.290349960327148,-(~(a^b)),(a|~b)-(~a),False,False,False
+40768,"+ random direction, same size",0,-9.85566234588623,-(~(x^b))-(~b),(a|~b)-(~a),False,False,True
+41153,renamed input,0,-3.5780181884765625,-2*(~b|b)+1,-(~a|b)+1,False,False,False
+41153,+ u at a positions,1,15.444652557373047,-2*(~a|b)+1,-(~a|b)+1,False,False,False
+41153,"+ random direction, same size",0,-1.9906578063964844,-2*(~b|b)+1,-(~a|b)+1,False,False,False
+41244,renamed input,0,-1.7694053649902344,-(x^b),-2*(~a&b),False,False,True
+41244,+ u at a positions,1,20.452571868896484,-(a^b),-2*(~a&b),False,False,False
+41244,"+ random direction, same size",0,-1.0174875259399414,-(x^a),-2*(~a&b),False,False,True
+41395,renamed input,0,-8.89373779296875,2*(~(x^b)),2*(~(a^b)),False,False,True
+41395,+ u at a positions,1,13.489290237426758,2*(~(a)),2*(~(a^b)),False,False,False
+41395,"+ random direction, same size",0,-6.004205703735352,2*(~(b)),2*(~(a^b)),False,False,False
+41886,renamed input,0,-3.038020133972168,-2*(~(x&b)),-2*(~(a&b)),False,False,True
+41886,+ u at a positions,1,17.47779083251953,-2*(~(a&b)),-2*(~(a&b)),True,True,False
+41886,"+ random direction, same size",0,-2.077651023864746,-2*(~(b)),-2*(~(a&b)),False,False,False
+41899,renamed input,0,-4.678275108337402,-4*(x&b)-(b),-4*(a&b)-(a|b),False,False,True
+41899,+ u at a positions,1,18.949220657348633,-4*(a&b)-(a|b),-4*(a&b)-(a|b),True,True,False
+41899,"+ random direction, same size",0,-4.406255722045898,-4*(x&b)-(b),-4*(a&b)-(a|b),False,False,True
+42519,renamed input,0,1.1750106811523438,-(b),-(a|b),False,False,False
+42519,+ u at a positions,1,19.412782669067383,-(a|b),-(a|b),True,True,False
+42519,"+ random direction, same size",0,2.953725814819336,-(b),-(a|b),False,False,False
+43028,renamed input,0,-3.5778656005859375,~(b),~(a|b),False,False,False
+43028,+ u at a positions,1,20.864347457885742,~(a|b),~(a|b),True,True,False
+43028,"+ random direction, same size",0,-1.7850513458251953,~(b),~(a|b),False,False,False
+43104,renamed input,0,-10.82403564453125,-2*(x^b),-3*(a^b),False,False,True
+43104,+ u at a positions,1,20.028324127197266,-2*(a^b),-3*(a^b),False,False,False
+43104,"+ random direction, same size",0,-9.888799667358398,-2*(x^b),-3*(a^b),False,False,True
+43378,renamed input,0,-2.409208297729492,~(b))),~(a|b),False,False,False
+43378,+ u at a positions,1,19.301876068115234,~(a|b),~(a|b),True,True,False
+43378,"+ random direction, same size",0,-2.0639591217041016,~(b))),~(a|b),False,False,False
+43578,renamed input,0,3.9185538291931152,b,a|b,False,False,False
+43578,+ u at a positions,1,17.275562286376953,a|b,a|b,True,True,False
+43578,"+ random direction, same size",1,6.719171524047852,a,a|b,False,False,False
+43604,renamed input,0,-5.990908622741699,-2*(x|~b),-2*(~a),False,False,True
+43604,+ u at a positions,1,18.494064331054688,-2*(a|~a),-2*(~a),False,False,False
+43604,"+ random direction, same size",0,-4.656917572021484,-2*(x|~b),-2*(~a),False,False,True
+44479,renamed input,0,-1.8351373672485352,-(b),-(a|b),False,False,False
+44479,+ u at a positions,1,17.751604080200195,a-a,-(a|b),False,False,False
+44479,"+ random direction, same size",0,-1.8860712051391602,-(b),-(a|b),False,False,False
+45701,renamed input,0,-6.294666290283203,-(x|~b)+1,-(~a|b)+1,False,False,True
+45701,+ u at a positions,1,14.463582992553711,-(a|~b)+1,-(~a|b)+1,False,False,False
+45701,"+ random direction, same size",0,-4.367008209228516,-(x|~b)+1,-(~a|b)+1,False,False,True
+46018,renamed input,0,-3.572709083557129,~(b))),~(a^b),False,False,False
+46018,+ u at a positions,1,18.878734588623047,~(a^b),~(a^b),True,True,False
+46018,"+ random direction, same size",0,-3.1297550201416016,~(b))),~(a^b),False,False,False
+46227,renamed input,0,-2.433068037033081,b,a&~b,False,False,False
+46227,+ u at a positions,1,15.579774856567383,a&~b,a&~b,True,True,False
+46227,"+ random direction, same size",0,-1.7181508541107178,b&~b,a&~b,False,False,False
+46954,renamed input,0,-5.306044578552246,-(~x|b)+1,-(~a|b)+1,False,False,True
+46954,+ u at a positions,1,17.404476165771484,-a+1,-(~a|b)+1,False,False,False
+46954,"+ random direction, same size",0,-5.046500205993652,-(~x|a)+1,-(~a|b)+1,False,False,True
+47291,renamed input,0,-2.7813615798950195,-2*(~x|b),-2*(~a|b),False,False,True
+47291,+ u at a positions,1,18.018770217895508,-2*(~a|b),-2*(~a|b),True,True,False
+47291,"+ random direction, same size",0,-1.7892160415649414,-2*(~x|b),-2*(~a|b),False,False,True
+47411,renamed input,0,-10.231107711791992,-(~(x&b))-(~b)+1,-(a|~b)-(~a)+1,False,False,True
+47411,+ u at a positions,0,4.71890926361084,-(~(a^b))+1,-(a|~b)-(~a)+1,False,False,False
+47411,"+ random direction, same size",0,-10.362052917480469,-(~(x&b))-(~b)+1,-(a|~b)-(~a)+1,False,False,True
+47468,renamed input,0,-5.579200744628906,2*(x|~b)-4*(~x),2*(a|~b)-4*(~a),False,False,True
+47468,+ u at a positions,1,15.475776672363281,2*(a|~b)-4*(~a),2*(a|~b)-4*(~a),True,True,False
+47468,"+ random direction, same size",0,-4.103246688842773,2*(x|~b)-4*(~x),2*(a|~b)-4*(~a),False,False,True
+47959,renamed input,0,-2.226872444152832,-x-1,-a-1,False,False,True
+47959,+ u at a positions,1,17.42047119140625,-a-1,-a-1,True,True,False
+47959,"+ random direction, same size",0,-1.9320716857910156,-x-1,-a-1,False,False,True
+48356,renamed input,0,-9.54737377166748,-(~(x&b))-1,-(~(a&b))-1,False,False,True
+48356,+ u at a positions,1,15.069828033447266,-(~(a&b))-1,-(~(a&b))-1,True,True,False
+48356,"+ random direction, same size",0,-8.93838882446289,-(~(x&b))-1,-(~(a&b))-1,False,False,True
+48503,renamed input,0,0.8898038864135742,-3*(b),-3*(a^b),False,False,False
+48503,+ u at a positions,1,20.822221755981445,-3*(a^b),-3*(a^b),True,True,False
+48503,"+ random direction, same size",0,1.1331701278686523,-3*(b),-3*(a^b),False,False,False
+48748,renamed input,0,-7.502658843994141,3*x,3*a,False,False,True
+48748,+ u at a positions,1,18.96576690673828,3*a,3*a,True,True,False
+48748,"+ random direction, same size",0,-4.103379249572754,3*x,3*a,False,False,True
+48886,renamed input,0,-0.0668344497680664,-4*(~b),-4*(~a),False,False,False
+48886,+ u at a positions,1,17.53194236755371,-4*(~a),-4*(~a),True,True,False
+48886,"+ random direction, same size",1,0.17287826538085938,-4*(~a),-4*(~a),True,True,False
+48961,renamed input,1,3.432170867919922,a,a|b,False,False,False
+48961,+ u at a positions,1,16.564485549926758,a|b,a|b,True,True,False
+48961,"+ random direction, same size",1,4.1335577964782715,a,a|b,False,False,False
+48991,renamed input,0,-3.4479894638061523,-3*(b)-1,-3*(a^b)-1,False,False,False
+48991,+ u at a positions,1,21.75002098083496,-3*(a^b)-1,-3*(a^b)-1,True,True,False
+48991,"+ random direction, same size",0,-6.154158592224121,-3*(b)-1,-3*(a^b)-1,False,False,False
+50993,renamed input,0,-4.256659984588623,-2*b-1,-a,False,False,False
+50993,+ u at a positions,1,13.440927505493164,-a-1,-a,False,False,False
+50993,"+ random direction, same size",0,-2.872007369995117,-2*b-1,-a,False,False,False
+51023,renamed input,0,1.361246109008789,-2*(b),-(a^b),False,False,False
+51023,+ u at a positions,1,21.319156646728516,-(a^b),-(a^b),True,True,False
+51023,"+ random direction, same size",0,3.976263999938965,-(b^(a),-(a^b),False,False,False
+52070,renamed input,0,-2.433068037033081,b,a&~b,False,False,False
+52070,+ u at a positions,1,15.579774856567383,a&~b,a&~b,True,True,False
+52070,"+ random direction, same size",0,-1.2578234672546387,b,a&~b,False,False,False
+52158,renamed input,1,2.3600659370422363,a,a|b,False,False,False
+52158,+ u at a positions,1,16.03937530517578,a|b,a|b,True,True,False
+52158,"+ random direction, same size",1,2.5283141136169434,a,a|b,False,False,False
+53522,renamed input,0,-2.239347457885742,2*b,a|b,False,False,False
+53522,+ u at a positions,1,13.965287208557129,a|b,a|b,True,True,False
+53522,"+ random direction, same size",0,-2.0073227882385254,2*b,a|b,False,False,False
+53998,renamed input,0,-3.574387550354004,-(b^b)+(~(b)),-(a^b)+2*(~(a|b)),False,False,False
+53998,+ u at a positions,1,20.581315994262695,-(a^b)+2*(~(a|b|b|b|b|b|b|b|b|b|b|b|b|b|b|b|b|b|b|,-(a^b)+2*(~(a|b)),False,False,False
+53998,"+ random direction, same size",0,-3.4376392364501953,-(b^(x^b))+(~b),-(a^b)+2*(~(a|b)),False,False,True

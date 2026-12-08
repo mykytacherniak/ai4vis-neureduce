@@ -1,0 +1,43 @@
+[cohort] 223 unseen sources: {'failure': 192, 'success': 31} (pool 7268; outcome from archived greedy decoding)
+  0/223  74s
+  100/223  88s
+  200/223  103s
+[slots] 4060 slot-condition records; cases with >=2 variable slots: 156
+
+[slot 0] log-odds renamed:original letter. prior = name-blind memory; evidence = shift from prior
+  failure  n=192  prior -14.32 [-14.72, -13.89]  avg-memory prior -9.96 [-10.40, -9.49]  renamed -3.89 [-4.56, -3.18]  original -14.98 [-15.35, -14.60]
+           evidence toward a +10.42 [+9.81, +11.04]   evidence toward x +0.66 [+0.41, +0.91]   asymmetry (x minus a) -9.76 [-10.45, -9.07]
+  success  n=31  prior -12.05 [-13.13, -10.79]  avg-memory prior -6.28 [-7.32, -5.24]  renamed +7.58 [+5.70, +9.40]  original -14.02 [-14.54, -13.46]
+           evidence toward a +19.63 [+17.74, +21.70]   evidence toward x +1.97 [+1.08, +3.01]   asymmetry (x minus a) -17.66 [-20.16, -15.10]
+  all      n=223  prior -14.00 [-14.39, -13.60]  avg-memory prior -9.45 [-9.88, -8.99]  renamed -2.30 [-3.09, -1.47]  original -14.85 [-15.17, -14.51]
+           evidence toward a +11.70 [+10.98, +12.43]   evidence toward x +0.85 [+0.59, +1.11]   asymmetry (x minus a) -10.86 [-11.67, -10.05]
+  prior favors the original letter (blind LO<0) in 100.0% of cases; renamed memory wins (LO>0) in 30.0%
+  AUC success>failure: prior 0.723, encoder evidence toward a 0.895, evidence toward x 0.328 (failure>success), final LO 0.956
+  variance of renamed LO: prior 9.46, evidence 31.58, 2*cov -2.49; corr(prior, evidence) -0.07
+  swapped y,x input: prior LO(swapped:original) -11.68 [-12.26, -11.08]; with swapped memory -10.87 [-11.53, -10.19]; encoder evidence toward swapped name +0.82 [+0.33, +1.37]
+  name-blind next-letter distribution at slot 0 (mean prob): {'x': 0.8118, 'y': 0.1326, 'z': 0.0, 'a': 0.0001, 'b': 0.0, 'c': 0.0}
+
+[slots >= 1] mean over cases of within-case mean LO (renamed:original) [95% case bootstrap]
+  memory ab    history ab:  LO +10.43 [+9.60, +11.21]   mean P(renamed letter) 0.770   n=156
+  memory ab    history xy:  LO +12.21 [+11.60, +12.78]   mean P(renamed letter) 0.934   n=156
+  memory avg   history ab:  LO -9.24 [-9.52, -8.96]   mean P(renamed letter) 0.001   n=156
+  memory avg   history xy:  LO -9.18 [-9.44, -8.92]   mean P(renamed letter) 0.001   n=156
+  memory blind history ab:  LO -15.55 [-15.77, -15.32]   mean P(renamed letter) 0.000   n=156
+  memory blind history xy:  LO -15.70 [-15.88, -15.50]   mean P(renamed letter) 0.000   n=156
+  memory xy    history ab:  LO -15.27 [-15.48, -15.05]   mean P(renamed letter) 0.000   n=156
+  memory xy    history xy:  LO -15.41 [-15.59, -15.22]   mean P(renamed letter) 0.000   n=156
+  history effect with renamed memory (ab hist - xy hist): -1.78 [-2.51, -1.07]
+  memory effect with renamed history (ab mem - xy mem):   +25.71 [+24.83, +26.53]
+  history effect with blind memory:                         +0.15 [+0.07, +0.26]
+  conflict (xy memory, ab history) follows history in 0.0% of cases; (ab memory, xy history) follows memory in 100.0%
+
+[logit lens, slot 0] mean LO by decoder layer
+                lo_L1  lo_L2     lo
+outcome memory                     
+failure ab      -3.22  -3.72  -3.89
+        blind   -3.21  -3.79 -14.32
+        xy      -3.19  -4.04 -14.98
+success ab      -2.63  -5.88   7.58
+        blind   -2.66  -6.35 -12.05
+        xy      -2.66  -7.36 -14.02
+[done] 111s

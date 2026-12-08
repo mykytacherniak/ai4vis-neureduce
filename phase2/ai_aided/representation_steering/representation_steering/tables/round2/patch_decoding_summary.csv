@@ -1,0 +1,21 @@
+cohort,condition,n,first_a,correct,donor_frame,absent
+exploration,Unpatched,64,0,0,0,64
+exploration,Full donor,64,64,13,64,0
+exploration,Donor at a · final (after layer 3),64,61,42,11,1
+exploration,Donor at a · after layer 2,64,23,16,2,8
+exploration,Donor at a · after layer 1,64,4,2,0,15
+exploration,Donor at b · after layer 1,64,51,8,43,51
+exploration,Donor at b · after layer 2,64,3,0,0,61
+exploration,Donor at b · final (after layer 3),64,0,0,0,64
+exploration,Shared direction at a (same norms),64,60,43,10,0
+exploration,"Unpatched, force 'a' at first error",64,64,25,13,1
+replication,Unpatched,200,0,0,0,200
+replication,Full donor,200,200,38,200,0
+replication,Donor at a · final (after layer 3),200,196,160,38,0
+replication,Donor at a · after layer 2,200,57,43,4,7
+replication,Donor at a · after layer 1,200,7,5,0,35
+replication,Donor at b · after layer 1,200,179,32,163,156
+replication,Donor at b · after layer 2,200,8,6,6,192
+replication,Donor at b · final (after layer 3),200,2,1,1,198
+replication,Shared direction at a (same norms),200,192,154,35,0
+replication,"Unpatched, force 'a' at first error",200,200,72,38,10

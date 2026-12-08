@@ -1,0 +1,107 @@
+[tournament] reusing saved Part 1 tables (pass --recompute to regenerate)
+[tournament] over all 30 ordered pairs: what is written in a renamed letter's slot (teacher-forced): expected letter | the other input letter | absent default x/y
+      is_expected  is_partner  is_default
+role                                     
+x           0.138       0.111       0.685
+y           0.369       0.448       0.066
+[tournament] share of the OTHER letter's slots in which the row letter is written (both role arrangements pooled)
+slot_owner     a     b     c     d     e     t
+writer                                        
+a            NaN   3.0  11.0  30.0  36.0   5.0
+b           59.0   NaN  58.0  26.0  45.0  37.0
+c           53.0  13.0   NaN  11.0  38.0  28.0
+d           29.0  34.0  54.0   NaN  41.0   9.0
+e           14.0   4.0  16.0   8.0   NaN   3.0
+t           43.0  17.0  21.0  34.0  40.0   NaN
+[tournament] share of its OWN slots in which a letter is written, averaged over partners: a 10%, b 45%, c 29%, d 31%, e 4%, t 29%
+[tournament] in the 15 letter pairs, the dominant letter accounts for a median 82% of all take-overs (min 51%); pairs with a clear winner (>=75%): 9/15
+[free-running] 156 sources whose answer needs both variables x 30 pairs = 4680 outputs: correct 0.6%; contain both renamed letters 2.1%; exactly one renamed letter 95.5%; neither 2.4%; contain an absent x or y 77.1%
+[free-running] swapping which letter plays which role leaves the output string IDENTICAL in 57.3% of 4680 comparisons (a correct model would change it whenever the answer is not symmetric)
+[tournament] done 0s
+[direction] cosine between role directions estimated separately for each letter (64 exploration sources)
+      a     b     c     d     e     t
+a  1.00  0.79  0.80  0.82  0.86  0.86
+b  0.79  1.00  0.78  0.86  0.78  0.88
+c  0.80  0.78  1.00  0.88  0.80  0.85
+d  0.82  0.86  0.88  1.00  0.81  0.90
+e  0.86  0.78  0.80  0.81  1.00  0.93
+t  0.86  0.88  0.85  0.90  0.93  1.00
+[direction] off-diagonal cosine: mean 0.838, min 0.777
+[direction] letter-averaged direction vs the a-only direction of round 2: cosine 0.918; median per-position step over all letters 5.56 (a-only alpha 5.56)
+  steering 0/223  3s
+  steering 50/223  17s
+  steering 100/223  27s
+  steering 150/223  37s
+  steering 200/223  47s
+[steering] top token per slot role (five most frequent), by input names, steered site and direction
+  --- input x,b, +u @ b
+    none      x-slots(expect x): x 98%, ~ 2%   |   y-slots(expect b): b 100%
+    u_shared  x-slots(expect x): b 97%, ~ 2%, ( 1%   |   y-slots(expect b): y 99%, b 1%
+    u_a       x-slots(expect x): b 73%, x 12%, a 3%, t 3%   |   y-slots(expect b): y 100%
+    random    x-slots(expect x): x 98%, ~ 2%, b 0%   |   y-slots(expect b): b 100%
+  --- input x,b, +u @ x
+    none      x-slots(expect x): x 98%, ~ 2%   |   y-slots(expect b): b 100%
+    u_shared  x-slots(expect x): y 32%, x 17%, a 16%, b 12%   |   y-slots(expect b): b 100%
+    u_a       x-slots(expect x): a 36%, x 27%, y 17%, ~ 7%   |   y-slots(expect b): b 100%
+    random    x-slots(expect x): x 99%, ~ 1%   |   y-slots(expect b): b 100%
+  --- input a,y, -u @ a
+    none      x-slots(expect a): a 96%, ~ 3%, ( 1%, y 0%   |   y-slots(expect y): y 100%
+    u_shared  x-slots(expect a): x 75%, a 21%, ~ 2%, ( 1%   |   y-slots(expect y): a 85%, ( 6%, x 4%, 1 2%
+    u_a       x-slots(expect a): x 71%, a 21%, b 5%, ~ 3%   |   y-slots(expect y): b 56%, a 29%, ( 6%, x 3%
+    random    x-slots(expect a): a 96%, ~ 3%, ( 1%, y 0%   |   y-slots(expect y): y 100%
+  --- input x,y, -u @ x
+    none      x-slots(expect x): x 100%   |   y-slots(expect y): y 100%
+    u_shared  x-slots(expect x): x 100%   |   y-slots(expect y): x 95%, y 4%, e 1%, ( 1%
+    u_a       x-slots(expect x): x 100%   |   y-slots(expect y): x 68%, b 23%, y 9%, ~ 1%
+    random    x-slots(expect x): x 100%   |   y-slots(expect y): y 100%
+  --- input x,y, +u @ y
+    none      x-slots(expect x): x 100%   |   y-slots(expect y): y 100%
+    u_shared  x-slots(expect x): y 55%, x 21%, ~ 8%, a 7%   |   y-slots(expect y): y 100%
+    u_a       x-slots(expect x): y 41%, x 32%, a 13%, ~ 5%   |   y-slots(expect y): y 100%
+    random    x-slots(expect x): x 100%, ~ 0%   |   y-slots(expect y): y 100%
+  --- input x,d, +u @ d
+    none      x-slots(expect x): x 97%, ~ 2%, d 1%   |   y-slots(expect d): d 100%
+    u_shared  x-slots(expect x): d 93%, x 4%, ~ 2%, - 0%   |   y-slots(expect d): y 99%, d 1%
+    u_a       x-slots(expect x): d 75%, x 23%, ~ 2%   |   y-slots(expect d): y 98%, d 2%
+    random    x-slots(expect x): x 97%, ~ 2%, d 1%   |   y-slots(expect d): d 100%
+  --- input t,y, -u @ t
+    none      x-slots(expect t): t 98%, ~ 1%, y 1%   |   y-slots(expect y): y 100%
+    u_shared  x-slots(expect t): x 81%, t 16%, a 1%, e 0%   |   y-slots(expect y): t 85%, ( 6%, x 6%, 1 2%
+    u_a       x-slots(expect t): x 74%, t 21%, ( 1%, ~ 1%   |   y-slots(expect y): t 74%, ( 8%, x 5%, b 5%
+    random    x-slots(expect t): t 99%, y 1%, ~ 0%   |   y-slots(expect y): y 100%
+  --- input a,b, +u @ a
+    none      x-slots(expect a): x 44%, b 41%, a 9%, ~ 4%   |   y-slots(expect b): b 82%, ( 7%, a 4%, 1 3%
+    u_shared  x-slots(expect a): a 59%, b 36%, ~ 5%, ( 0%   |   y-slots(expect b): b 94%, y 3%, a 2%, ( 1%
+    u_a       x-slots(expect a): a 95%, ~ 4%, ( 0%   |   y-slots(expect b): b 91%, a 4%, y 3%, 1 1%
+    random    x-slots(expect a): b 42%, x 42%, a 9%, ~ 5%   |   y-slots(expect b): b 76%, a 9%, ( 7%, 1 3%
+  --- input a,b, +u @ b
+    none      x-slots(expect a): x 44%, b 41%, a 9%, ~ 4%   |   y-slots(expect b): b 82%, ( 7%, a 4%, 1 3%
+    u_shared  x-slots(expect a): b 94%, ~ 3%, a 2%, ( 0%   |   y-slots(expect b): b 74%, a 21%, y 4%, 1 1%
+    u_a       x-slots(expect a): a 84%, b 9%, ~ 6%, ( 1%   |   y-slots(expect b): b 70%, a 26%, y 4%, 1 1%
+    random    x-slots(expect a): b 51%, x 36%, a 7%, ~ 4%   |   y-slots(expect b): b 85%, ( 5%, a 4%, x 2%
+  --- input b,a, +u @ b
+    none      x-slots(expect b): b 46%, x 44%, ~ 4%, a 2%   |   y-slots(expect a): b 79%, ( 7%, a 5%, 1 4%
+    u_shared  x-slots(expect b): b 96%, ~ 2%, a 0%, ( 0%   |   y-slots(expect a): b 79%, a 16%, y 4%, 2 1%
+    u_a       x-slots(expect b): a 66%, b 26%, ~ 4%, ( 2%   |   y-slots(expect a): b 74%, a 21%, y 4%, ( 1%
+    random    x-slots(expect b): b 52%, x 36%, ~ 5%, a 4%   |   y-slots(expect a): b 79%, ( 8%, 1 4%, x 3%
+  --- input c,d, +u @ c
+    none      x-slots(expect c): d 41%, x 33%, c 20%, ~ 4%   |   y-slots(expect d): d 73%, y 11%, c 9%, ( 4%
+    u_shared  x-slots(expect c): c 67%, d 25%, ~ 4%, ( 2%   |   y-slots(expect d): d 85%, y 13%, c 2%, 2 1%
+    u_a       x-slots(expect c): c 66%, d 27%, ~ 4%, ( 1%   |   y-slots(expect d): d 86%, y 12%, c 2%, 2 1%
+    random    x-slots(expect c): d 38%, c 29%, x 26%, ~ 4%   |   y-slots(expect d): d 65%, c 20%, y 9%, ( 4%
+  --- input t,e, +u @ t
+    none      x-slots(expect t): x 90%, ~ 4%, t 3%, ( 1%   |   y-slots(expect e): t 78%, x 9%, ( 7%, 1 3%
+    u_shared  x-slots(expect t): t 96%, ~ 3%, e 0%   |   y-slots(expect e): t 92%, e 7%, 1 1%
+    u_a       x-slots(expect t): t 97%, ~ 3%   |   y-slots(expect e): t 90%, e 8%, 1 2%
+    random    x-slots(expect t): x 88%, ~ 4%, t 4%, ( 1%   |   y-slots(expect e): t 83%, x 8%, ( 5%, 1 2%
+  --- input e,t, +u @ e
+    none      x-slots(expect e): x 91%, ~ 4%, t 4%, 2 1%   |   y-slots(expect t): t 77%, x 7%, ( 6%, e 6%
+    u_shared  x-slots(expect e): t 73%, e 19%, ~ 5%, ( 1%   |   y-slots(expect t): t 96%, y 2%, e 1%, 1 1%
+    u_a       x-slots(expect e): t 88%, e 6%, ~ 5%, ( 1%   |   y-slots(expect t): t 96%, y 2%, 1 1%, e 1%
+    random    x-slots(expect e): x 90%, ~ 4%, t 4%, ( 1%   |   y-slots(expect t): t 75%, x 8%, e 7%, ( 5%
+  --- input d,c, +u @ d
+    none      x-slots(expect d): d 50%, x 31%, c 13%, ~ 4%   |   y-slots(expect c): d 68%, y 12%, ( 10%, c 7%
+    u_shared  x-slots(expect d): d 93%, ~ 4%, c 1%, - 0%   |   y-slots(expect c): y 45%, d 31%, c 23%, 1 1%
+    u_a       x-slots(expect d): d 93%, ~ 4%, c 2%, y 0%   |   y-slots(expect c): y 46%, d 32%, c 21%, ( 1%
+    random    x-slots(expect d): d 59%, x 26%, c 9%, ~ 5%   |   y-slots(expect c): d 74%, ( 9%, c 7%, y 7%
+[done] 52s

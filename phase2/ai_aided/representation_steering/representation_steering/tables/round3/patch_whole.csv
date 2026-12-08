@@ -1,0 +1,793 @@
+row,cohort,condition,correct,first_a
+346,exploration,none,False,False
+346,exploration,donor states at a,False,True
+346,exploration,u only (same norms),False,True
+2040,exploration,none,False,False
+2040,exploration,donor states at a,True,True
+2040,exploration,u only (same norms),True,True
+31044,exploration,none,False,False
+31044,exploration,donor states at a,True,True
+31044,exploration,u only (same norms),True,True
+28524,exploration,none,False,False
+28524,exploration,donor states at a,True,True
+28524,exploration,u only (same norms),True,True
+21327,exploration,none,False,False
+21327,exploration,donor states at a,True,True
+21327,exploration,u only (same norms),True,True
+50116,exploration,none,False,False
+50116,exploration,donor states at a,False,True
+50116,exploration,u only (same norms),True,True
+45817,exploration,none,False,False
+45817,exploration,donor states at a,True,True
+45817,exploration,u only (same norms),True,True
+46015,exploration,none,False,False
+46015,exploration,donor states at a,False,True
+46015,exploration,u only (same norms),False,True
+20716,exploration,none,False,False
+20716,exploration,donor states at a,True,True
+20716,exploration,u only (same norms),True,True
+6048,exploration,none,False,False
+6048,exploration,donor states at a,True,True
+6048,exploration,u only (same norms),True,True
+45547,exploration,none,False,False
+45547,exploration,donor states at a,True,True
+45547,exploration,u only (same norms),True,True
+768,exploration,none,False,False
+768,exploration,donor states at a,True,True
+768,exploration,u only (same norms),True,True
+44140,exploration,none,False,False
+44140,exploration,donor states at a,True,True
+44140,exploration,u only (same norms),True,True
+9604,exploration,none,False,False
+9604,exploration,donor states at a,True,True
+9604,exploration,u only (same norms),True,True
+833,exploration,none,False,False
+833,exploration,donor states at a,False,False
+833,exploration,u only (same norms),False,False
+2938,exploration,none,False,False
+2938,exploration,donor states at a,True,True
+2938,exploration,u only (same norms),True,True
+49235,exploration,none,False,False
+49235,exploration,donor states at a,True,True
+49235,exploration,u only (same norms),True,True
+39779,exploration,none,False,False
+39779,exploration,donor states at a,False,True
+39779,exploration,u only (same norms),False,True
+48913,exploration,none,False,False
+48913,exploration,donor states at a,False,True
+48913,exploration,u only (same norms),False,True
+35271,exploration,none,False,False
+35271,exploration,donor states at a,True,True
+35271,exploration,u only (same norms),True,True
+3621,exploration,none,False,False
+3621,exploration,donor states at a,True,True
+3621,exploration,u only (same norms),True,True
+1132,exploration,none,False,False
+1132,exploration,donor states at a,True,True
+1132,exploration,u only (same norms),True,True
+17241,exploration,none,False,False
+17241,exploration,donor states at a,False,True
+17241,exploration,u only (same norms),False,True
+39734,exploration,none,False,False
+39734,exploration,donor states at a,False,True
+39734,exploration,u only (same norms),False,True
+50809,exploration,none,False,False
+50809,exploration,donor states at a,False,True
+50809,exploration,u only (same norms),False,True
+38234,exploration,none,False,False
+38234,exploration,donor states at a,True,True
+38234,exploration,u only (same norms),True,True
+46275,exploration,none,False,False
+46275,exploration,donor states at a,True,True
+46275,exploration,u only (same norms),True,True
+13031,exploration,none,False,False
+13031,exploration,donor states at a,True,True
+13031,exploration,u only (same norms),True,True
+47105,exploration,none,False,False
+47105,exploration,donor states at a,True,True
+47105,exploration,u only (same norms),True,True
+47504,exploration,none,False,False
+47504,exploration,donor states at a,True,True
+47504,exploration,u only (same norms),True,True
+53006,exploration,none,False,False
+53006,exploration,donor states at a,False,True
+53006,exploration,u only (same norms),False,True
+8275,exploration,none,False,False
+8275,exploration,donor states at a,False,True
+8275,exploration,u only (same norms),False,True
+17555,exploration,none,False,False
+17555,exploration,donor states at a,True,True
+17555,exploration,u only (same norms),True,True
+18310,exploration,none,False,False
+18310,exploration,donor states at a,True,True
+18310,exploration,u only (same norms),True,True
+29501,exploration,none,False,False
+29501,exploration,donor states at a,True,True
+29501,exploration,u only (same norms),True,True
+49507,exploration,none,False,False
+49507,exploration,donor states at a,False,False
+49507,exploration,u only (same norms),False,False
+46006,exploration,none,False,False
+46006,exploration,donor states at a,True,True
+46006,exploration,u only (same norms),True,True
+18912,exploration,none,False,False
+18912,exploration,donor states at a,False,True
+18912,exploration,u only (same norms),False,True
+29455,exploration,none,False,False
+29455,exploration,donor states at a,False,True
+29455,exploration,u only (same norms),False,True
+49218,exploration,none,False,False
+49218,exploration,donor states at a,True,True
+49218,exploration,u only (same norms),True,True
+22474,exploration,none,False,False
+22474,exploration,donor states at a,True,True
+22474,exploration,u only (same norms),True,True
+50398,exploration,none,False,False
+50398,exploration,donor states at a,True,True
+50398,exploration,u only (same norms),True,True
+14562,exploration,none,False,False
+14562,exploration,donor states at a,True,True
+14562,exploration,u only (same norms),True,True
+1880,exploration,none,False,False
+1880,exploration,donor states at a,False,True
+1880,exploration,u only (same norms),False,True
+431,exploration,none,False,False
+431,exploration,donor states at a,True,True
+431,exploration,u only (same norms),False,True
+25626,exploration,none,False,False
+25626,exploration,donor states at a,True,True
+25626,exploration,u only (same norms),True,True
+31853,exploration,none,False,False
+31853,exploration,donor states at a,True,True
+31853,exploration,u only (same norms),True,True
+48753,exploration,none,False,False
+48753,exploration,donor states at a,False,True
+48753,exploration,u only (same norms),False,True
+7955,exploration,none,False,False
+7955,exploration,donor states at a,True,True
+7955,exploration,u only (same norms),True,True
+9812,exploration,none,False,False
+9812,exploration,donor states at a,False,True
+9812,exploration,u only (same norms),False,True
+50422,exploration,none,False,False
+50422,exploration,donor states at a,True,True
+50422,exploration,u only (same norms),True,True
+50808,exploration,none,False,False
+50808,exploration,donor states at a,False,True
+50808,exploration,u only (same norms),False,True
+52921,exploration,none,False,False
+52921,exploration,donor states at a,True,True
+52921,exploration,u only (same norms),True,True
+10298,exploration,none,False,False
+10298,exploration,donor states at a,True,True
+10298,exploration,u only (same norms),True,True
+17707,exploration,none,False,False
+17707,exploration,donor states at a,True,True
+17707,exploration,u only (same norms),True,True
+31262,exploration,none,False,False
+31262,exploration,donor states at a,False,True
+31262,exploration,u only (same norms),True,True
+35790,exploration,none,False,False
+35790,exploration,donor states at a,True,True
+35790,exploration,u only (same norms),True,True
+31541,exploration,none,False,False
+31541,exploration,donor states at a,True,True
+31541,exploration,u only (same norms),True,True
+39594,exploration,none,False,False
+39594,exploration,donor states at a,True,True
+39594,exploration,u only (same norms),True,True
+51061,exploration,none,False,False
+51061,exploration,donor states at a,True,True
+51061,exploration,u only (same norms),True,True
+50734,exploration,none,False,False
+50734,exploration,donor states at a,False,True
+50734,exploration,u only (same norms),False,True
+23845,exploration,none,False,False
+23845,exploration,donor states at a,False,True
+23845,exploration,u only (same norms),False,True
+49840,exploration,none,False,False
+49840,exploration,donor states at a,False,False
+49840,exploration,u only (same norms),False,False
+12947,exploration,none,False,False
+12947,exploration,donor states at a,True,True
+12947,exploration,u only (same norms),True,True
+4103,replication,none,False,False
+4103,replication,donor states at a,True,True
+4103,replication,u only (same norms),True,True
+5370,replication,none,False,False
+5370,replication,donor states at a,True,True
+5370,replication,u only (same norms),True,True
+789,replication,none,False,False
+789,replication,donor states at a,True,True
+789,replication,u only (same norms),True,True
+7468,replication,none,False,False
+7468,replication,donor states at a,True,True
+7468,replication,u only (same norms),True,True
+26298,replication,none,False,False
+26298,replication,donor states at a,True,True
+26298,replication,u only (same norms),True,True
+44422,replication,none,False,False
+44422,replication,donor states at a,True,True
+44422,replication,u only (same norms),False,False
+49987,replication,none,False,False
+49987,replication,donor states at a,True,True
+49987,replication,u only (same norms),True,True
+29505,replication,none,False,False
+29505,replication,donor states at a,True,True
+29505,replication,u only (same norms),True,True
+23230,replication,none,False,False
+23230,replication,donor states at a,True,True
+23230,replication,u only (same norms),True,True
+28300,replication,none,False,False
+28300,replication,donor states at a,True,True
+28300,replication,u only (same norms),True,True
+47875,replication,none,False,False
+47875,replication,donor states at a,True,True
+47875,replication,u only (same norms),True,True
+38494,replication,none,False,False
+38494,replication,donor states at a,True,True
+38494,replication,u only (same norms),True,True
+34008,replication,none,False,False
+34008,replication,donor states at a,True,True
+34008,replication,u only (same norms),True,True
+18738,replication,none,False,False
+18738,replication,donor states at a,False,True
+18738,replication,u only (same norms),False,True
+50231,replication,none,False,False
+50231,replication,donor states at a,True,True
+50231,replication,u only (same norms),True,True
+14990,replication,none,False,False
+14990,replication,donor states at a,True,True
+14990,replication,u only (same norms),True,True
+20101,replication,none,False,False
+20101,replication,donor states at a,True,True
+20101,replication,u only (same norms),True,True
+44295,replication,none,False,False
+44295,replication,donor states at a,True,True
+44295,replication,u only (same norms),True,True
+40778,replication,none,False,False
+40778,replication,donor states at a,True,True
+40778,replication,u only (same norms),True,True
+3443,replication,none,False,False
+3443,replication,donor states at a,True,True
+3443,replication,u only (same norms),True,True
+10634,replication,none,False,False
+10634,replication,donor states at a,True,True
+10634,replication,u only (same norms),True,True
+13263,replication,none,False,False
+13263,replication,donor states at a,True,True
+13263,replication,u only (same norms),False,True
+41425,replication,none,False,False
+41425,replication,donor states at a,True,True
+41425,replication,u only (same norms),True,True
+12468,replication,none,False,False
+12468,replication,donor states at a,True,True
+12468,replication,u only (same norms),True,True
+47499,replication,none,False,False
+47499,replication,donor states at a,True,True
+47499,replication,u only (same norms),True,True
+5516,replication,none,False,False
+5516,replication,donor states at a,True,True
+5516,replication,u only (same norms),True,True
+42780,replication,none,False,False
+42780,replication,donor states at a,True,True
+42780,replication,u only (same norms),True,True
+53616,replication,none,False,False
+53616,replication,donor states at a,True,True
+53616,replication,u only (same norms),True,True
+39990,replication,none,False,False
+39990,replication,donor states at a,True,True
+39990,replication,u only (same norms),True,True
+8477,replication,none,False,False
+8477,replication,donor states at a,True,True
+8477,replication,u only (same norms),True,True
+6378,replication,none,False,False
+6378,replication,donor states at a,False,True
+6378,replication,u only (same norms),False,True
+48204,replication,none,False,False
+48204,replication,donor states at a,False,False
+48204,replication,u only (same norms),False,False
+32023,replication,none,False,False
+32023,replication,donor states at a,False,True
+32023,replication,u only (same norms),False,True
+10850,replication,none,False,False
+10850,replication,donor states at a,True,True
+10850,replication,u only (same norms),True,True
+428,replication,none,False,False
+428,replication,donor states at a,True,True
+428,replication,u only (same norms),True,True
+12985,replication,none,False,False
+12985,replication,donor states at a,False,True
+12985,replication,u only (same norms),False,True
+13528,replication,none,False,False
+13528,replication,donor states at a,True,True
+13528,replication,u only (same norms),True,True
+9489,replication,none,False,False
+9489,replication,donor states at a,True,True
+9489,replication,u only (same norms),True,True
+46146,replication,none,False,False
+46146,replication,donor states at a,False,True
+46146,replication,u only (same norms),False,True
+23841,replication,none,False,False
+23841,replication,donor states at a,True,True
+23841,replication,u only (same norms),True,True
+50742,replication,none,False,False
+50742,replication,donor states at a,False,True
+50742,replication,u only (same norms),False,True
+22863,replication,none,False,False
+22863,replication,donor states at a,True,True
+22863,replication,u only (same norms),False,True
+15364,replication,none,False,False
+15364,replication,donor states at a,True,True
+15364,replication,u only (same norms),True,True
+52143,replication,none,False,False
+52143,replication,donor states at a,True,True
+52143,replication,u only (same norms),True,True
+14510,replication,none,False,False
+14510,replication,donor states at a,False,True
+14510,replication,u only (same norms),False,True
+38059,replication,none,False,False
+38059,replication,donor states at a,True,True
+38059,replication,u only (same norms),True,True
+11635,replication,none,False,False
+11635,replication,donor states at a,False,True
+11635,replication,u only (same norms),False,True
+41916,replication,none,False,False
+41916,replication,donor states at a,True,True
+41916,replication,u only (same norms),True,True
+3959,replication,none,False,False
+3959,replication,donor states at a,True,True
+3959,replication,u only (same norms),True,True
+9774,replication,none,False,False
+9774,replication,donor states at a,False,True
+9774,replication,u only (same norms),False,True
+1402,replication,none,False,False
+1402,replication,donor states at a,True,True
+1402,replication,u only (same norms),True,True
+44639,replication,none,False,False
+44639,replication,donor states at a,True,True
+44639,replication,u only (same norms),True,True
+9606,replication,none,False,False
+9606,replication,donor states at a,True,True
+9606,replication,u only (same norms),True,True
+29829,replication,none,False,False
+29829,replication,donor states at a,True,True
+29829,replication,u only (same norms),True,True
+4067,replication,none,False,False
+4067,replication,donor states at a,False,True
+4067,replication,u only (same norms),False,True
+41816,replication,none,False,False
+41816,replication,donor states at a,True,True
+41816,replication,u only (same norms),True,True
+21259,replication,none,False,False
+21259,replication,donor states at a,True,True
+21259,replication,u only (same norms),True,True
+53812,replication,none,False,False
+53812,replication,donor states at a,True,True
+53812,replication,u only (same norms),False,False
+33443,replication,none,False,False
+33443,replication,donor states at a,True,True
+33443,replication,u only (same norms),True,True
+29724,replication,none,False,False
+29724,replication,donor states at a,True,True
+29724,replication,u only (same norms),True,True
+52402,replication,none,False,False
+52402,replication,donor states at a,True,True
+52402,replication,u only (same norms),True,True
+25,replication,none,False,False
+25,replication,donor states at a,False,True
+25,replication,u only (same norms),True,True
+21488,replication,none,False,False
+21488,replication,donor states at a,True,True
+21488,replication,u only (same norms),True,True
+16114,replication,none,False,False
+16114,replication,donor states at a,True,True
+16114,replication,u only (same norms),True,True
+39424,replication,none,False,False
+39424,replication,donor states at a,True,True
+39424,replication,u only (same norms),True,True
+15549,replication,none,False,False
+15549,replication,donor states at a,True,True
+15549,replication,u only (same norms),True,True
+33521,replication,none,False,False
+33521,replication,donor states at a,False,True
+33521,replication,u only (same norms),False,True
+4568,replication,none,False,False
+4568,replication,donor states at a,True,True
+4568,replication,u only (same norms),True,True
+31699,replication,none,False,False
+31699,replication,donor states at a,True,True
+31699,replication,u only (same norms),True,True
+20134,replication,none,False,False
+20134,replication,donor states at a,True,True
+20134,replication,u only (same norms),True,True
+27492,replication,none,False,False
+27492,replication,donor states at a,True,True
+27492,replication,u only (same norms),True,True
+31446,replication,none,False,False
+31446,replication,donor states at a,True,True
+31446,replication,u only (same norms),True,True
+12707,replication,none,False,False
+12707,replication,donor states at a,True,True
+12707,replication,u only (same norms),True,True
+27410,replication,none,False,False
+27410,replication,donor states at a,True,True
+27410,replication,u only (same norms),True,True
+44565,replication,none,False,False
+44565,replication,donor states at a,False,True
+44565,replication,u only (same norms),False,True
+10815,replication,none,False,False
+10815,replication,donor states at a,True,True
+10815,replication,u only (same norms),True,True
+22738,replication,none,False,False
+22738,replication,donor states at a,False,True
+22738,replication,u only (same norms),False,True
+38787,replication,none,False,False
+38787,replication,donor states at a,False,True
+38787,replication,u only (same norms),False,True
+49896,replication,none,False,False
+49896,replication,donor states at a,True,True
+49896,replication,u only (same norms),True,True
+1717,replication,none,False,False
+1717,replication,donor states at a,True,True
+1717,replication,u only (same norms),True,True
+5682,replication,none,False,False
+5682,replication,donor states at a,False,True
+5682,replication,u only (same norms),True,True
+24396,replication,none,False,False
+24396,replication,donor states at a,True,True
+24396,replication,u only (same norms),True,True
+39005,replication,none,False,False
+39005,replication,donor states at a,True,True
+39005,replication,u only (same norms),True,True
+6968,replication,none,False,False
+6968,replication,donor states at a,True,True
+6968,replication,u only (same norms),True,True
+35171,replication,none,False,False
+35171,replication,donor states at a,True,True
+35171,replication,u only (same norms),True,True
+1394,replication,none,False,False
+1394,replication,donor states at a,True,True
+1394,replication,u only (same norms),False,False
+2137,replication,none,False,False
+2137,replication,donor states at a,True,True
+2137,replication,u only (same norms),True,True
+7394,replication,none,False,False
+7394,replication,donor states at a,False,True
+7394,replication,u only (same norms),False,True
+27661,replication,none,False,False
+27661,replication,donor states at a,True,True
+27661,replication,u only (same norms),True,True
+15528,replication,none,False,False
+15528,replication,donor states at a,True,True
+15528,replication,u only (same norms),True,True
+12854,replication,none,False,False
+12854,replication,donor states at a,True,True
+12854,replication,u only (same norms),True,True
+51308,replication,none,False,False
+51308,replication,donor states at a,False,False
+51308,replication,u only (same norms),False,False
+2800,replication,none,False,False
+2800,replication,donor states at a,True,True
+2800,replication,u only (same norms),True,True
+7949,replication,none,False,False
+7949,replication,donor states at a,True,True
+7949,replication,u only (same norms),False,False
+3895,replication,none,False,False
+3895,replication,donor states at a,True,True
+3895,replication,u only (same norms),True,True
+34116,replication,none,False,False
+34116,replication,donor states at a,True,True
+34116,replication,u only (same norms),True,True
+45843,replication,none,False,False
+45843,replication,donor states at a,True,True
+45843,replication,u only (same norms),True,True
+51482,replication,none,False,False
+51482,replication,donor states at a,True,True
+51482,replication,u only (same norms),True,True
+3977,replication,none,False,False
+3977,replication,donor states at a,False,True
+3977,replication,u only (same norms),True,True
+8191,replication,none,False,False
+8191,replication,donor states at a,False,True
+8191,replication,u only (same norms),False,True
+32783,replication,none,False,False
+32783,replication,donor states at a,True,True
+32783,replication,u only (same norms),True,True
+9379,replication,none,False,False
+9379,replication,donor states at a,False,True
+9379,replication,u only (same norms),False,True
+6081,replication,none,False,False
+6081,replication,donor states at a,True,True
+6081,replication,u only (same norms),True,True
+16220,replication,none,False,False
+16220,replication,donor states at a,True,True
+16220,replication,u only (same norms),True,True
+35540,replication,none,False,False
+35540,replication,donor states at a,True,True
+35540,replication,u only (same norms),True,True
+36096,replication,none,False,False
+36096,replication,donor states at a,True,True
+36096,replication,u only (same norms),True,True
+10927,replication,none,False,False
+10927,replication,donor states at a,True,True
+10927,replication,u only (same norms),True,True
+26083,replication,none,False,False
+26083,replication,donor states at a,True,True
+26083,replication,u only (same norms),True,True
+44280,replication,none,False,False
+44280,replication,donor states at a,True,True
+44280,replication,u only (same norms),True,True
+29656,replication,none,False,False
+29656,replication,donor states at a,True,True
+29656,replication,u only (same norms),True,True
+28858,replication,none,False,False
+28858,replication,donor states at a,True,True
+28858,replication,u only (same norms),True,True
+46805,replication,none,False,False
+46805,replication,donor states at a,True,True
+46805,replication,u only (same norms),True,True
+2682,replication,none,False,False
+2682,replication,donor states at a,False,True
+2682,replication,u only (same norms),False,True
+19890,replication,none,False,False
+19890,replication,donor states at a,True,True
+19890,replication,u only (same norms),True,True
+27955,replication,none,False,False
+27955,replication,donor states at a,True,True
+27955,replication,u only (same norms),True,True
+30700,replication,none,False,False
+30700,replication,donor states at a,True,True
+30700,replication,u only (same norms),True,True
+40728,replication,none,False,False
+40728,replication,donor states at a,True,True
+40728,replication,u only (same norms),True,True
+32333,replication,none,False,False
+32333,replication,donor states at a,True,True
+32333,replication,u only (same norms),True,True
+7262,replication,none,False,False
+7262,replication,donor states at a,True,True
+7262,replication,u only (same norms),True,True
+39160,replication,none,False,False
+39160,replication,donor states at a,False,True
+39160,replication,u only (same norms),False,True
+6731,replication,none,False,False
+6731,replication,donor states at a,True,True
+6731,replication,u only (same norms),True,True
+25163,replication,none,False,False
+25163,replication,donor states at a,False,True
+25163,replication,u only (same norms),False,True
+41120,replication,none,False,False
+41120,replication,donor states at a,True,True
+41120,replication,u only (same norms),True,True
+2138,replication,none,False,False
+2138,replication,donor states at a,True,True
+2138,replication,u only (same norms),True,True
+36124,replication,none,False,False
+36124,replication,donor states at a,True,True
+36124,replication,u only (same norms),True,True
+47489,replication,none,False,False
+47489,replication,donor states at a,True,True
+47489,replication,u only (same norms),True,True
+29906,replication,none,False,False
+29906,replication,donor states at a,True,True
+29906,replication,u only (same norms),True,True
+27777,replication,none,False,False
+27777,replication,donor states at a,True,True
+27777,replication,u only (same norms),True,True
+17518,replication,none,False,False
+17518,replication,donor states at a,True,True
+17518,replication,u only (same norms),True,True
+20875,replication,none,False,False
+20875,replication,donor states at a,False,True
+20875,replication,u only (same norms),False,True
+27819,replication,none,False,False
+27819,replication,donor states at a,True,True
+27819,replication,u only (same norms),True,True
+34330,replication,none,False,False
+34330,replication,donor states at a,True,True
+34330,replication,u only (same norms),True,True
+45627,replication,none,False,False
+45627,replication,donor states at a,True,True
+45627,replication,u only (same norms),True,True
+27670,replication,none,False,False
+27670,replication,donor states at a,True,True
+27670,replication,u only (same norms),True,True
+20374,replication,none,False,False
+20374,replication,donor states at a,True,True
+20374,replication,u only (same norms),True,True
+4797,replication,none,False,False
+4797,replication,donor states at a,True,True
+4797,replication,u only (same norms),True,True
+6060,replication,none,False,False
+6060,replication,donor states at a,True,True
+6060,replication,u only (same norms),True,True
+11029,replication,none,False,False
+11029,replication,donor states at a,True,True
+11029,replication,u only (same norms),True,True
+22152,replication,none,False,False
+22152,replication,donor states at a,False,True
+22152,replication,u only (same norms),False,True
+28282,replication,none,False,False
+28282,replication,donor states at a,False,True
+28282,replication,u only (same norms),False,True
+33177,replication,none,False,False
+33177,replication,donor states at a,True,True
+33177,replication,u only (same norms),True,True
+45329,replication,none,False,False
+45329,replication,donor states at a,True,True
+45329,replication,u only (same norms),True,True
+33449,replication,none,False,False
+33449,replication,donor states at a,True,True
+33449,replication,u only (same norms),True,True
+40540,replication,none,False,False
+40540,replication,donor states at a,True,True
+40540,replication,u only (same norms),True,True
+35637,replication,none,False,False
+35637,replication,donor states at a,False,True
+35637,replication,u only (same norms),False,True
+46207,replication,none,False,False
+46207,replication,donor states at a,True,True
+46207,replication,u only (same norms),True,True
+13195,replication,none,False,False
+13195,replication,donor states at a,True,True
+13195,replication,u only (same norms),True,True
+19350,replication,none,False,False
+19350,replication,donor states at a,True,True
+19350,replication,u only (same norms),True,True
+31862,replication,none,False,False
+31862,replication,donor states at a,True,True
+31862,replication,u only (same norms),False,True
+28649,replication,none,False,False
+28649,replication,donor states at a,True,True
+28649,replication,u only (same norms),True,True
+14390,replication,none,False,False
+14390,replication,donor states at a,True,True
+14390,replication,u only (same norms),True,True
+29127,replication,none,False,False
+29127,replication,donor states at a,False,True
+29127,replication,u only (same norms),False,True
+24624,replication,none,False,False
+24624,replication,donor states at a,True,True
+24624,replication,u only (same norms),False,True
+51379,replication,none,False,False
+51379,replication,donor states at a,True,True
+51379,replication,u only (same norms),True,True
+31060,replication,none,False,False
+31060,replication,donor states at a,True,True
+31060,replication,u only (same norms),True,True
+5860,replication,none,False,False
+5860,replication,donor states at a,True,True
+5860,replication,u only (same norms),True,True
+47662,replication,none,False,False
+47662,replication,donor states at a,True,True
+47662,replication,u only (same norms),True,True
+2330,replication,none,False,False
+2330,replication,donor states at a,True,True
+2330,replication,u only (same norms),True,True
+46136,replication,none,False,False
+46136,replication,donor states at a,True,True
+46136,replication,u only (same norms),False,True
+11900,replication,none,False,False
+11900,replication,donor states at a,True,True
+11900,replication,u only (same norms),True,True
+33512,replication,none,False,False
+33512,replication,donor states at a,True,True
+33512,replication,u only (same norms),True,True
+42699,replication,none,False,False
+42699,replication,donor states at a,True,True
+42699,replication,u only (same norms),True,True
+1122,replication,none,False,False
+1122,replication,donor states at a,True,True
+1122,replication,u only (same norms),True,True
+52839,replication,none,False,False
+52839,replication,donor states at a,True,True
+52839,replication,u only (same norms),True,True
+15596,replication,none,False,False
+15596,replication,donor states at a,True,True
+15596,replication,u only (same norms),True,True
+29425,replication,none,False,False
+29425,replication,donor states at a,True,True
+29425,replication,u only (same norms),True,True
+29160,replication,none,False,False
+29160,replication,donor states at a,True,True
+29160,replication,u only (same norms),True,True
+18867,replication,none,False,False
+18867,replication,donor states at a,False,True
+18867,replication,u only (same norms),False,True
+13898,replication,none,False,False
+13898,replication,donor states at a,False,False
+13898,replication,u only (same norms),False,False
+5101,replication,none,False,False
+5101,replication,donor states at a,True,True
+5101,replication,u only (same norms),True,True
+35884,replication,none,False,False
+35884,replication,donor states at a,True,True
+35884,replication,u only (same norms),True,True
+18045,replication,none,False,False
+18045,replication,donor states at a,True,True
+18045,replication,u only (same norms),True,True
+15593,replication,none,False,False
+15593,replication,donor states at a,True,True
+15593,replication,u only (same norms),True,True
+17142,replication,none,False,False
+17142,replication,donor states at a,True,True
+17142,replication,u only (same norms),True,True
+29005,replication,none,False,False
+29005,replication,donor states at a,True,True
+29005,replication,u only (same norms),True,True
+51838,replication,none,False,False
+51838,replication,donor states at a,False,True
+51838,replication,u only (same norms),False,True
+41737,replication,none,False,False
+41737,replication,donor states at a,True,True
+41737,replication,u only (same norms),True,True
+10849,replication,none,False,False
+10849,replication,donor states at a,False,True
+10849,replication,u only (same norms),True,True
+26350,replication,none,False,False
+26350,replication,donor states at a,True,True
+26350,replication,u only (same norms),True,True
+3829,replication,none,False,False
+3829,replication,donor states at a,True,True
+3829,replication,u only (same norms),True,True
+8653,replication,none,False,False
+8653,replication,donor states at a,True,True
+8653,replication,u only (same norms),True,True
+48767,replication,none,False,False
+48767,replication,donor states at a,False,True
+48767,replication,u only (same norms),False,True
+34072,replication,none,False,False
+34072,replication,donor states at a,True,True
+34072,replication,u only (same norms),True,True
+51536,replication,none,False,False
+51536,replication,donor states at a,True,True
+51536,replication,u only (same norms),True,True
+34668,replication,none,False,False
+34668,replication,donor states at a,True,True
+34668,replication,u only (same norms),True,True
+31357,replication,none,False,False
+31357,replication,donor states at a,False,True
+31357,replication,u only (same norms),False,True
+22377,replication,none,False,False
+22377,replication,donor states at a,False,True
+22377,replication,u only (same norms),False,True
+24536,replication,none,False,False
+24536,replication,donor states at a,False,True
+24536,replication,u only (same norms),False,True
+41043,replication,none,False,False
+41043,replication,donor states at a,True,True
+41043,replication,u only (same norms),True,True
+25847,replication,none,False,False
+25847,replication,donor states at a,True,True
+25847,replication,u only (same norms),False,True
+26535,replication,none,False,False
+26535,replication,donor states at a,True,True
+26535,replication,u only (same norms),True,True
+20858,replication,none,False,False
+20858,replication,donor states at a,True,True
+20858,replication,u only (same norms),True,True
+8096,replication,none,False,False
+8096,replication,donor states at a,True,True
+8096,replication,u only (same norms),True,True
+53885,replication,none,False,False
+53885,replication,donor states at a,False,True
+53885,replication,u only (same norms),False,True
+11502,replication,none,False,False
+11502,replication,donor states at a,False,False
+11502,replication,u only (same norms),False,False
+36725,replication,none,False,False
+36725,replication,donor states at a,True,True
+36725,replication,u only (same norms),True,True
+47528,replication,none,False,False
+47528,replication,donor states at a,True,True
+47528,replication,u only (same norms),True,True
+19910,replication,none,False,False
+19910,replication,donor states at a,True,True
+19910,replication,u only (same norms),True,True
+18563,replication,none,False,False
+18563,replication,donor states at a,True,True
+18563,replication,u only (same norms),True,True
+42828,replication,none,False,False
+42828,replication,donor states at a,True,True
+42828,replication,u only (same norms),True,True

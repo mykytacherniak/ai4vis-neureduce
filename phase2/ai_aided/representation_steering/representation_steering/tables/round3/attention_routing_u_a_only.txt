@@ -1,0 +1,33 @@
+[cohort] 195 unseen sources whose first output variable is the x-role variable
+  0/195  0s
+  50/195  3s
+  100/195  5s
+  150/195  8s
+[example] test row 2400: attention on the renamed letter [0.8100000023841858, 0.17000000178813934, 0.8700000047683716] (cohort means [0.8199999928474426, 0.20000000298023224, 0.8500000238418579])
+[routing] decoder layer 3, mean over heads 4/5/6/8: attention at the first x slot on the x-role letter | y-role letter; what gets written
+  a,y  works           0.820 [0.792, 0.846] | 0.018   writes: a 95%, ~ 3%, ( 1%
+  a,b  fails           0.195 [0.183, 0.208] | 0.254   writes: x 45%, b 39%, a 9%
+  a,b  + u at a        0.850 [0.826, 0.872] | 0.026   writes: a 95%, ~ 5%, ( 1%
+  a,b  + random at a   0.293 [0.273, 0.313] | 0.206   writes: b 41%, x 38%, a 13%
+  a,y  - u at a        0.202 [0.182, 0.222] | 0.054   writes: x 69%, a 22%, b 5%
+  x,b  works           0.162 [0.148, 0.176] | 0.063   writes: x 98%, ~ 2%
+  x,b  + u at b        0.042 [0.038, 0.047] | 0.685   writes: b 71%, x 13%, a 4%
+  x,y  original        0.158 [0.144, 0.171] | 0.083   writes: x 100%
+[routing] change in that attention when u is added to the failing input: +0.654 [+0.633, +0.674]; random push: +0.098 [+0.084, +0.112]
+[routing] per head, attention on the x-role letter (decoder layer 3 only)
+ layer  head  a,y  works  a,b  fails  a,b  + u at a  a,b  + random at a  a,y  - u at a  x,b  works  x,b  + u at b  x,y  original
+     3     1        0.66        0.25           0.63                0.33           0.29        0.11           0.06           0.11
+     3     2        0.31        0.08           0.34                0.12           0.08        0.05           0.04           0.06
+     3     3        0.51        0.24           0.40                0.32           0.37        0.13           0.10           0.17
+     3     4        0.86        0.21           0.90                0.32           0.19        0.31           0.08           0.30
+     3     5        0.75        0.19           0.77                0.27           0.13        0.15           0.05           0.14
+     3     6        0.89        0.27           0.88                0.41           0.39        0.09           0.01           0.10
+     3     7        0.39        0.11           0.43                0.16           0.11        0.05           0.03           0.05
+     3     8        0.78        0.11           0.84                0.17           0.09        0.09           0.02           0.08
+[encoder L3] attention from the renamed letter's positions to its partner letter, per head (mean over cases)
+            h1     h2     h3     h4     h5     h6     h7     h8  partner_share_of_positions
+context                                                                                    
+a,b      0.440  0.076  0.170  0.366  0.324  0.017  0.125  0.517                       0.113
+a,y      0.004  0.050  0.085  0.060  0.051  0.139  0.090  0.128                       0.113
+x,b      0.001  0.054  0.473  0.028  0.051  0.030  0.064  0.003                       0.110
+[done] 11s

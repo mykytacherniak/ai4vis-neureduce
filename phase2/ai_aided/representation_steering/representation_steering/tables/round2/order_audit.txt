@@ -1,0 +1,29 @@
+[reproduce] regenerated 3658 rewrites from 600 sampled sources; identical rows/predictions/verdicts: True; max cosine deviation 2.98e-08
+[equivalence] same signed-term multiset (proof by commutativity of + mod 2^64): 3658/3658; same character multiset: 3658/3658; verdict(rewrite, original): {'equivalent': 3658}; no-op rewrites: 0
+[matching] strata 1648; outcome-discordant strata 756; informative sources 388; rewrites in informative strata 1766
+[matching] all rewrites share their source length: True
+[overlap] source classes (per source): {'near: edit <= 3': 330, 'near: renamed/reordered': 92, 'unseen': 90, 'near: reordered terms': 9}
+[contrast] Codex design (moves, inversions, travel, edits)            n=388  +0.100 [+0.087, +0.113]
+[contrast] + rewritten AST height                                     n=332  +0.098 [+0.083, +0.113]
+[contrast] + Hamming distance                                         n=140  +0.099 [+0.077, +0.122]
+[contrast] + Hamming + first changed position                         n= 26  +0.122 [+0.062, +0.177]
+[contrast] + Hamming + first/last changed position + first term       n= 18  +0.146 [+0.057, +0.217]
+[contrast] Codex design, sources without any near-duplicate           n= 67  +0.082 [+0.048, +0.114]
+[contrast] strictest matching, sources without near-duplicate         n=  6  +0.190 [+0.049, +0.301]
+[contrast] Codex design at cos_2 (layer 1)                            n=388  +0.020 [+0.010, +0.031]
+[contrast] Codex design at cos_3 (layer 2)                            n=388  +0.062 [+0.049, +0.075]
+[auc] within-source R^2 of final cosine on 11 surface features: 0.492
+[auc] Final-layer cosine                       sources=414  AUC 0.791 [0.765, 0.817]
+[auc] Layer-2 cosine                           sources=414  AUC 0.721 [0.693, 0.750]
+[auc] Char n-gram cosine                       sources=414  AUC 0.537 [0.507, 0.568]
+[auc] -Hamming                                 sources=414  AUC 0.639 [0.611, 0.666]
+[auc] -Edit distance                           sources=414  AUC 0.588 [0.567, 0.608]
+[auc] First changed position                   sources=414  AUC 0.570 [0.540, 0.600]
+[auc] Training prefix length                   sources=414  AUC 0.569 [0.539, 0.598]
+[auc] Final cosine, residual after surface     sources=414  AUC 0.730 [0.704, 0.756]
+[fixed effects] change in P(fail) per SD of final cosine, cosine only: -0.217 [-0.236, -0.198]
+[fixed effects] change in P(fail) per SD of final cosine, cosine + 11 surface features: -0.263 [-0.287, -0.239]
+[initial cohort] retained 0.676, failed 0.276 (Codex: 0.676 / 0.276)
+[initial cohort] dyads with neither original in training: 7/20; retained 0.650, failed 0.339; gap +0.311 [+0.048, +0.530]
+[initial cohort] overlap classes: {'near: edit <= 3': 23, 'exact': 16, 'near: renamed/reordered': 1}
+[done] 152s
