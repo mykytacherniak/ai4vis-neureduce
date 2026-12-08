@@ -17,6 +17,14 @@ The temptation to skip understanding
 
 Because the code worked perfectly, we felt a real temptation to neglect understanding it in full. This was not due to a lack of interest; we were genuinely curious about how the solution worked. Rather, it came from the circumstances we were in. We are working on many assignments at the same time, and the grading focuses on whether the task is completed, not on whether we understand the code behind it. When a working solution is already in hand and time is limited, it is easy to accept it and move on to the next deadline. In this sense, AI makes it possible to meet the formal requirements of an assignment without necessarily meeting its learning goals.
 
+Comparison of the AI-aided and human-only pairs
+
+Both pairs started from the same data and shared setup but took different directions. The human-only pair stayed with the existing data. It described each expression by interpretable features, selected the most informative ones with mRMR, compared training and evaluation data with Jensen–Shannon divergence, and explored the result in a UMAP projection with linked histograms. The AI-aided pair began similarly. The AI-group then proposed a different question, namely, does a correct answer survive if the expression is rewritten without changing its value? This exposed the role of variable names and term order, which none of the available features could capture.
+
+The findings were complementary. Both pairs found the rare group of three-variable expressions that fails about half the time. Only the human-only pair established that most other failures stay mixed with correct predictions. Only the AI-aided pair showed that equivalent rewrites break most correct answers.
+
+The visualization designs differed less than expected. The AI defaulted to simple bar charts and needed clear instructions before it produced more informative designs. The AI-aided pair moved faster and tested more conditions, but it had to verify AI suggestions that went further than the evidence. The human-only pair covered less ground, but understood each step as it was built.
+
 Conclusion
 
 Our main takeaway is that AI makes completing the task easy, but understanding the result still requires time and deliberate effort. Given more time, a full understanding of the generated code would be entirely feasible, and the AI itself could even help with this by explaining its own output. The real limitation is therefore not the tool but how we choose to use it under time pressure, and how assignments are assessed.
