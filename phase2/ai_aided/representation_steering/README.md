@@ -24,21 +24,3 @@ The audit rejects two earlier explanations: attention to a renamed letter is not
 | `audit3_*.py`, `role_steering.py`, `binding_tournament.py`, `steering_free.py`, `attention_routing.py` | Independent replication and subsequent steering experiments (round 3). |
 | `round2_figures.py`, `presentation_figures.py`, `figures/` | Visualization code and saved research figures, including exploratory figures. |
 | `tables/` | Saved numerical results, cohorts, learned directions and experiment logs organized by round. Earlier results are retained because later audits depend on them. |
-
-## Reproduction
-
-Place this folder at `phase2/ai_aided/representation_steering/` within the existing repository. The experiments require the repository's `src/neureduce.py`, the original checkpoint and dataset under `NeuReduce-original/`, `data/predictions_test.csv`, and `phase1/ai-aided/probe_results_full.csv`. These are not included here. Use the repository's Python environment (PyTorch, NumPy, pandas, SciPy, scikit-learn, Matplotlib, Jupyter/IPython and any dependencies of `neureduce.py`).
-
-From this folder, run the notebooks for the initial exploration or rerun the independent checks using the saved earlier-round tables:
-
-```bash
-python audit3_reproduce.py
-python audit3_patchgrid.py
-python audit3_heads.py
-python role_steering.py
-python binding_tournament.py
-python steering_free.py
-python attention_routing.py
-```
-
-Some scripts are CPU-intensive, reuse cached tables, or overwrite saved outputs. `python round2_figures.py` regenerates the round-2 summary figures. The archived tables and figures can be inspected without running model inference.
