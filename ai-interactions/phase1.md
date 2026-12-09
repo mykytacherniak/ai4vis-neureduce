@@ -1,6 +1,8 @@
 AI interaction record - Phase I (AI-aided pair)
 
-AI model used: Claude (chat with code sandbox). Period: 2-7 November 2026.
+AI-aided pair: Caroline König (k01606380), Zsolt Szabolcsi (k12550757)
+Period: 2-7 November 2026
+AI model used: Claude (chat with code sandbox).
 Model analysed: NeuReduce Transformer (best-transformer.pt).
 
 ## How AI broadened the analysis
