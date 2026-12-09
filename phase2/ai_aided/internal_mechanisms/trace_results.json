@@ -1,0 +1,191 @@
+{
+ "cases": 4153,
+ "sample": 1000,
+ "written": {
+  "works": {
+   "a": 0.9788104891777039,
+   "x": 0.00024078978458419442,
+   "other letter": 0.0014447387075051665,
+   "anything else": 0.01950398233020678
+  },
+  "fails": {
+   "a": 0.05176980420947075,
+   "x": 0.42065975069999695,
+   "other letter": 0.43245846033096313,
+   "anything else": 0.09511198475956917
+  },
+  "repaired": {
+   "a": 0.9137972593307495,
+   "x": 0.00048157956916838884,
+   "other letter": 0.010353961028158665,
+   "anything else": 0.07536720007192343
+  },
+  "broken": {
+   "a": 0.1808331310749054,
+   "x": 0.7199614644050598,
+   "other letter": 0.004334216006100178,
+   "anything else": 0.09487118851393461
+  }
+ },
+ "answer correct": {
+  "works": 0.937,
+  "fails": 0.017,
+  "repaired": 0.598,
+  "broken": 0.067
+ },
+ "swap": {
+  "places": [
+   "at a",
+   "at the other letter",
+   "everywhere else"
+  ],
+  "stages": [
+   "input",
+   "layer 1",
+   "layer 2",
+   "layer 3"
+  ],
+  "a written": [
+   [
+    0.05176980420947075,
+    0.05754876136779785,
+    0.2537924349308014,
+    0.9137972593307495
+   ],
+   [
+    0.9788104891777039,
+    0.8567301034927368,
+    0.24440163373947144,
+    0.13002648949623108
+   ],
+   [
+    0.05176980420947075,
+    0.07392246276140213,
+    0.0481579564511776,
+    0.24103057384490967
+   ]
+  ],
+  "random change at a after layer 3": 0.08283168822526932
+ },
+ "hide": {
+  "run 1, y hidden from all other characters": 0.1808331310749054,
+  "run 1, y hidden from all but a": 0.9624367952346802,
+  "run 1, y hidden from a only": 0.38550445437431335,
+  "run 1, as many other characters hidden instead": 0.8495063781738281,
+  "run 2, b hidden from all other characters": 0.16951601207256317
+ },
+ "training": {
+  "inputs": 43539,
+  "x and y": 0.7912446312501435,
+  "one new letter next to x or y": 0.19874135832242357,
+  "x, y and z": 0.009922138772135327,
+  "x alone": 9.187165529754933e-05,
+  "two new letters": 0.0
+ },
+ "decoder": {
+  "x ahead of a after layer 2": {
+   "run 1": 0.9978328943252563,
+   "run 2": 0.9872381687164307
+  },
+  "run 1, one layer blind to a": {
+   "layer 1": {
+    "a": 0.9788104891777039,
+    "x": 0.00024078978458419442,
+    "other letter": 0.0014447387075051665,
+    "anything else": 0.01950398233020678
+   },
+   "layer 2": {
+    "a": 0.9795328974723816,
+    "x": 0.00024078978458419442,
+    "other letter": 0.0014447387075051665,
+    "anything else": 0.018781574035529047
+   },
+   "layer 3": {
+    "a": 0.15506862103939056,
+    "x": 0.8179629445075989,
+    "other letter": 0.004334216006100178,
+    "anything else": 0.02263421844691038
+   }
+  },
+  "run 2, last layer blind to b": {
+   "a": 0.12761859595775604,
+   "x": 0.6438719034194946,
+   "other letter": 0.13339754939079285,
+   "anything else": 0.09511195123195648
+  },
+  "attention of the last layer on a": {
+   "run 1": 0.637227475643158,
+   "run 2": 0.18277570605278015
+  },
+  "characters that are a": 0.12264486402273178
+ },
+ "one direction": {
+  "measured on": 2077,
+  "tested on": 2076,
+  "answers checked": 488,
+  "run 2, a written": 0.049614641815423965,
+  "run 2 plus the direction, a written": 0.9026975035667419,
+  "run 2 plus a random direction, a written": 0.03516377508640289,
+  "run 2 plus the direction, whole answer correct": 0.5717213114754098,
+  "run 1 minus the direction, a written": 0.3275529742240906,
+  "run 1 minus the direction, x written": 0.5948940515518188,
+  "run 1 minus a random direction, a written": 0.9759151935577393,
+  "share of the difference along the direction": 0.8705803751945496
+ },
+ "other letters": [
+  {
+   "letters": "a, b",
+   "1 one new letter": 0.983,
+   "2 two new letters": 0.057,
+   "x instead": 0.388,
+   "the other new letter instead": 0.451,
+   "3 repaired": 0.907,
+   "4 y hidden": 0.183
+  },
+  {
+   "letters": "b, a",
+   "1 one new letter": 0.983,
+   "2 two new letters": 0.491,
+   "x instead": 0.371,
+   "the other new letter instead": 0.026,
+   "3 repaired": 0.927,
+   "4 y hidden": 0.694
+  },
+  {
+   "letters": "c, d",
+   "1 one new letter": 0.986,
+   "2 two new letters": 0.178,
+   "x instead": 0.343,
+   "the other new letter instead": 0.384,
+   "3 repaired": 0.911,
+   "4 y hidden": 0.726
+  },
+  {
+   "letters": "d, c",
+   "1 one new letter": 0.987,
+   "2 two new letters": 0.432,
+   "x instead": 0.32,
+   "the other new letter instead": 0.158,
+   "3 repaired": 0.92,
+   "4 y hidden": 0.254
+  },
+  {
+   "letters": "e, t",
+   "1 one new letter": 0.974,
+   "2 two new letters": 0.006,
+   "x instead": 0.823,
+   "the other new letter instead": 0.084,
+   "3 repaired": 0.898,
+   "4 y hidden": 0.208
+  },
+  {
+   "letters": "t, e",
+   "1 one new letter": 0.987,
+   "2 two new letters": 0.064,
+   "x instead": 0.842,
+   "the other new letter instead": 0.005,
+   "3 repaired": 0.918,
+   "4 y hidden": 0.105
+  }
+ ]
+}
