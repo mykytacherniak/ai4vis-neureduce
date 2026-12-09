@@ -20,6 +20,8 @@ We used the pretrained **Transformer variant of NeuReduce**, a character-level e
 
 The dataset consists of generated MBA expressions paired with their simplified forms. Our analysis uses the released PyTorch dataset, containing 54,424 expression pairs: 43,539 training examples and 10,885 evaluation examples.
 
+Important: the NeuReduce paper describes a generated set of one million expressions; the file released with the code, which the checkpoint and our analysis use, contains the 54,424 pairs above.
+
 **NeuReduce repository:** https://github.com/fvrmatteo/NeuReduce (fork of `nhpcc502/NeuReduce`)
 
 **Dataset and checkpoint in the upstream repository:**
