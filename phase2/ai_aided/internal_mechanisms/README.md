@@ -34,8 +34,8 @@ The first two commands recalculate the representation and renaming measurements 
 
 ## Data provenance
 
-- Representation coordinates and nearest-neighbour rates: supplied `ai4vis-neureduce-phase2-ai-aided-v3_ClaudeFable(1).zip`, `phase2/ai_aided/first_pass/01_meaning_vs_form.ipynb` and `04_explorer.ipynb` / `explorer.html`.
-- Renaming scores, predictions, and cohort counts: same archive, `trace_the_failure.ipynb`, `trace_results.json`, and `explorer.html`. Row IDs were joined to the original Phase I prediction tables using the notebook's deterministic cohort and sampling rule.
-- Reordering: supplied `NeuReduce_PhaseII_Package(1).zip`, `data/order.json`. The 512 trajectories, full-output flags and example are retained unchanged. Other investigations are not included in this presentation-focused package.
+- Representations: [01_meaning_vs_form.ipynb](first_pass/01_meaning_vs_form.ipynb) and [04_explorer.ipynb](first_pass/04_explorer.ipynb).
+- Renaming: [trace_the_failure.ipynb](trace_the_failure.ipynb) and [trace_results.json](trace_results.json). Row IDs were joined to the original Phase I prediction tables using the notebook's deterministic cohort and sampling rule.
+- Reordering: [data/order.json](data/order.json) contains the original saved measurements for 512 matched expressions. The historical `order_form/` experiment script and source cohort are unavailable. [recompute.py](recompute.py) provides a reconstructed intervention implementation, not a reproduction of those exact 512 runs.
 
 The original checkpoint and model/data provenance are described in the root README. Keep historical experiment source in Git history or in the group's existing research archive. Do not mistake the cached visualization notebook for a new model run.
